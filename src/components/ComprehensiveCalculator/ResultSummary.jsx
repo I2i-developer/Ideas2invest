@@ -6,7 +6,7 @@ export default function ResultSummary({ results }) {
     return (
       <div className={styles.card}>
         <h3>Summary</h3>
-        <p className={styles.muted}>No calculation yet. Click “Calculate Plan” to get a combined result.</p>
+        <p className={styles.muted}>No calculation yet. Click “Calculate Estimates” to get a combined result.</p>
       </div>
     );
   }
@@ -15,7 +15,7 @@ export default function ResultSummary({ results }) {
 
   return (
     <div className={styles.card}>
-      <h3>Plan Summary</h3>
+      <h3>Calculation Summary</h3>
       <div className={styles.summaryGrid}>
         <div className={styles.summaryItem}>
           <div className={styles.k}>₹ {results.totals.totalFuture.toLocaleString("en-IN", { maximumFractionDigits: 0 })}</div>

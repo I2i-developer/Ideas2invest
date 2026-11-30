@@ -8,7 +8,7 @@ const teamData = [
   {
     id: 2,
     name: "Priya Nair",
-    designation: "Financial Planner",
+    designation: "Investment Support Specialist",
     image: "/assets/images/team/anju-bansal-passport.jpg",
   },
   {

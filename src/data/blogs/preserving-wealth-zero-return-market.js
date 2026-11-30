@@ -10,7 +10,7 @@ export const blog = {
     "Personal Finance",
     "Investment Psychology",
     "Market Analysis",
-    "Financial Planning",
+    "Investment Information",
     "Risk Management"
   ],
   tags: [
@@ -37,7 +37,7 @@ export const blog = {
     },
     {
       type: "highlight",
-      text: "During times when the <b>Sensex gives zero returns in 2 years</b>, financial plans need to be guided by sharp, patient, and ethical strategies. Portfolio adjustment is not just an option; it is a necessity to prevent inflation from eating your hard-earned capital."
+      text: "During a flat market, consider investment risks, time horizon, liquidity and costs. No strategy guarantees recovery or protection from inflation."
     },
 
     {

@@ -149,7 +149,7 @@ export default function RetirementIncomePage() {
   const personas = [
     {
       name: "Near-Retiree (55-60)",
-      tagline: "Planning last-stage accumulation",
+      tagline: "Approaching retirement",
       avatar: "/assets/images/icons/near-retire.png",
       image: "/assets/images/services/retirement1.jpg",
       title: "Convert savings into income",
@@ -168,7 +168,7 @@ export default function RetirementIncomePage() {
       benefits: ["Immediate monthly income", "Option to adjust amount", "Lower volatility with debt funds"],
     },
     {
-      name: "Pre-Retirement Planner",
+      name: "Pre-Retirement Investor",
       tagline: "Starting early for compounding benefit",
       avatar: "/assets/images/icons/retire.png",
       image: "/assets/images/services/retirement3.jpg",
@@ -218,7 +218,7 @@ export default function RetirementIncomePage() {
       <ServiceSteps title="How It Works — Steps to Create Retirement Income" steps={steps} />
       <ServiceComparison
         title="Compare Retirement Income Options"
-        description="See how SWP, Dividend Payout and Debt Funds compare for retirement income planning."
+        description={"See how SWP, Dividend Payout and Debt Funds compare for retirement income estimates."}
         options={options}
         graphTitle="Growth & Income Comparison"
         graphData={graphData}

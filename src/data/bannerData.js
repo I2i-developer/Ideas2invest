@@ -101,7 +101,7 @@ export const bannerData = {
   nri: {
     title: "Comprehensive Wealth & Investment Solutions for NRIs",
     description:
-      "Tailored investment, taxation, and planning support for Non-Resident Indians (NRIs) to grow, protect, and manage their wealth in India.",
+      "Product information and documentation support for eligible NRI investment routes. Consult qualified professionals about tax and cross-border requirements.",
     bannerImage: "/assets/images/services/nri-services.png",
   },
   giftCity: {
@@ -111,7 +111,7 @@ export const bannerData = {
     bannerImage: "/assets/images/services/gift-city.jpg",
   },
   nriTaxation: {
-    title: "Expert NRI Taxation Services for Smarter Financial Planning",
+    title: "NRI Tax Information and Documentation",
     description:
       "Navigate complex Indian tax laws with ease. Our specialists help NRIs minimize tax liabilities, claim eligible exemptions, and ensure full compliance for stress-free financial growth.",
     bannerImage: "/assets/images/services/nri-taxation-copy.jpg",
@@ -137,25 +137,25 @@ export const bannerData = {
   sipCalculator: {
     title: "Plan Your Investments with SIP Calculator",
     description:
-      "Use our SIP calculator to estimate returns, set goals, and create a systematic investment plan that helps you grow wealth over time.",
+      "Illustrate possible outcomes from periodic contributions using an assumed return and tenure. Actual market-linked returns can differ and may be negative.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   goalBasedSipCalculator: {
-    title: "Achieve Your Dreams with Goal Based SIP Calculator",
+    title: "Target SIP Calculator: Illustrative Monthly Contributions",
     description:
-      "Use our Goal Based SIP calculator to determine the monthly investment required to reach your financial goals within your desired time frame. Plan smartly and turn your future aspirations into reality.",
+      "Enter a target amount, time period and assumed return to estimate a monthly SIP contribution. Results are illustrative and do not assess product suitability or guarantee outcomes.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   comprehensivePlanner: {
     title: "Comprehensive Financial Calculator",
     description:
-      "Design your complete financial journey in one place. Blend goals like retirement, education, marriage, vacations, and protection into a single dynamic plan. Get inflation-adjusted targets, a smart balance of SIP and lumpsum investments, and personalized optimization based on your current savings.",
+      "Compare illustrative estimates for retirement, education, weddings, travel and other target amounts using your own assumptions. Results do not constitute a personalised financial service or product recommendation.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   lumpsum: {
     title: "Plan, Invest, and Grow with Our Lumpsum Calculator",
     description:
-      "Wondering how your one-time investment can shape your financial future? Our Lumpsum Calculator helps you estimate the growth of your investment over time by leveraging the power of compounding. Whether you’re planning for wealth creation, a big goal, or just want to see your money grow, this tool gives you the clarity you need to make smarter decisions.",
+      "Estimate how a one-time investment might change over a selected period at an assumed return. Actual market-linked returns can differ and may be negative.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   reverseCalculator: {
@@ -173,13 +173,13 @@ export const bannerData = {
   inflation: {
     title: "Beat Rising Costs with Our Inflation Calculator",
     description:
-      "Inflation silently eats into your wealth over time. Our Inflation Calculator helps you understand how the value of money decreases and how much extra you need to invest to protect your future goals. Whether it’s retirement, education, or lifestyle planning, this tool ensures your money retains its true purchasing power.",
+      "See how an assumed inflation rate changes future costs and purchasing power. Results are estimates based on your inputs and do not guarantee any investment outcome.",
     bannerImage: "/assets/images/banner/inflation-banner.jpg",
   },
   weddingCalculator: {
     title: "Plan the Wedding of Your Dreams Without Financial Worries",
     description:
-      "A dream wedding needs careful planning, not just emotionally but also financially. Our Grand Wedding Calculator helps you estimate the future cost of hosting your big day and shows you how to invest smartly to cover all expenses. From décor to destination venues, plan every detail without compromising your financial health.",
+      "Estimate a future wedding budget using current costs, a time period and an assumed inflation rate. Any investment illustrations are hypothetical, not personalised recommendations.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   vacationCalculator: {
@@ -221,13 +221,13 @@ export const bannerData = {
   emiCalculator: {
     title: "Plan Borrowing Smartly with Our Easy EMI Calculator",
     description:
-      "Loans can be tricky, but planning them doesn’t have to be. Our EMI Calculator helps you calculate monthly installments, interest outgo, and total repayment amount. Make informed borrowing decisions by knowing your obligations beforehand.",
+      "Estimate monthly loan instalments, interest and total repayment using a loan amount, interest rate and tenure. Check the lender's actual terms before borrowing.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   dreamCarCalculator: {
-    title: "Drive Your Dream Car with Smart Financial Planning",
+    title: "Dream Car Cost Calculator",
     description:
-      "Buying your dream car is exciting, but it shouldn’t strain your finances. Our Dream Car Calculator helps you plan savings and investments required to purchase your car comfortably. Start planning today and hit the road tomorrow without worries.",
+      "Estimate a future car budget and illustrative investment contributions using the assumptions you enter. This tool does not assess affordability or guarantee returns.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   costOfDelayCalculator: {

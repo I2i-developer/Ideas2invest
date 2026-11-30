@@ -6,7 +6,7 @@ const calculatorsData = [
     link: "/calculators/sip",
   },
   {
-    title: "Goal Based SIP Calculator",
+    title: "Target SIP Calculator",
     description: "Find out the monthly SIP investment needed to reach your goal.",
     icon: "/assets/images/icons/goal-sip.png",
     link: "/calculators/goal-sip",

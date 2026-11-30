@@ -31,8 +31,8 @@ export default function InflationCalculator() {
             icon: "/assets/icons/money-value.png",
         },
         {
-            title: "Smarter Planning",
-            description: "Factor inflation into your financial goals for accurate planning.",
+            title: "Inflation Estimates",
+            description: "Estimate future costs using an assumed inflation rate.",
             icon: "/assets/icons/planning.png",
         },
         {
@@ -50,7 +50,7 @@ export default function InflationCalculator() {
             <BreadcrumbStrip pageKey="calculators/inflation" />
             <CalculatorInfoSection
                 title="Inflation Calculator"
-                description="An Inflation Calculator helps you estimate how much the value of money decreases over time due to rising prices. By calculating the future cost of goods and services, it enables better financial planning and highlights the importance of inflation-beating investments."
+                description={"An Inflation Calculator helps you estimate how much the value of money decreases over time due to rising prices. By calculating the future cost of goods and services, it enables better investment information and highlights the importance of inflation-beating investments."}
                 image="/assets/images/calculators/inflation-info.jpg"
             />
             <MainCalculatorInflation />

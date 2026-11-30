@@ -175,6 +175,7 @@ import React, { useEffect, useState } from "react";
 import styles from "./NewsSection.module.css";
 import { motion, AnimatePresence } from "framer-motion";
 import dummyUpdates from "./dummyCompanyUpdates";
+import visibility from "@/config/siteFeatures.cjs";
 
 export default function NewsSection() {
   const [newsData, setNewsData] = useState([]);
@@ -238,7 +239,7 @@ export default function NewsSection() {
     Insurance: /(insurance|policy|premium|life|health)/i,
   };
 
-  const filteredNews =
+  const categoryNews =
     category === "All"
       ? newsData
       : category === "Company Updates"
@@ -248,6 +249,10 @@ export default function NewsSection() {
             item.title || item.description || item.content || ""
           )
         );
+
+  const filteredNews = categoryNews.filter(item => visibility.isPlanningContentVisible(
+    [item.title, item.description, item.content].filter(Boolean).join(' ')
+  ));
 
   return (
     <section className={styles.wrapper}>

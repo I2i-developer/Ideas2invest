@@ -32,7 +32,7 @@ export default function WomenMFPage() {
         ["Short-term needs (1-3 years)", "1-3 years", "Debt Funds / Liquid Funds"],
         ["Medium-term goals (3-5 years)", "3-5 years", "Balanced / Hybrid Funds"],
         ["Long-term wealth creation", "5+ years", "Equity Mutual Funds / ELSS"],
-        ["Retirement Planning", "10+ years", "Equity + Debt Combination"],
+        ["Retirement Income", "10+ years", "Equity + Debt Combination"],
     ];
 
     const benefits = [
@@ -51,7 +51,7 @@ export default function WomenMFPage() {
             image: "/assets/images/services/women2.jpg",
         },
         {
-            title: "Goal-Oriented",
+            title: "Investment",
             description:
                 "Invest according to your needs—children’s education, business growth, travel, or retirement.",
             icon: "/assets/images/icons/define-goal.svg",

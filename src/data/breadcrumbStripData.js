@@ -195,11 +195,11 @@ const breadcrumbStripData = {
   },
 
   "calculators/goal-sip": {
-    title: "Goal SIP Calculator",
+    title: "Target SIP Calculator",
     breadcrumb: [
       { label: "Home", href: "/" },
       { label: "Calculators", href: "/calculators" },
-      { label: "Goal SIP Calculator", href: "/calculators/goal-sip" },
+      { label: "Target SIP Calculator", href: "/calculators/goal-sip" },
     ],
   },
 

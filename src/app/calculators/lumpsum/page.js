@@ -26,7 +26,7 @@ export default function LumpsumCalculator() {
 
     const lumpsumBenefits = [
         {
-            title: "One-Time Investment Planning",
+            title: "One-Time Investment Estimates",
             description: "Ideal for those who want to invest surplus funds at once and see how they grow.",
             icon: "/assets/icons/lumpsum-plan.png",
         },
@@ -37,7 +37,7 @@ export default function LumpsumCalculator() {
         },
         {
             title: "Compare Scenarios",
-            description: "Easily compare different investment durations and return rates to optimize your plan.",
+            description: "Compare illustrative outcomes for different durations and assumed return rates.",
             icon: "/assets/icons/compare.png",
         },
     ];

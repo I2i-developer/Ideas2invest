@@ -252,7 +252,7 @@ const MainCalculatorReverseCalculator = () => {
 
             <div className={styles.calcBox}>
               <div className={styles.modalTitle}>
-                <h2>Your Reverse Investment Plan</h2>
+                <h2>Your Reverse Calculation Illustration</h2>
                 <p className={styles.userName}>Dear {name || "Investor"}</p>
               </div>
 

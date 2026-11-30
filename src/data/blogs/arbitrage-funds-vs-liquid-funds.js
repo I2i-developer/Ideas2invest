@@ -6,7 +6,7 @@ export const blog = {
     "Debt Funds",
     "Hybrid Funds",
     "Short Term Investing",
-    "Tax Planning"
+    "Tax Information"
   ],
   tags: [
     "Arbitrage Funds",

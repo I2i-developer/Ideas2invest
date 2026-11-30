@@ -10,8 +10,8 @@ export const blog = {
     "Investment Strategy",
     "Financial Basics",
     "Risk Management",
-    "Portfolio Planning",
-    "Financial Planning"
+    "Portfolio Basics",
+    "Investment Information"
   ],
   tags: [
     "Inflation",
@@ -142,7 +142,7 @@ export const blog = {
   ],
   actions: {
     primary: {
-      label: "START WEALTH PLAN",
+      label: "CONTACT OUR TEAM",
       href: "/contact"
     },
     secondary: {

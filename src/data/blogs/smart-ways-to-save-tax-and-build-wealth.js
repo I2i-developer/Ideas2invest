@@ -2,13 +2,13 @@ export const blog = {
   slug: "smart-ways-to-save-tax-and-build-wealth",
   title: "Smart Ways to Save Tax and Build Wealth",
   category: [
-    "Tax Planning",
-    "Wealth Management",
+    "Tax Information",
+    "Investment Information",
     "Investment Strategy",
     "Mutual Funds",
-    "Insurance Planning",
+    "Insurance Information",
     "Personal Finance India",
-    "Retirement Planning",
+    "Retirement Income",
     "Financial Ethics",
     "Indian Economy 2026",
     "Portfolio Management"
@@ -37,12 +37,12 @@ export const blog = {
     },
     {
       type: "highlight",
-      text: "In today's rapidly growing Indian economy, implementing solid <b>Tax Planning Strategies</b> is no longer a luxury; it is a basic necessity to protect your family's future. By aligning your investments with the right tax laws, you build a fortress around your money, ensuring every rupee serves your life goals."
+      text: "Tax rules can affect investment returns and eligibility for deductions. Understand the applicable product conditions and consult a qualified tax professional about your circumstances."
     },
 
     {
       type: "heading",
-      text: "The Mechanics of Smart Tax Planning Strategies"
+      text: "Understanding Tax Considerations"
     },
     {
       type: "paragraph",
@@ -100,7 +100,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "When we design Tax Planning Strategies, we begin with your life goals. If you require certainty for a long-term milestone—like your child’s education—we may anchor your plan with insurance-based solutions that offer life cover along with predictable, tax-efficient income streams."
+      text: "Tax treatment and deductions depend on eligibility, product terms and current law. Ideas2Invest provides product information and distribution support; consult a qualified tax professional about your circumstances."
     },
     {
       type: "paragraph",
@@ -140,8 +140,8 @@ export const blog = {
     },
     {
       type: "faq",
-      question: "When should I start tax planning?",
-      answer: "Ideally, at the beginning of the financial year in <b>April</b>. A disciplined monthly investment approach (SIP) helps reduce risk and avoid rushed decisions in March."
+      question: "When should I review the applicable tax rules?",
+      answer: "Review applicable rules before making a transaction and whenever your circumstances or tax law change. Consult a qualified tax professional about your position."
     },
     {
       type: "cta",
@@ -155,7 +155,7 @@ export const blog = {
     },
     {
       type: "conclusion",
-      text: "Effective tax planning is not a last-minute activity—it is a year-round discipline. By combining market-linked growth instruments like ELSS with stable, tax-efficient income-generating solutions, you can create a well-rounded financial plan. Protect your downside, grow your upside, and ensure every investment aligns with your long-term goals."
+      text: "Review tax eligibility, investment risk, liquidity, costs and product documents before investing. ELSS and insurance products serve different purposes; consult a qualified tax professional about applicable tax treatment."
     },
   ],
   actions: {

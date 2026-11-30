@@ -88,7 +88,7 @@ export function createFinancialServiceSchema(footerData) {
       "Specialized Investment Funds",
       "Corporate Fixed Deposits",
       "Foreign Investment",
-      "Financial Planning",
+      "Investment Information",
     ].filter(visibility.isPmsVisible),
   };
 }
@@ -279,7 +279,7 @@ export function createBlogListingSchema(blogItems) {
         url: `${SITE_URL}/blogs`,
         name: "Ideas2Invest Blog",
         description:
-          visibility.pmsCopy("Investment planning, mutual fund, SIP, PMS, AIF, insurance, and wealth education articles from Ideas2Invest.", "Investment planning, mutual fund, SIP, AIF, insurance, and wealth education articles from Ideas2Invest."),
+          visibility.pmsCopy("Investment information, mutual fund, SIP, PMS, AIF, insurance, and wealth education articles from Ideas2Invest.", "Investment information, mutual fund, SIP, AIF, insurance, and wealth education articles from Ideas2Invest."),
         isPartOf: {
           "@type": "WebSite",
           "@id": `${SITE_URL}/#website`,

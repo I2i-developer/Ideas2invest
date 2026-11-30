@@ -93,18 +93,18 @@ export default function ChangeDistributorPage() {
             title: "Smart Start",
             description: "Young investors often seek guidance on SIPs and ELSS. Switching to the right distributor ensures they start investing smartly.",
             benefits: [
-                "Goal-based investment planning",
+                "Investment information",
                 "Better decisions through informed guidance",
                 "Track investments easily",
             ],
         },
         {
-            name: "Family Planner",
+            name: "Family Investor",
             tagline: "Consolidating multiple funds",
             avatar: "/assets/images/icons/family.png",
             image: "/assets/images/personas/distributor2.jpg",
             title: "Organized Portfolio",
-            description: "Professionals managing family finances benefit by consolidating funds under one distributor for easy monitoring and planning.",
+            description: "Consolidating holdings may make investment records easier to access and review.",
             benefits: [
                 "Simplified portfolio",
                 "Customized investment guidance",
@@ -119,7 +119,7 @@ export default function ChangeDistributorPage() {
             title: "Peace of Mind",
             description: "Retirees ensure smooth fund management and better income strategies by switching to a reliable distributor.",
             benefits: [
-                "Regular income planning",
+                "Regular income information",
                 "Capital protection strategies",
                 "Stress-free investment management",
             ],
@@ -137,7 +137,7 @@ export default function ChangeDistributorPage() {
         },
         {
             name: "Sunita, 50",
-            role: "Family Planner",
+            role: "Family Investor",
             problem: "Sunita had investments scattered across multiple AMCs.",
             strategy: "She moved all her funds to a trusted distributor.",
             outcome: "Her portfolio is now easier to track and she optimized tax benefits.",

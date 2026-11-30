@@ -50,7 +50,7 @@ export default function ReverseCalculatorPage() {
       <BreadcrumbStrip pageKey="calculators/reverse-calculator" />
       <CalculatorInfoSection
         title="Reverse Calculator"
-        description="A Reverse Calculator helps you estimate the investment amount or monthly SIP needed today to reach a future target corpus. It is useful for goal planning, SIP decisions, lumpsum investment decisions, and understanding the effect of compounding over time."
+        description={"A Reverse Calculator helps you estimate the investment amount or monthly SIP needed today to reach a future target corpus. It is useful for investment estimates, SIP decisions, lumpsum investment decisions, and understanding the effect of compounding over time."}
         image="/assets/images/calculators/lumpsum-info.jpg"
       />
       <MainCalculatorReverseCalculator />

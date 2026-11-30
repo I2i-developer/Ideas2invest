@@ -59,7 +59,7 @@ const Blogs = () => {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true, amount: 0.3 }}
       >
-        Stay updated with the latest trends in investments and financial planning.
+        Stay updated with the latest trends in investments and investment information.
       </motion.p>
 
       <Swiper

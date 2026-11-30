@@ -15,7 +15,7 @@ const CalculatorFeaturesSection = ({ howItWorks, timeline, benefits, ctaText }) 
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2>How the Financial Planning Calculator Works?</h2>
+          <h2>How the Investment Calculator Works?</h2>
           <p>{howItWorks}</p>
 
           {/* Timeline (Horizontal & Visual) */}

@@ -15,7 +15,7 @@ export const footerData = {
   company: {
     logo: "/assets/images/logo/logo.png",
     description:
-      "Ideas2Invest is your trusted partner for investments, insurance, and wealth management solutions. Our mission is to guide you towards financial freedom with transparent guidance and disciplined planning.",
+      "Ideas2Invest provides mutual fund and investment-product information, insurance information, and distribution support. Contact our team for product details and transaction assistance.",
     address: "B 244, Block B, Naraina Industrial Area Phase-1, Naraina, New Delhi, 110028",
     email: "info@ideas2invest.in",
     phone1: visibility.siteFeatures.publicPhoneNumbers ? "+91 9810353354" : null,
@@ -67,7 +67,7 @@ export const footerData = {
     { label: "SIP Calculator", url: "/calculators/sip" },
     { label: "Comprehensive Financial Calculator", url: "/calculators/comprehensive" },
     // { label: "Lumpsum Calculator", url: "/calculators/lumpsum" },
-    { label: "Goal Based SIP Calculator", url: "/calculators/goal-sip" },
+    { label: "Target SIP Calculator", url: "/calculators/goal-sip" },
     { label: "Reverse Calculator", url: "/calculators/reverse-calculator" },
     { label: "Retirement Calculator", url: "/calculators/dream-retirement" },
     { label: "Infaltion Calculator", url: "/calculators/inflation" },

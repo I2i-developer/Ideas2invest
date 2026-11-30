@@ -4,11 +4,11 @@ export const blog = {
   category: [
     "Wealth Building",
     "Investment Basics",
-    "Financial Planning",
+    "Investment Information",
     "Indian Economy 2026",
-    "Tax Planning",
+    "Tax Information",
     "Mutual Funds",
-    "Retirement Planning",
+    "Retirement Income",
     "Market Intelligence",
     "Investor Protection",
     "Personal Finance India"
@@ -21,7 +21,7 @@ export const blog = {
     "Investment Traps",
     "Nifty 50",
     "Fixed Deposits",
-    "Wealth Management",
+    "Investment Information",
     "Ethics in Finance",
     "SIP Strategy"
   ],

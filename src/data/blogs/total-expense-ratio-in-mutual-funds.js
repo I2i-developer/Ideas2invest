@@ -1,7 +1,7 @@
 export const blog = {
   slug: "total-expense-ratio-in-mutual-funds",
   title: "Total Expense Ratio (TER) in Mutual Funds: Costs Explained",
-  category: ["Mutual Funds", "Investment Planning", "Expense Ratio", "Investing Basics"],
+  category: ["Mutual Funds", "Investment Information", "Expense Ratio", "Investing Basics"],
   tags: ["Total Expense Ratio", "TER in Mutual Funds", "Expense Ratio Formula", "BER vs TER", "Direct vs Regular Mutual Funds", "Mutual Fund Costs"],
   poster: "/assets/images/blogs/total-expense-ratio-in-mutual-funds.jpg",
   author: "Ideas2Invest Team",

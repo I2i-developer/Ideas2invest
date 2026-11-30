@@ -53,8 +53,8 @@ export const blogs = [
     arbitrageFundsVsLiquidFunds,
     xirrVsCagr,
     totalExpenseRatio,
-].map(blog => ({
+].filter(blog => visibility.isPublicRoute('/blogs/' + blog.slug)).map(blog => ({
   ...blog,
-  category: Array.isArray(blog.category) ? blog.category.filter(visibility.isPmsVisible) : blog.category,
-  tags: Array.isArray(blog.tags) ? blog.tags.filter(visibility.isPmsVisible) : blog.tags,
+  category: Array.isArray(blog.category) ? [...new Set(blog.category.filter(visibility.isPmsVisible))] : blog.category,
+  tags: Array.isArray(blog.tags) ? [...new Set(blog.tags.filter(visibility.isPmsVisible))] : blog.tags,
 }));

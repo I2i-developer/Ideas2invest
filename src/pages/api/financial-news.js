@@ -109,6 +109,7 @@ export const config = {
 };
 
 import Parser from "rss-parser";
+import visibility from "@/config/siteFeatures.cjs";
 
 const parser = new Parser();
 
@@ -210,7 +211,9 @@ export default async function handler(req, res) {
 }
 
 function sendFilteredResults(res, news, category) {
-  let filtered = [...news];
+  let filtered = news.filter(item => visibility.isPlanningContentVisible(
+    [item.title, item.description, item.content].filter(Boolean).join(' ')
+  ));
 
   if (category !== "All") {
     filtered = filtered.filter((item) =>

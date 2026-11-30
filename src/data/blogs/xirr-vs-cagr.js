@@ -1,7 +1,7 @@
 export const blog = {
   slug: "xirr-vs-cagr",
   title: "XIRR vs CAGR: Key Differences, Formulas & SIP Examples",
-  category: ["Mutual Funds", "Investment Planning", "SIP", "XIRR", "CAGR", "Returns"],
+  category: ["Mutual Funds", "Investment Information", "SIP", "XIRR", "CAGR", "Returns"],
   tags: ["XIRR vs CAGR", "Difference Between XIRR and CAGR", "XIRR", "CAGR", "SIP Returns", "Annualised Returns", "Mutual Fund Returns"],
   poster: "/assets/images/blogs/xirr-vs-cagr.png",
   author: "Ideas2Invest Team",
@@ -99,7 +99,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "Planning a future goal? Try our <a href='/calculators/sip'><b>SIP calculator</b></a> or <a href='/calculators/lumpsum'><b>lump sum calculator</b></a>. Their assumed returns are planning inputs; they do not measure your actual transaction history."
+      text: "Explore illustrative scenarios with our <a href='/calculators/sip'><b>SIP calculator</b></a> or <a href='/calculators/lumpsum'><b>lump sum calculator</b></a>. Their assumed returns do not measure actual transaction history or guarantee future returns."
     },
     {
       type: "tip",

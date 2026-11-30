@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { hiddenRoutes } = require('./src/config/siteFeatures.cjs');
+const { hiddenRoutes, isPublicRoute } = require('./src/config/siteFeatures.cjs');
 
 function getBlogPaths() {
   const blogsDir = path.join(__dirname, 'src', 'data', 'blogs');
@@ -36,7 +36,7 @@ module.exports = {
   priority: 0.7,
   exclude: ['/404', '/thank-you', '/disclosures', ...hiddenRoutes],
   additionalPaths: async (config) =>
-    getBlogPaths().map((blogPath) => ({
+    getBlogPaths().filter(blogPath => isPublicRoute(blogPath.loc)).map((blogPath) => ({
       loc: blogPath.loc,
       changefreq: config.changefreq,
       priority: config.priority,

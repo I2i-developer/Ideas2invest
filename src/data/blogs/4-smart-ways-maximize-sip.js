@@ -5,12 +5,12 @@ export const blog = {
     "Mutual Funds",
     "SIP Strategy",
     "Wealth Building",
-    "Financial Planning",
+    "Investment Information",
     "Investing Basics",
     "Personal Finance India",
-    "Wealth Management",
+    "Investment Information",
     "Beginner Investing",
-    "Retirement Planning",
+    "Retirement Income",
     "Market Analysis"
   ],
   tags: [

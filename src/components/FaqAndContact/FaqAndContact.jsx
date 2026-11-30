@@ -11,13 +11,13 @@ import { homeFaqData } from "@/data/homeFaqData";
 
 const serviceOptions = [
   "Mutual Funds",
-  "SIP / SWP Planning",
+  "SIP / SWP Information",
   visibility.pmsCopy("PMS / AIF", "Alternative Investment Funds (AIF)"),
   "Specialized Investment Fund (SIF)",
   "GIFT City / Dollar Investment",
   "Insurance",
   "KYC / Onboarding",
-  "Tax / Investment Planning",
+  "Tax / Investment Information",
   "NRI Services",
   "General Enquiry",
 ];

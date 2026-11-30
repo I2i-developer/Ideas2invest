@@ -26,7 +26,7 @@ export default function DreamCarCalculator() {
 
     const carBenefits = [
         {
-            title: "Goal-Based Savings",
+            title: "Target Savings",
             description: "Set a clear financial target to purchase your dream car on time.",
             icon: "/assets/icons/car-goal.png",
         },
@@ -36,7 +36,7 @@ export default function DreamCarCalculator() {
             icon: "/assets/icons/inflation-car.png",
         },
         {
-            title: "Smart Planning",
+            title: "Illustrative Estimates",
             description: "Avoid loans or heavy EMIs by building the required fund systematically.",
             icon: "/assets/icons/smart-plan.png",
         },

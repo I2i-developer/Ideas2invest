@@ -7,10 +7,10 @@ export const blog = {
   category: [
     "Mutual Funds", 
     "Investment Strategy", 
-    "Financial Planning", 
-    "Wealth Management", 
+    "Investment Information", 
+    "Investment Information", 
     "Personal Finance India", 
-    "Retirement Planning", 
+    "Retirement Income", 
     "SEBI Regulations", 
     "Equity Investing", 
     "Debt Instruments", 
@@ -45,7 +45,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "Whether you're a young professional aiming for your first home in five years or a veteran planning a peaceful retirement in twenty, your choice of fund category acts as the compass for your capital. Let’s break down the 2026 landscape."
+      text: "Fund categories differ in assets, investment mandates, risks, costs and liquidity. Read the applicable scheme documents to understand these differences."
     },
 
     {

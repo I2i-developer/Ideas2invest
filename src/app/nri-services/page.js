@@ -49,7 +49,7 @@ export default function NRIServices() {
     },
     {
       title: "Start Investing & Managing",
-      description: "Activate your investment plan, manage your portfolio, and enjoy tax-efficient growth through our secure NRI services.",
+      description: "Request product details and documentation assistance for eligible NRI investments; consult qualified professionals about applicable tax rules.",
       icon: "/assets/images/icons/start.png",
     },
   ];

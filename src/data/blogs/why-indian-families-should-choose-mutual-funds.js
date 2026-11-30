@@ -125,7 +125,7 @@ export const blog = {
     {
       type: "cta",
       text: "Ready to build a disciplined wealth strategy for your family? Connect with the Ideas2Invest team today.",
-      buttonText: "Book Planning Session",
+      buttonText: "Contact Our Team",
       href: "/contact"
     }
   ],
@@ -135,7 +135,7 @@ export const blog = {
       href: "/calculators/sip"
     },
     secondary: {
-      label: "BOOK PLANNING SESSION",
+      label: "CONTACT OUR TEAM",
       href: "/contact"
     }
   }

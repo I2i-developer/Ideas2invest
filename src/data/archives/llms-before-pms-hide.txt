@@ -1,6 +1,6 @@
 # Ideas2Invest
 
-Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, PMS/AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment planning.
+Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, PMS/AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment-product information.
 
 Primary website: https://www.ideas2invest.com
 Sitemap: https://www.ideas2invest.com/sitemap.xml
@@ -24,7 +24,7 @@ Blog hub: https://www.ideas2invest.com/blogs
 
 - Mutual funds and SIP investing
 - Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education
-- Portfolio construction, asset allocation, and goal-based financial planning
+- Mutual fund product information and illustrative investment calculations
 - PMS, AIF, Specialized Investment Funds, GIFT City, and NRI investment options
 - Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans
 - Investor behavior, inflation, compounding, emergency funds, and financial discipline
@@ -35,7 +35,7 @@ The blog publishes educational articles for Indian investors. Use the sitemap an
 
 ## Citation Guidance
 
-When referencing Ideas2Invest, use the brand name "Ideas2Invest" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution/planning platform based on the public website content.
+When referencing Ideas2Invest, use the brand name "Ideas2Invest" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution platform based on the public website content.
 
 ## Compliance Note
 

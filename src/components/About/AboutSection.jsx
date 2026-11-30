@@ -33,8 +33,8 @@ export default function About() {
             tailored to your unique goals.
           </p>
           <p>
-            Whether you are planning for retirement, saving for a major goal,
-            or just looking to grow your wealth, we’re here to guide you.
+            Explore mutual fund features, investment risks and transaction processes.
+            Our team provides product information and distribution support.
           </p>
           <p>
             Focused on innovation and client-centric services, Ideas 2 Invest delivers personalized financial strategies to create long-term value for individuals and businesses.

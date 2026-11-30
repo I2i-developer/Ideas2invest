@@ -179,13 +179,13 @@ export default function SIPPage() {
             ],
         },
         {
-            name: "Retirement Planner",
+            name: "Retirement Investor",
             tagline: "Securing golden years",
             avatar: "/assets/images/icons/retire.png",
             image: "/assets/images/persona3.jpg",
             title: "Plan for Retirement",
             description:
-                "SIPs can help retirees and pre-retirees ensure a regular stream of income post-retirement through smart planning.",
+                "SIPs involve periodic contributions; SWPs involve periodic withdrawals. Market-linked returns and future income are not guaranteed.",
             benefits: [
                 "Regular income options",
                 "Capital protection schemes",
@@ -205,7 +205,7 @@ export default function SIPPage() {
         },
         {
             name: "Amit, 42",
-            role: "Family Planner",
+            role: "Family Investor",
             problem: "Amit needed a plan for his child’s higher education expenses.",
             strategy: "He chose an ELSS fund to get tax benefits while building wealth.",
             outcome: "Over 10 years, he saved enough for his child’s studies while enjoying tax savings.",
@@ -217,7 +217,7 @@ export default function SIPPage() {
             problem: "Meena wanted a steady income after retirement.",
             strategy: "She shifted her corpus into a debt mutual fund with SWP (Systematic Withdrawal Plan).",
             outcome: "She now enjoys a fixed monthly income without exhausting her capital quickly.",
-            learning: "SIPs and SWPs can work together for retirement planning.",
+            learning: "SIPs and SWPs can work together for retirement income.",
         },
     ];
 

@@ -18,7 +18,7 @@ const CtaStripSection = () => {
           <div className={styles.glowWrapper}>
             <Image
               src="/assets/images/icons/cta1.svg"
-              alt="Financial Planning Visual"
+              alt={"Investment Information Visual"}
               className={styles.image}
               width={500}
               height={300}

@@ -59,7 +59,7 @@ export default function ThankYouContent() {
               </h1>
               <p className={styles.intro}>
                 Your enquiry has been received. Our team will review your details and get back to you shortly
-                with the next step for your investment, insurance, NRI, KYC, or planning requirement.
+                with the next step for your investment, insurance, NRI, KYC, or product-information requirement.
               </p>
               <div className={styles.actions} aria-label="Helpful next actions">
                 <Link className={styles.primaryAction} href="/mutual-funds">

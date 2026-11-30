@@ -31,7 +31,7 @@ export default function LimitedSipCalculator() {
             icon: "/assets/icons/flexibility-tenure.png",
         },
         {
-            title: "Efficient Goal Planning",
+            title: "Efficient Investment Estimates",
             description: "Ideal for time-bound goals like education, marriage, or buying a house.",
             icon: "/assets/icons/goal-planning.png",
         },
@@ -50,7 +50,7 @@ export default function LimitedSipCalculator() {
             <BreadcrumbStrip pageKey="calculators/limited-sip" />
             <CalculatorInfoSection
                 title="Limited Period SIP Calculator"
-                description="The Limited Period SIP Calculator helps you estimate the future value of investments when you contribute through SIPs only for a fixed number of years. Even after you stop investing, your money remains invested and continues to compound, making this tool ideal for goal-based planning."
+                description={"The Limited Period SIP Calculator helps you estimate the future value of investments when you contribute through SIPs only for a fixed number of years. Even after you stop investing, your money remains invested and continues to compound, making this tool ideal for investment estimates."}
                 image="/assets/images/calculators/limited-sip-info.png"
             />
             <MainCalculatorLimitedSip />

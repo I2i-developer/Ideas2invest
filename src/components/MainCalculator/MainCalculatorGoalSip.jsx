@@ -190,7 +190,7 @@ const GoalSipCalculator = () => {
                     transition={{ duration: 0.6 }}
                     viewport={{ once: true }}
                 >
-                    <h2 className={styles.title}>Goal SIP Calculator</h2>
+                    <h2 className={styles.title}>Target SIP Calculator</h2>
                     <p className={styles.subTitle}>
                         Find out the monthly SIP needed to achieve your goal.
                     </p>
@@ -344,7 +344,7 @@ const GoalSipCalculator = () => {
 
                         <div className={styles.calcBox}>
                             <div className={styles.modalTitle}>
-                                <h2>Your Goal SIP Plan</h2>
+                                <h2>Your Target SIP Illustration</h2>
                                 <p className={styles.userName}>Dear {name || "Investor"}</p>
                             </div>
 

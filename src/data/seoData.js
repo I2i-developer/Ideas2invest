@@ -46,7 +46,7 @@ const seoData = {
   "/contact": {
     title: "Contact Ideas2Invest – Let’s Talk About Your Financial Goals",
     description:
-      "Reach out to Ideas2Invest for personalized investment planning guidance and financial solutions. Your future, our priority.",
+      "Contact Ideas2Invest for product information, documentation and transaction assistance.",
     canonical: `${BASE_URL}/contact`,
   },
 
@@ -118,7 +118,7 @@ const seoData = {
   "/mutual-funds": {
     title: "Mutual Funds – Grow Wealth with Expert Guidance | Ideas2Invest",
     description:
-      "Start mutual fund investing with Ideas2Invest. Explore SIPs, ELSS and goal-based funds with expert guidance. Book a free consultation with our team now.",
+      "Start mutual fund investing with Ideas2Invest. Explore SIPs, ELSS and target funds with expert guidance. Book a free consultation with our team now.",
     canonical: `${BASE_URL}/mutual-funds`,
   },
 
@@ -144,7 +144,7 @@ const seoData = {
   },
 
   "/mutual-funds/retirement-income": {
-    title: "Retirement Planning with Mutual Funds | Ideas2Invest",
+    title: "Retirement Income with Mutual Funds | Ideas2Invest",
     description:
       "Build your retirement corpus with mutual funds. Secure your post-retirement lifestyle today.",
     canonical: `${BASE_URL}/mutual-funds/retirement-income`,
@@ -175,12 +175,12 @@ const seoData = {
   "/nri-services/investment": {
     title: "Exclusive Wealth-Building Solutions for NRIs | Ideas2Invest",
     description:
-      "Tailored investment solutions and planning support for NRIs. Explore compliant financial opportunities in India.",
+      "Explore NRI investment eligibility, product information and documentation requirements. Consult qualified professionals about applicable tax and cross-border rules.",
     canonical: `${BASE_URL}/nri-services/investment`,
   },
 
   "/nri-services/taxation": {
-    title: "NRI Taxation & Financial Planning | Ideas2Invest",
+    title: "NRI Taxation & Investment Information | Ideas2Invest",
     description:
       "Understand NRI taxation and compliance with expert guidance. Simplify your financial life with us.",
     canonical: `${BASE_URL}/nri-services/taxation`,
@@ -209,7 +209,7 @@ const seoData = {
   },
 
   "/calculators/limited-sip": {
-    title: "Limited SIP Calculator | Short-Term SIP Planning | Ideas2Invest",
+    title: "Limited SIP Calculator | Contribution Estimates | Ideas2Invest",
     description:
       "Find out how much you can accumulate with a Limited SIP. Perfect for short-term financial goals.",
     canonical: `${BASE_URL}/calculators/limited-sip`,
@@ -218,7 +218,7 @@ const seoData = {
   "/calculators/swp": {
     title: "SWP Calculator | Systematic Withdrawal Plan | Ideas2Invest",
     description:
-      "Plan your monthly withdrawals using our SWP Calculator. Ideal for retirement and regular income planning.",
+      "Plan your monthly withdrawals using our SWP Calculator. Ideal for retirement and regular income information.",
     canonical: `${BASE_URL}/calculators/swp`,
   },
 
@@ -230,16 +230,16 @@ const seoData = {
   },
 
   "/calculators/reverse-calculator": {
-    title: "Reverse Calculator | Required Investment Planner | Ideas2Invest",
+    title: "Reverse Calculator | Required Investment Calculator | Ideas2Invest",
     description:
       "Use the Ideas2Invest Reverse Calculator to estimate the one-time investment or monthly SIP needed to reach a future target amount.",
     canonical: `${BASE_URL}/calculators/reverse-calculator`,
   },
 
   "/calculators/emi": {
-    title: "EMI Calculator | Loan Repayment Planner | Ideas2Invest",
+    title: "EMI Calculator | Loan Repayment Calculator | Ideas2Invest",
     description:
-      "Plan your monthly EMIs for loans easily. Use our EMI Calculator for accurate repayment planning.",
+      "Plan your monthly EMIs for loans easily. Use our EMI Calculator for accurate repayment estimates.",
     canonical: `${BASE_URL}/calculators/emi`,
   },
 
@@ -260,7 +260,7 @@ const seoData = {
   "/calculators/child-education": {
     title: "Child Education Calculator | Plan Your Child’s Future | Ideas2Invest",
     description:
-      "Estimate the amount needed for your child’s higher education. Start planning early with the Child Education Calculator.",
+      "Illustrate future education costs and contributions using your own inflation, tenure and return assumptions.",
     canonical: `${BASE_URL}/calculators/child-education`,
   },
 

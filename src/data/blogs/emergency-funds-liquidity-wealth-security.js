@@ -2,7 +2,7 @@ export const blog = {
   slug: "emergency-funds-liquidity-wealth-security",
   title: "Building an Emergency Fund to Shield Your Family and Future",
   category: [
-    "Financial Planning",
+    "Investment Information",
     "Risk Management",
     "Wealth Preservation",
     "Personal Finance India",

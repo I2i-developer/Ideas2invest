@@ -105,7 +105,7 @@ const useCasesData = {
       },
       {
         id: 4,
-        title: "Long-Term Planners",
+        title: "Long-Term Investors",
         description:
           "Best for individuals looking at long-term financial goals like retirement or children’s education.",
         icon: "/assets/images/icons/longterm.svg",
@@ -368,7 +368,7 @@ const useCasesData = {
       },
       {
         id: 5,
-        title: "Short to Medium-Term Planners",
+        title: "Short to medium-term investors",
         description:
           "Those looking to park funds safely for 1–5 years with guaranteed returns, better than traditional savings accounts.",
         icon: "/assets/images/icons/short-term.svg",
@@ -431,7 +431,7 @@ const useCasesData = {
         id: 2,
         title: "NRIs Investing in Mutual Funds & Stocks",
         description:
-          "NRIs who invest in Indian equities, mutual funds, or bonds are subject to capital gains tax—making proper tax planning crucial.",
+          "Tax treatment varies by product, holding period, residency and current law. Consult a qualified tax professional about applicable rules.",
         icon: "/assets/images/icons/investment.svg",
       },
       {

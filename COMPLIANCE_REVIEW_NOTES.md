@@ -4,7 +4,9 @@ These changes reduce identified public-content risks. They are not a certificati
 
 ## Reversible visibility controls
 
-`src/config/siteFeatures.cjs` is the single control point. The current inventory and restoration instructions are maintained in [HIDDEN_FEATURES.md](HIDDEN_FEATURES.md). Eight independently controlled features are currently paused:
+`src/config/siteFeatures.cjs` is the single control point. The current inventory and restoration instructions are maintained in [HIDDEN_FEATURES.md](HIDDEN_FEATURES.md). Nine independently controlled features are currently paused:
+
+- `planningServices`: the planning process section and dedicated goal-based planning article are hidden, and matching news items are filtered without altering third-party wording. General site copy and calculator descriptions use information and illustrative-calculation language. Original changed wording is retained in `src/data/archives/planning-wording-20261130.json`; formal product names and calculator mathematics are preserved. This is a wording/visibility change, not a regulatory approval of the underlying activities.
 
 - `aboutCompanyAndDirectorsNav`: the specific About Company and Directors submenu entry is hidden in desktop and mobile navigation. This does not hide the parent About Us link or restrict access to the About page.
 
@@ -70,3 +72,14 @@ The build was verified in an isolated copy outside OneDrive to avoid filesystem 
 - The 83-page HTTP crawl found neither business number nor call links in public text, attributes, links or JSON-LD. Earlier PMS/Risk Meter hiding checks also continued to pass.
 - Desktop and mobile Chrome checks covered the homepage, contact page, grievance page and the gated thank-you page. Both numbers and direct call/WhatsApp links were absent; email remained available and the thank-you support section used the email fallback. No form was submitted for these checks.
 - The current distributor label also rendered correctly with its ampersand. No production deployment was performed.
+
+## Planning wording validation on 30 November 2026
+
+- Public financial/goal-based planning service wording, related planner labels, planning-call invitations and associated metadata were removed or rewritten as information, distribution support or illustrative calculations. Formal product names remain accurate.
+- The Strategic Planning Process component and dedicated planning article are paused. Blog listings, related articles and both normal/additional XML sitemap paths omit the article. Direct visits temporarily redirect to `/blogs`.
+- Original changed wording and replacement details are archived in `src/data/archives/planning-wording-20261130.json`. Original third-party customer quotations were not rewritten; their display remains paused.
+- Production build, sitemap generation, visibility/restoration tests and lead-protection tests passed. Targeted linting reported no errors; existing image-optimisation and news-hook warnings remain.
+- An 82-page HTTP crawl found no planning-language matches in public text, labels, metadata or JSON-LD, and no links to the hidden article. It also confirmed the previous PMS, Risk Meter and phone-number controls still work. Twelve redirect variants across the three hidden routes passed.
+- Desktop and mobile Chrome checks covered the homepage, About, Services, the Target SIP and Comprehensive calculators, the blog hub and news. The calculator example produced its Calculation Summary without planning wording. Controlled news fixtures confirmed that planning-language stories were hidden while other news remained visible; no real news API request was needed for this check.
+- Calculator numeric constants and operators were checked against the original source and remained unchanged. This is a wording/visibility validation, not a certification of calculator suitability or regulatory compliance. Source identifiers, image filenames and non-public archives may retain historical terminology.
+- No production deployment was performed.

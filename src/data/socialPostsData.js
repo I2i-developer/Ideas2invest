@@ -4,10 +4,10 @@ const socialPosts = [
     image: "/assets/images/posts/post1.png",
     headline: "Best Time to Invest Is Now",
     body:
-      "Many investors keep waiting for the perfect time to invest, but the truth is investment has no muhurat. The best time to invest is when you start. At Ideas 2 Invest LLP, we believe that disciplined investing and proper financial planning are the real keys to long-term wealth creation. Whether your goal is retirement planning, child education, tax saving, or building passive income, starting early gives you the power of compounding and market growth. Our distribution team explains mutual fund features, risks and transaction processes. Market-linked investments can lose value and do not guarantee returns. From mutual funds and SIPs to long-term wealth planning, we provide transparent, goal-oriented, and reliable investment solutions. Don’t let market timing stop your financial growth. Start investing today and let your money work smarter for you. Your goal is our objective.",
+      "Investment decisions call for attention to liquidity needs, time horizon, costs and product risks. Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, providing product information and distribution support. SIPs and a longer holding period do not guarantee returns. Read all scheme-related documents carefully before investing.",
     buttonText: "Start SIP",
     buttonLink: "/mutual-funds/sip",
-    hashtags: ["#SIP", "#MutualFunds", "#LongTermWealth", "#InvestmentPlanning", "#BestTimeToInvest", "#FinancialPlanningIndia", "#WealthCreation", "#MutualFundsIndia", "#SIPInvestment", "#LongTermInvesting", "#PersonalFinance", "#SmartInvesting", "#Ideas2Invest", "#FinancialFreedom", "#InvestToday"]
+    hashtags: ["#SIP", "#MutualFunds", "#LongTermWealth", "#InvestmentInformation", "#BestTimeToInvest", "#InvestmentInformationIndia", "#WealthCreation", "#MutualFundsIndia", "#SIPInvestment", "#LongTermInvesting", "#PersonalFinance", "#SmartInvesting", "#Ideas2Invest", "#FinancialFreedom", "#InvestToday"]
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const socialPosts = [
       "ELSS funds offer tax benefits under Section 80C while helping your money grow.",
     buttonText: "Explore ELSS",
     buttonLink: "/mutual-funds/elss-tax-saving",
-    hashtags: ["#TaxSaving", "#ELSS", "#FinancialPlanning"]
+    hashtags: ["#TaxSaving", "#ELSS", "#InvestmentInformation"]
   },
   {
     id: 3,

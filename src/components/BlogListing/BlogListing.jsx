@@ -22,7 +22,7 @@ export default function BlogListing() {
         <span className={styles.eyebrow}>Ideas2Invest Blog</span>
         <h2 id="blogs-heading">Latest Financial Insights & Articles</h2>
         <p>
-          Explore practical guides on mutual funds, SIPs, investing behaviour, tax planning,
+          Explore practical guides on mutual funds, SIPs, investing behaviour, tax information,
           portfolio strategy, and long-term wealth building.
         </p>
       </div>

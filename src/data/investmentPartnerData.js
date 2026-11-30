@@ -29,8 +29,8 @@ const investmentPartnerData = {
       icon: "/assets/images/icons/equity.png",
     },
     {
-      title: "Tax Planning",
-      description: "Effective strategies to reduce tax liability and enhance savings.",
+      title: "Tax Information",
+      description: "Understand product tax features and eligibility; consult a qualified tax professional about your circumstances.",
       icon: "/assets/images/icons/tax.png",
     },
   ],
@@ -41,8 +41,8 @@ const investmentPartnerData = {
       icon: "/assets/images/icons/portfolio-mgmnt.png",
     },
     {
-      title: "Wealth Management",
-      description: "Strategic planning to grow, manage, and preserve your wealth efficiently.",
+      title: "Investment Information",
+      description: "Understand investment-product features, costs, risks and transaction processes.",
       icon: "/assets/images/icons/wealth.png",
     },
   ],

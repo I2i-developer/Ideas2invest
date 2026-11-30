@@ -6,7 +6,7 @@ export const blog = {
     "Financial Psychology",
     "Wealth Building",
     "Personal Finance India",
-    "Portfolio Planning",
+    "Portfolio Basics",
     "SIP & Compounding"
   ],
   tags: [
@@ -113,7 +113,7 @@ export const blog = {
     {
       type: "faq",
       question: "Is it too late to start investing if I am in my 40s?",
-      answer: "Not at all. You still have long-term growth potential before retirement. Re-aligning your capital using <a href='/blogs/goal-based-financial-planning'><b>goal-based financial planning</b></a> ensures your money works efficiently."
+      answer: "The time available before retirement varies by individual. Consider investment risks, liquidity needs and costs; growth and achievement of a target amount are not guaranteed."
     },
     {
       type: "faq",
@@ -142,7 +142,7 @@ export const blog = {
       href: "https://www.ideas2invest.com/calculators/cost-of-delay"
     },
     secondary: {
-      label: "BOOK PLANNING SESSION",
+      label: "CONTACT OUR TEAM",
       href: "/contact"
     }
   }

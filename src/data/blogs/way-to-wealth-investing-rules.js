@@ -3,7 +3,7 @@ export const blog = {
   title: "The Honest Way to Wealth: How to Master the Rules of Investing",
   category: [
     "Investment Philosophy",
-    "Wealth Management",
+    "Investment Information",
     "Financial Ethics",
     "Indian Economy 2026",
     "Mutual Funds",
@@ -11,7 +11,7 @@ export const blog = {
     "Asset Allocation",
     "Investor Protection",
     "Smart Investing",
-    "Retirement Planning"
+    "Retirement Income"
   ],
   tags: [
     "Investing Fundamentals",

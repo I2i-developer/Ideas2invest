@@ -12,7 +12,7 @@ import { createPageMetadata } from "@/utils/metadata";
 
 export const metadata = createPageMetadata({
   title: "Comprehensive Financial Calculator | Ideas2Invest",
-  description: "Plan retirement, education, marriage, vacations and more in a single comprehensive calculator.",
+  description: "Compare illustrative costs and investment contributions for retirement, education, weddings and travel using your own assumptions.",
   canonical: "https://www.ideas2invest.com/calculators/comprehensive",
 });
 

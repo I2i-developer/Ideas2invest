@@ -4,7 +4,7 @@ export const blog = {
   category: [
     "Mutual Funds",
     "SIP Strategy",
-    "Investment Planning",
+    "Investment Information",
     "Personal Finance India",
     "Beginner Investing"
   ],
@@ -160,7 +160,7 @@ export const blog = {
       data: {
         headers: ["Investor type", "Better SIP frequency", "Why it may fit"],
         rows: [
-          ["<b>Salaried investor</b>", "Monthly SIP", "Matches monthly income, budget planning, and bank balance cycles"],
+          ["<b>Salaried investor</b>", "Monthly SIP", "Matches monthly income, budgeting, and bank balance cycles"],
           ["<b>Business owner or freelancer</b>", "Weekly SIP", "Can align better with frequent or irregular cash inflows"],
           ["<b>Beginner investor</b>", "Monthly SIP", "Simpler to understand, track, and continue"],
           ["<b>Investor wanting smaller deductions</b>", "Weekly SIP or daily SIP", "Divides the total monthly commitment into smaller parts"],
@@ -235,7 +235,7 @@ export const blog = {
     {
       type: "cta",
       text: "Not sure which SIP rhythm fits your goals? Speak with Ideas2Invest and build a disciplined mutual fund plan around your cash flow, time horizon, and risk profile.",
-      buttonText: "Book a SIP Planning Call",
+      buttonText: "Book a SIP Information Call",
       href: "/contact"
     },
 

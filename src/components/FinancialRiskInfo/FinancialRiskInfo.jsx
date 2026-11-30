@@ -74,7 +74,7 @@ const FinancialRiskInfo = () => {
             </motion.div>
             <motion.div className={styles.card} whileHover={{ scale: 1.05 }}>
               <i className={`fas fa-chart-line ${styles.icon}`} />
-              <h3>Smarter Planning</h3>
+              <h3>Inflation Estimates</h3>
               <p>Align your financial goals with the right asset allocation strategy for balanced growth.</p>
             </motion.div>
             <motion.div className={styles.card} whileHover={{ scale: 1.05 }}>

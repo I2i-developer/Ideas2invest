@@ -140,7 +140,7 @@ export default function ELSSPage() {
       tagline: "Save tax while building wealth",
       avatar: "/assets/images/icons/employee.png",
       image: "/assets/images/services/elss1.jpg",
-      title: "Perfect for Tax Planning",
+      title: "Tax-Related Features",
       description:
         "If you are a salaried employee, ELSS helps you reduce taxable income under Section 80C while also letting your investments grow faster.",
       benefits: [
@@ -193,7 +193,7 @@ export default function ELSSPage() {
     {
       name: "Neha, 40",
       role: "Entrepreneur",
-      problem: "Needed tax planning options with growth potential.",
+      problem: "Wanted to understand product risks and applicable tax features.",
       strategy:
         "Invested ₹1.5 lakh annually in ELSS to maximize Section 80C limit.",
       outcome:

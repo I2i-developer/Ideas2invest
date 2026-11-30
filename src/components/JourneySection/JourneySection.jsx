@@ -25,7 +25,7 @@ const journeyData = [
   {
     year: "MF",
     title: "Mutual Funds Added",
-    desc: "Ideas2Invest then expanded into mutual fund distribution, bringing SIPs, goal-based investing, and disciplined wealth-building solutions to clients.",
+    desc: "Ideas2Invest then expanded into mutual fund distribution, bringing SIPs, target investing, and disciplined wealth-building solutions to clients.",
   },
   {
     year: "FDs",

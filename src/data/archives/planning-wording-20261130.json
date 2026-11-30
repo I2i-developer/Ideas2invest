@@ -1,0 +1,1741 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Original public wording before removal of planning-service claims. Review before restoring; this is not public website content.",
+  "files": [
+    {
+      "path": "src/app/calculators/dream-car/page.js",
+      "edits": [
+        {
+          "start": 1648,
+          "end": 1668,
+          "original": "\"Goal-Based Savings\"",
+          "replacement": "\"Target Savings\"",
+          "line": 29
+        },
+        {
+          "start": 2065,
+          "end": 2081,
+          "original": "\"Smart Planning\"",
+          "replacement": "\"Illustrative Estimates\"",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/emi/page.js",
+      "edits": [
+        {
+          "start": 1787,
+          "end": 1813,
+          "original": "\"Smart Financial Planning\"",
+          "replacement": "\"Smart Investment Information\"",
+          "line": 34
+        },
+        {
+          "start": 1787,
+          "end": 1817,
+          "original": "\"Smart Investment Information\"",
+          "replacement": "\"Loan Repayment Estimates\"",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/goal-sip/page.js",
+      "edits": [
+        {
+          "start": 2649,
+          "end": 3047,
+          "original": "\"The majority of investors target a certain amount of wealth within a time frame before the beginning of their investment journey. In terms of systematic investment plans for mutual funds - an investor can decide the SIP amount to invest each month and, the period to stay invested for.\r\n                For this SIP investment analysis, investors can seamlessly use the Goal Based SIP Calculator.\"",
+          "replacement": "{\"The majority of investors target a certain amount of wealth within a time frame before the beginning of their investment journey. In terms of systematic investment plans for mutual funds - an investor can decide the SIP amount to invest each month and, the period to stay invested for.\\r\\n                For this SIP investment analysis, investors can seamlessly use the Target SIP Calculator.\"}",
+          "line": 57
+        },
+        {
+          "start": 2592,
+          "end": 2619,
+          "original": "\"Goal Based SIP Calculator\"",
+          "replacement": "{\"Target SIP Calculator\"}",
+          "line": 56
+        },
+        {
+          "start": 1202,
+          "end": 1387,
+          "original": "\"The Goal SIP calculator is simple to use and gives you the monthly SIP value by the data points you enter. You can use the Goal-Based SIP Calculator through the steps explained below:\"",
+          "replacement": "\"The Goal SIP calculator is simple to use and gives you the monthly SIP value by the data points you enter. You can use the Target SIP Calculator through the steps explained below:\"",
+          "line": 23
+        },
+        {
+          "start": 939,
+          "end": 1048,
+          "original": "\"Calculate the monthly SIP needed to reach a financial goal and plan goal-based investing with Ideas2Invest.\"",
+          "replacement": "\"Calculate the monthly SIP needed to reach a financial goal and plan target investing with Ideas2Invest.\"",
+          "line": 17
+        },
+        {
+          "start": 939,
+          "end": 1044,
+          "original": "\"Calculate the monthly SIP needed to reach a financial goal and plan target investing with Ideas2Invest.\"",
+          "replacement": "\"Estimate a monthly SIP contribution using a target amount, time horizon and assumed return. Results are illustrative, not personalised recommendations.\"",
+          "line": 17
+        },
+        {
+          "start": 3388,
+          "end": 3421,
+          "original": "\"Try the Goal SIP Calculator Now\"",
+          "replacement": "{\"Try the Target SIP Calculator Now\"}",
+          "line": 65
+        },
+        {
+          "start": 1246,
+          "end": 1427,
+          "original": "\"The Goal SIP calculator is simple to use and gives you the monthly SIP value by the data points you enter. You can use the Target SIP Calculator through the steps explained below:\"",
+          "replacement": "\"The Target SIP calculator is simple to use and gives you the monthly SIP value by the data points you enter. You can use the Target SIP Calculator through the steps explained below:\"",
+          "line": 23
+        },
+        {
+          "start": 876,
+          "end": 912,
+          "original": "\"Goal SIP Calculator | Ideas2Invest\"",
+          "replacement": "\"Target SIP Calculator | Ideas2Invest\"",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/inflation/page.js",
+      "edits": [
+        {
+          "start": 2558,
+          "end": 2827,
+          "original": "\"An Inflation Calculator helps you estimate how much the value of money decreases over time due to rising prices. By calculating the future cost of goods and services, it enables better financial planning and highlights the importance of inflation-beating investments.\"",
+          "replacement": "{\"An Inflation Calculator helps you estimate how much the value of money decreases over time due to rising prices. By calculating the future cost of goods and services, it enables better investment information and highlights the importance of inflation-beating investments.\"}",
+          "line": 53
+        },
+        {
+          "start": 1877,
+          "end": 1944,
+          "original": "\"Factor inflation into your financial goals for accurate planning.\"",
+          "replacement": "\"Estimate future costs using an assumed inflation rate.\"",
+          "line": 35
+        },
+        {
+          "start": 1831,
+          "end": 1849,
+          "original": "\"Smarter Planning\"",
+          "replacement": "\"Inflation Estimates\"",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/limited-sip/page.js",
+      "edits": [
+        {
+          "start": 2689,
+          "end": 2976,
+          "original": "\"The Limited Period SIP Calculator helps you estimate the future value of investments when you contribute through SIPs only for a fixed number of years. Even after you stop investing, your money remains invested and continues to compound, making this tool ideal for goal-based planning.\"",
+          "replacement": "{\"The Limited Period SIP Calculator helps you estimate the future value of investments when you contribute through SIPs only for a fixed number of years. Even after you stop investing, your money remains invested and continues to compound, making this tool ideal for investment estimates.\"}",
+          "line": 53
+        },
+        {
+          "start": 1939,
+          "end": 1964,
+          "original": "\"Efficient Goal Planning\"",
+          "replacement": "\"Efficient Investment Estimates\"",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/lumpsum/page.js",
+      "edits": [
+        {
+          "start": 1570,
+          "end": 1600,
+          "original": "\"One-Time Investment Planning\"",
+          "replacement": "\"One-Time Investment Information\"",
+          "line": 29
+        },
+        {
+          "start": 2090,
+          "end": 2177,
+          "original": "\"Easily compare different investment durations and return rates to optimize your plan.\"",
+          "replacement": "\"Compare illustrative outcomes for different durations and assumed return rates.\"",
+          "line": 40
+        },
+        {
+          "start": 1570,
+          "end": 1603,
+          "original": "\"One-Time Investment Information\"",
+          "replacement": "\"One-Time Investment Estimates\"",
+          "line": 29
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/reverse-calculator/page.js",
+      "edits": [
+        {
+          "start": 2480,
+          "end": 2736,
+          "original": "\"A Reverse Calculator helps you estimate the investment amount or monthly SIP needed today to reach a future target corpus. It is useful for goal planning, SIP decisions, lumpsum investment decisions, and understanding the effect of compounding over time.\"",
+          "replacement": "{\"A Reverse Calculator helps you estimate the investment amount or monthly SIP needed today to reach a future target corpus. It is useful for investment estimates, SIP decisions, lumpsum investment decisions, and understanding the effect of compounding over time.\"}",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/sip-topup/page.js",
+      "edits": [
+        {
+          "start": 2070,
+          "end": 2092,
+          "original": "\"Goal-Oriented Growth\"",
+          "replacement": "\"Investment Growth\"",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "path": "src/app/layout.js",
+      "edits": [
+        {
+          "start": 790,
+          "end": 928,
+          "original": "'Ideas2Invest helps investors with mutual funds, SIPs, insurance, wealth management, foreign investments, and financial planning support.'",
+          "replacement": "\"Ideas2Invest helps investors with mutual funds, SIPs, insurance, wealth management, foreign investments, and investment information support.\"",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "path": "src/app/mutual-funds/change-mutual-fund-distributor/page.js",
+      "edits": [
+        {
+          "start": 6479,
+          "end": 6495,
+          "original": "\"Family Planner\"",
+          "replacement": "\"Family Investor\"",
+          "line": 140
+        },
+        {
+          "start": 5737,
+          "end": 5762,
+          "original": "\"Regular income planning\"",
+          "replacement": "\"Regular income information\"",
+          "line": 122
+        },
+        {
+          "start": 4721,
+          "end": 4737,
+          "original": "\"Family Planner\"",
+          "replacement": "\"Family Investor\"",
+          "line": 102
+        },
+        {
+          "start": 4521,
+          "end": 4553,
+          "original": "\"Goal-based investment planning\"",
+          "replacement": "\"Investment information\"",
+          "line": 96
+        },
+        {
+          "start": 4975,
+          "end": 5102,
+          "original": "\"Professionals managing family finances benefit by consolidating funds under one distributor for easy monitoring and planning.\"",
+          "replacement": "\"Consolidating holdings may make investment records easier to access and review.\"",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "path": "src/app/mutual-funds/elss-tax-saving/page.js",
+      "edits": [
+        {
+          "start": 8007,
+          "end": 8059,
+          "original": "\"Needed tax planning options with growth potential.\"",
+          "replacement": "\"Needed tax information options with growth potential.\"",
+          "line": 196
+        },
+        {
+          "start": 6028,
+          "end": 6054,
+          "original": "\"Perfect for Tax Planning\"",
+          "replacement": "\"Perfect for Tax Information\"",
+          "line": 143
+        },
+        {
+          "start": 8010,
+          "end": 8065,
+          "original": "\"Needed tax information options with growth potential.\"",
+          "replacement": "\"Wanted to understand product risks and applicable tax features.\"",
+          "line": 196
+        },
+        {
+          "start": 6028,
+          "end": 6057,
+          "original": "\"Perfect for Tax Information\"",
+          "replacement": "\"Tax-Related Features\"",
+          "line": 143
+        }
+      ]
+    },
+    {
+      "path": "src/app/mutual-funds/retirement-income/page.js",
+      "edits": [
+        {
+          "start": 9894,
+          "end": 9979,
+          "original": "\"See how SWP, Dividend Payout and Debt Funds compare for retirement income planning.\"",
+          "replacement": "{\"See how SWP, Dividend Payout and Debt Funds compare for retirement income estimates.\"}",
+          "line": 221
+        },
+        {
+          "start": 7430,
+          "end": 7454,
+          "original": "\"Pre-Retirement Planner\"",
+          "replacement": "\"Pre-Retirement Investor\"",
+          "line": 171
+        },
+        {
+          "start": 6415,
+          "end": 6449,
+          "original": "\"Planning last-stage accumulation\"",
+          "replacement": "\"Approaching retirement\"",
+          "line": 152
+        }
+      ]
+    },
+    {
+      "path": "src/app/mutual-funds/sip/page.js",
+      "edits": [
+        {
+          "start": 10934,
+          "end": 10992,
+          "original": "\"SIPs and SWPs can work together for retirement planning.\"",
+          "replacement": "\"SIPs and SWPs can work together for retirement income.\"",
+          "line": 220
+        },
+        {
+          "start": 10141,
+          "end": 10157,
+          "original": "\"Family Planner\"",
+          "replacement": "\"Family Investor\"",
+          "line": 208
+        },
+        {
+          "start": 8997,
+          "end": 9017,
+          "original": "\"Retirement Planner\"",
+          "replacement": "\"Retirement Investor\"",
+          "line": 182
+        },
+        {
+          "start": 9260,
+          "end": 9375,
+          "original": "\"SIPs can help retirees and pre-retirees ensure a regular stream of income post-retirement through smart planning.\"",
+          "replacement": "\"SIPs involve periodic contributions; SWPs involve periodic withdrawals. Market-linked returns and future income are not guaranteed.\"",
+          "line": 188
+        }
+      ]
+    },
+    {
+      "path": "src/app/mutual-funds/women-investors/page.js",
+      "edits": [
+        {
+          "start": 2652,
+          "end": 2667,
+          "original": "\"Goal-Oriented\"",
+          "replacement": "\"Investment\"",
+          "line": 54
+        },
+        {
+          "start": 1854,
+          "end": 1875,
+          "original": "\"Retirement Planning\"",
+          "replacement": "\"Retirement Income\"",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "path": "src/components/BlogListing/BlogListing.jsx",
+      "edits": [
+        {
+          "start": 783,
+          "end": 946,
+          "original": "\n          Explore practical guides on mutual funds, SIPs, investing behaviour, tax planning,\n          portfolio strategy, and long-term wealth building.\n        ",
+          "replacement": "\n          Explore practical guides on mutual funds, SIPs, investing behaviour, tax information,\n          portfolio strategy, and long-term wealth building.\n        ",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "path": "src/components/Blogs/Blogs.jsx",
+      "edits": [
+        {
+          "start": 1777,
+          "end": 1867,
+          "original": "\n        Stay updated with the latest trends in investments and financial planning.\n      ",
+          "replacement": "\n        Stay updated with the latest trends in investments and investment information.\n      ",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "path": "src/components/CalculatorFeatures/CalculatorFeatures.jsx",
+      "edits": [
+        {
+          "start": 616,
+          "end": 660,
+          "original": "How the Financial Planning Calculator Works?",
+          "replacement": "How the Investment Information Calculator Works?",
+          "line": 18
+        },
+        {
+          "start": 616,
+          "end": 664,
+          "original": "How the Investment Information Calculator Works?",
+          "replacement": "How the Investment Calculator Works?",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "path": "src/components/CeoAndContact/CeoAndContact.jsx",
+      "edits": [
+        {
+          "start": 1352,
+          "end": 1379,
+          "original": "\"Tax / Investment Planning\"",
+          "replacement": "\"Tax / Investment Information\"",
+          "line": 40
+        },
+        {
+          "start": 1138,
+          "end": 1158,
+          "original": "\"SIP / SWP Planning\"",
+          "replacement": "\"SIP / SWP Information\"",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "path": "src/components/ComprehensiveCalculator/ComprehensiveCalculator.jsx",
+      "edits": [
+        {
+          "start": 12813,
+          "end": 12827,
+          "original": "Calculate Plan",
+          "replacement": "Calculate Estimates",
+          "line": 292
+        },
+        {
+          "start": 6606,
+          "end": 6683,
+          "original": "\"Assumptions: inflation and returns are nominal. This is an indicative plan.\"",
+          "replacement": "\"Assumptions: inflation and returns are nominal. This is an illustrative calculation.\"",
+          "line": 184
+        },
+        {
+          "start": 8564,
+          "end": 8669,
+          "original": " into a single plan. Inflation-adjusted targets, SIP + lumpsum mix and optimization for existing savings.",
+          "replacement": " in one illustrative calculation. Results use the assumptions you enter and do not assess product suitability or guarantee returns.",
+          "line": 210
+        }
+      ]
+    },
+    {
+      "path": "src/components/ComprehensiveCalculator/ResultSummary.jsx",
+      "edits": [
+        {
+          "start": 558,
+          "end": 570,
+          "original": "Plan Summary",
+          "replacement": "Calculation Summary",
+          "line": 18
+        },
+        {
+          "start": 276,
+          "end": 344,
+          "original": "No calculation yet. Click “Calculate Plan” to get a combined result.",
+          "replacement": "No calculation yet. Click “Calculate Estimates” to get a combined result.",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "src/components/CtaStrip/CtaStripSection.jsx",
+      "edits": [
+        {
+          "start": 836,
+          "end": 863,
+          "original": "\"Financial Planning Visual\"",
+          "replacement": "{\"Investment Information Visual\"}",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "path": "src/components/FaqAndContact/FaqAndContact.jsx",
+      "edits": [
+        {
+          "start": 665,
+          "end": 692,
+          "original": "\"Tax / Investment Planning\"",
+          "replacement": "\"Tax / Investment Information\"",
+          "line": 20
+        },
+        {
+          "start": 451,
+          "end": 471,
+          "original": "\"SIP / SWP Planning\"",
+          "replacement": "\"SIP / SWP Information\"",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "path": "src/components/JourneySection/JourneySection.jsx",
+      "edits": [
+        {
+          "start": 972,
+          "end": 1122,
+          "original": "\"Ideas2Invest then expanded into mutual fund distribution, bringing SIPs, goal-based investing, and disciplined wealth-building solutions to clients.\"",
+          "replacement": "\"Ideas2Invest then expanded into mutual fund distribution, bringing SIPs, target investing, and disciplined wealth-building solutions to clients.\"",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "path": "src/components/NRIServices/WhyChoose.jsx",
+      "edits": [
+        {
+          "start": 694,
+          "end": 799,
+          "original": "\"Customized strategies for wealth creation, retirement planning, and cross-border investment management.\"",
+          "replacement": "\"Customized strategies for wealth creation, retirement income, and cross-border investment management.\"",
+          "line": 23
+        },
+        {
+          "start": 200,
+          "end": 294,
+          "original": "\"Proven experience in NRI wealth management, investment planning support, and tax compliance.\"",
+          "replacement": "\"Proven experience in NRI wealth management, investment information support, and tax compliance.\"",
+          "line": 9
+        },
+        {
+          "start": 697,
+          "end": 800,
+          "original": "\"Customized strategies for wealth creation, retirement income, and cross-border investment management.\"",
+          "replacement": "\"Product information and documentation assistance for eligible NRI investment routes.\"",
+          "line": 23
+        },
+        {
+          "start": 200,
+          "end": 297,
+          "original": "\"Proven experience in NRI wealth management, investment information support, and tax compliance.\"",
+          "replacement": "\"Information and process support for NRI investment enquiries; tax matters require an appropriately qualified professional.\"",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "src/data/bannerData.js",
+      "edits": [
+        {
+          "start": 14651,
+          "end": 14897,
+          "original": "\"Buying your dream car is exciting, but it shouldn’t strain your finances. Our Dream Car Calculator helps you plan savings and investments required to purchase your car comfortably. Start planning today and hit the road tomorrow without worries.\"",
+          "replacement": "\"Estimate a future car budget and illustrative investment contributions using the assumptions you enter. This tool does not assess affordability or guarantee returns.\"",
+          "line": 230
+        },
+        {
+          "start": 14574,
+          "end": 14626,
+          "original": "\"Drive Your Dream Car with Smart Financial Planning\"",
+          "replacement": "\"Drive Your Dream Car with Smart Investment Information\"",
+          "line": 228
+        },
+        {
+          "start": 14226,
+          "end": 14465,
+          "original": "\"Loans can be tricky, but planning them doesn’t have to be. Our EMI Calculator helps you calculate monthly installments, interest outgo, and total repayment amount. Make informed borrowing decisions by knowing your obligations beforehand.\"",
+          "replacement": "\"Estimate monthly loan instalments, interest and total repayment using a loan amount, interest rate and tenure. Check the lender's actual terms before borrowing.\"",
+          "line": 224
+        },
+        {
+          "start": 10905,
+          "end": 11232,
+          "original": "\"A dream wedding needs careful planning, not just emotionally but also financially. Our Grand Wedding Calculator helps you estimate the future cost of hosting your big day and shows you how to invest smartly to cover all expenses. From décor to destination venues, plan every detail without compromising your financial health.\"",
+          "replacement": "\"Estimate a future wedding budget using current costs, a time period and an assumed inflation rate. Any investment illustrations are hypothetical, not personalised recommendations.\"",
+          "line": 182
+        },
+        {
+          "start": 10394,
+          "end": 10717,
+          "original": "\"Inflation silently eats into your wealth over time. Our Inflation Calculator helps you understand how the value of money decreases and how much extra you need to invest to protect your future goals. Whether it’s retirement, education, or lifestyle planning, this tool ensures your money retains its true purchasing power.\"",
+          "replacement": "\"See how an assumed inflation rate changes future costs and purchasing power. Results are estimates based on your inputs and do not guarantee any investment outcome.\"",
+          "line": 176
+        },
+        {
+          "start": 8960,
+          "end": 9317,
+          "original": "\"Wondering how your one-time investment can shape your financial future? Our Lumpsum Calculator helps you estimate the growth of your investment over time by leveraging the power of compounding. Whether you’re planning for wealth creation, a big goal, or just want to see your money grow, this tool gives you the clarity you need to make smarter decisions.\"",
+          "replacement": "\"Estimate how a one-time investment might change over a selected period at an assumed return. Actual market-linked returns can differ and may be negative.\"",
+          "line": 158
+        },
+        {
+          "start": 8486,
+          "end": 8785,
+          "original": "\"Design your complete financial journey in one place. Blend goals like retirement, education, marriage, vacations, and protection into a single dynamic plan. Get inflation-adjusted targets, a smart balance of SIP and lumpsum investments, and personalized optimization based on your current savings.\"",
+          "replacement": "\"Compare illustrative estimates for retirement, education, weddings, travel and other target amounts using your own assumptions. Results do not constitute a personalised financial service or product recommendation.\"",
+          "line": 152
+        },
+        {
+          "start": 8112,
+          "end": 8314,
+          "original": "\"Use our Goal Based SIP calculator to determine the monthly investment required to reach your financial goals within your desired time frame. Plan smartly and turn your future aspirations into reality.\"",
+          "replacement": "\"Enter a target amount, time period and assumed return to estimate a monthly SIP contribution. Results are illustrative and do not assess product suitability or guarantee outcomes.\"",
+          "line": 146
+        },
+        {
+          "start": 8035,
+          "end": 8087,
+          "original": "\"Achieve Your Dreams with Goal Based SIP Calculator\"",
+          "replacement": "\"Achieve Your Dreams with Target SIP Calculator\"",
+          "line": 144
+        },
+        {
+          "start": 6273,
+          "end": 6334,
+          "original": "\"Expert NRI Taxation Services for Smarter Financial Planning\"",
+          "replacement": "\"Expert NRI Taxation Services for Smarter Investment Information\"",
+          "line": 114
+        },
+        {
+          "start": 8039,
+          "end": 8087,
+          "original": "\"Achieve Your Dreams with Target SIP Calculator\"",
+          "replacement": "\"Target SIP Calculator: Illustrative Monthly Contributions\"",
+          "line": 144
+        },
+        {
+          "start": 5679,
+          "end": 5816,
+          "original": "\"Tailored investment, taxation, and planning support for Non-Resident Indians (NRIs) to grow, protect, and manage their wealth in India.\"",
+          "replacement": "\"Product information and documentation support for eligible NRI investment routes. Consult qualified professionals about tax and cross-border requirements.\"",
+          "line": 104
+        },
+        {
+          "start": 7811,
+          "end": 7945,
+          "original": "\"Use our SIP calculator to estimate returns, set goals, and create a systematic investment plan that helps you grow wealth over time.\"",
+          "replacement": "\"Illustrate possible outcomes from periodic contributions using an assumed return and tenure. Actual market-linked returns can differ and may be negative.\"",
+          "line": 140
+        },
+        {
+          "start": 13938,
+          "end": 13994,
+          "original": "\"Drive Your Dream Car with Smart Investment Information\"",
+          "replacement": "\"Dream Car Cost Calculator\"",
+          "line": 228
+        },
+        {
+          "start": 6292,
+          "end": 6357,
+          "original": "\"Expert NRI Taxation Services for Smarter Investment Information\"",
+          "replacement": "\"NRI Tax Information and Documentation\"",
+          "line": 114
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/3-most-expensive-financial-mistakes.js",
+      "edits": [
+        {
+          "start": 8850,
+          "end": 8873,
+          "original": "\"BOOK PLANNING SESSION\"",
+          "replacement": "\"CONTACT OUR TEAM\"",
+          "line": 189
+        },
+        {
+          "start": 8745,
+          "end": 8771,
+          "original": "\"GOAL PLANNING CALCULATOR\"",
+          "replacement": "\"INVESTMENT ESTIMATES CALCULATOR\"",
+          "line": 185
+        },
+        {
+          "start": 2644,
+          "end": 3006,
+          "original": "\"At <b>Ideas2Invest</b>, we map your Provident Fund directly to your long-term, non-negotiable retirement goals as part of robust <a href='/blogs/goal-based-financial-planning'><b>goal-based financial planning</b></a>. Consider the applicable transfer and withdrawal rules when changing jobs; transferring eligible balances may help preserve retirement savings.\"",
+          "replacement": "\"Provident Fund transfer and withdrawal rules can affect retirement savings. Review the applicable requirements when changing jobs; transferring eligible balances may help preserve retirement savings.\"",
+          "line": 64
+        },
+        {
+          "start": 169,
+          "end": 189,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 5
+        },
+        {
+          "start": 8588,
+          "end": 8621,
+          "original": "\"INVESTMENT ESTIMATES CALCULATOR\"",
+          "replacement": "\"EXPLORE CALCULATORS\"",
+          "line": 185
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/4-smart-ways-maximize-sip.js",
+      "edits": [
+        {
+          "start": 362,
+          "end": 383,
+          "original": "\"Retirement Planning\"",
+          "replacement": "\"Retirement Income\"",
+          "line": 13
+        },
+        {
+          "start": 226,
+          "end": 246,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 8
+        },
+        {
+          "start": 313,
+          "end": 332,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/arbitrage-funds-vs-liquid-funds.js",
+      "edits": [
+        {
+          "start": 231,
+          "end": 245,
+          "original": "\"Tax Planning\"",
+          "replacement": "\"Tax Information\"",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/cost-of-delay-in-investments-compounding.js",
+      "edits": [
+        {
+          "start": 7596,
+          "end": 7619,
+          "original": "\"BOOK PLANNING SESSION\"",
+          "replacement": "\"CONTACT OUR TEAM\"",
+          "line": 145
+        },
+        {
+          "start": 6097,
+          "end": 6328,
+          "original": "\"Not at all. You still have long-term growth potential before retirement. Re-aligning your capital using <a href='/blogs/goal-based-financial-planning'><b>goal-based financial planning</b></a> ensures your money works efficiently.\"",
+          "replacement": "\"The time available before retirement varies by individual. Consider investment risks, liquidity needs and costs; growth and achievement of a target amount are not guaranteed.\"",
+          "line": 116
+        },
+        {
+          "start": 261,
+          "end": 281,
+          "original": "\"Portfolio Planning\"",
+          "replacement": "\"Portfolio Basics\"",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/daily-weekly-monthly-sip-comparison.js",
+      "edits": [
+        {
+          "start": 12640,
+          "end": 12666,
+          "original": "\"Book a SIP Planning Call\"",
+          "replacement": "\"Book a SIP Information Call\"",
+          "line": 238
+        },
+        {
+          "start": 7975,
+          "end": 8041,
+          "original": "\"Matches monthly income, budget planning, and bank balance cycles\"",
+          "replacement": "\"Matches monthly income, budgeting, and bank balance cycles\"",
+          "line": 163
+        },
+        {
+          "start": 199,
+          "end": 220,
+          "original": "\"Investment Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/emergency-funds-liquidity-wealth-security.js",
+      "edits": [
+        {
+          "start": 169,
+          "end": 189,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/emi-debt-trap-lifestyle-inflation.js",
+      "edits": [
+        {
+          "start": 6377,
+          "end": 6399,
+          "original": "\"Book a Planning Call\"",
+          "replacement": "\"Contact our team\"",
+          "line": 136
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/magic-of-compounding.js",
+      "edits": [
+        {
+          "start": 277,
+          "end": 298,
+          "original": "\"Retirement Planning\"",
+          "replacement": "\"Retirement Income\"",
+          "line": 11
+        },
+        {
+          "start": 235,
+          "end": 249,
+          "original": "\"Tax Planning\"",
+          "replacement": "\"Tax Information\"",
+          "line": 9
+        },
+        {
+          "start": 180,
+          "end": 200,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 7
+        },
+        {
+          "start": 568,
+          "end": 587,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/mutual-fund-basics.js",
+      "edits": [
+        {
+          "start": 308,
+          "end": 328,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/mutual-fund-types.js",
+      "edits": [
+        {
+          "start": 459,
+          "end": 480,
+          "original": "\"Retirement Planning\"",
+          "replacement": "\"Retirement Income\"",
+          "line": 13
+        },
+        {
+          "start": 372,
+          "end": 392,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 10
+        },
+        {
+          "start": 2181,
+          "end": 2418,
+          "original": "\"Whether you're a young professional aiming for your first home in five years or a veteran planning a peaceful retirement in twenty, your choice of fund category acts as the compass for your capital. Let’s break down the 2026 landscape.\"",
+          "replacement": "\"Fund categories differ in assets, investment mandates, risks, costs and liquidity. Read the applicable scheme documents to understand these differences.\"",
+          "line": 48
+        },
+        {
+          "start": 404,
+          "end": 423,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/preserving-wealth-zero-return-market.js",
+      "edits": [
+        {
+          "start": 377,
+          "end": 397,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 13
+        },
+        {
+          "start": 1457,
+          "end": 1723,
+          "original": "\"During times when the <b>Sensex gives zero returns in 2 years</b>, financial plans need to be guided by sharp, patient, and ethical strategies. Portfolio adjustment is not just an option; it is a necessity to prevent inflation from eating your hard-earned capital.\"",
+          "replacement": "\"During a flat market, consider investment risks, time horizon, liquidity and costs. No strategy guarantees recovery or protection from inflation.\"",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/psychology-of-investing-clear-mind-wealth.js",
+      "edits": [
+        {
+          "start": 412,
+          "end": 432,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/saving-vs-investment.js",
+      "edits": [
+        {
+          "start": 352,
+          "end": 373,
+          "original": "\"Retirement Planning\"",
+          "replacement": "\"Retirement Income\"",
+          "line": 12
+        },
+        {
+          "start": 166,
+          "end": 186,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/sip-paradox-market-panic-strategy.js",
+      "edits": [
+        {
+          "start": 365,
+          "end": 385,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/smart-asset-allocation.js",
+      "edits": [
+        {
+          "start": 199,
+          "end": 219,
+          "original": "\"Portfolio Planning\"",
+          "replacement": "\"Portfolio Basics\"",
+          "line": 7
+        },
+        {
+          "start": 5156,
+          "end": 5404,
+          "original": "\"It suggests subtracting your age from 100 (or 120) to find your equity percentage. While a good start, modern planning requires a more personalized <a href='/blogs/truth-about-india-real-inflation-rate'><b>view of the impact of inflation</b></a>.\"",
+          "replacement": "\"Age-based rules are rough illustrations and cannot assess individual suitability. Consider the <a href='/blogs/truth-about-india-real-inflation-rate'><b>effect of inflation</b></a>, liquidity needs and capacity for loss; a rule of thumb is not a personalised recommendation.\"",
+          "line": 113
+        },
+        {
+          "start": 173,
+          "end": 192,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/smart-ways-to-save-tax-and-build-wealth.js",
+      "edits": [
+        {
+          "start": 7681,
+          "end": 8027,
+          "original": "\"Effective tax planning is not a last-minute activity—it is a year-round discipline. By combining market-linked growth instruments like ELSS with stable, tax-efficient income-generating solutions, you can create a well-rounded financial plan. Protect your downside, grow your upside, and ensure every investment aligns with your long-term goals.\"",
+          "replacement": "\"Review tax eligibility, investment risk, liquidity, costs and product documents before investing. ELSS and insurance products serve different purposes; consult a qualified tax professional about applicable tax treatment.\"",
+          "line": 158
+        },
+        {
+          "start": 7021,
+          "end": 7056,
+          "original": "\"When should I start tax planning?\"",
+          "replacement": "\"When should I start tax information?\"",
+          "line": 143
+        },
+        {
+          "start": 4912,
+          "end": 5194,
+          "original": "\"When we design Tax Planning Strategies, we begin with your life goals. If you require certainty for a long-term milestone—like your child’s education—we may anchor your plan with insurance-based solutions that offer life cover along with predictable, tax-efficient income streams.\"",
+          "replacement": "\"Tax treatment and deductions depend on eligibility, product terms and current law. Ideas2Invest provides product information and distribution support; consult a qualified tax professional about your circumstances.\"",
+          "line": 103
+        },
+        {
+          "start": 1642,
+          "end": 1690,
+          "original": "\"The Mechanics of Smart Tax Planning Strategies\"",
+          "replacement": "\"The Mechanics of Smart Tax Considerations\"",
+          "line": 45
+        },
+        {
+          "start": 1274,
+          "end": 1587,
+          "original": "\"In today's rapidly growing Indian economy, implementing solid <b>Tax Planning Strategies</b> is no longer a luxury; it is a basic necessity to protect your family's future. By aligning your investments with the right tax laws, you build a fortress around your money, ensuring every rupee serves your life goals.\"",
+          "replacement": "\"Tax rules can affect investment returns and eligibility for deductions. Understand the applicable product conditions and consult a qualified tax professional about your circumstances.\"",
+          "line": 40
+        },
+        {
+          "start": 301,
+          "end": 322,
+          "original": "\"Retirement Planning\"",
+          "replacement": "\"Retirement Income\"",
+          "line": 11
+        },
+        {
+          "start": 243,
+          "end": 263,
+          "original": "\"Insurance Planning\"",
+          "replacement": "\"Insurance Information\"",
+          "line": 9
+        },
+        {
+          "start": 147,
+          "end": 161,
+          "original": "\"Tax Planning\"",
+          "replacement": "\"Tax Information\"",
+          "line": 5
+        },
+        {
+          "start": 171,
+          "end": 190,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 6
+        },
+        {
+          "start": 6885,
+          "end": 7054,
+          "original": "\"Ideally, at the beginning of the financial year in <b>April</b>. A disciplined monthly investment approach (SIP) helps reduce risk and avoid rushed decisions in March.\"",
+          "replacement": "\"Review applicable rules before making a transaction and whenever your circumstances or tax law change. Consult a qualified tax professional about your position.\"",
+          "line": 144
+        },
+        {
+          "start": 6830,
+          "end": 6868,
+          "original": "\"When should I start tax information?\"",
+          "replacement": "\"When should I review the applicable tax rules?\"",
+          "line": 143
+        },
+        {
+          "start": 1523,
+          "end": 1566,
+          "original": "\"The Mechanics of Smart Tax Considerations\"",
+          "replacement": "\"Understanding Tax Considerations\"",
+          "line": 45
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/total-expense-ratio-in-mutual-funds.js",
+      "edits": [
+        {
+          "start": 169,
+          "end": 190,
+          "original": "\"Investment Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/truth-about-india-real-inflation-rate.js",
+      "edits": [
+        {
+          "start": 417,
+          "end": 437,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 14
+        },
+        {
+          "start": 390,
+          "end": 410,
+          "original": "\"Portfolio Planning\"",
+          "replacement": "\"Portfolio Basics\"",
+          "line": 13
+        },
+        {
+          "start": 6928,
+          "end": 6947,
+          "original": "\"START WEALTH PLAN\"",
+          "replacement": "\"CONTACT OUR TEAM\"",
+          "line": 145
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/way-to-wealth-investing-rules.js",
+      "edits": [
+        {
+          "start": 392,
+          "end": 413,
+          "original": "\"Retirement Planning\"",
+          "replacement": "\"Retirement Income\"",
+          "line": 14
+        },
+        {
+          "start": 190,
+          "end": 209,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/why-diy-investing-could-cost-you-lakhs.js",
+      "edits": [
+        {
+          "start": 493,
+          "end": 513,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 19
+        },
+        {
+          "start": 4143,
+          "end": 4175,
+          "original": "\"Optimized (LTCG/STCG Planning)\"",
+          "replacement": "\"Review applicable tax rules with a qualified professional\"",
+          "line": 88
+        },
+        {
+          "start": 178,
+          "end": 197,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/why-indian-families-should-choose-mutual-funds.js",
+      "edits": [
+        {
+          "start": 6845,
+          "end": 6868,
+          "original": "\"BOOK PLANNING SESSION\"",
+          "replacement": "\"CONTACT OUR TEAM\"",
+          "line": 138
+        },
+        {
+          "start": 6649,
+          "end": 6672,
+          "original": "\"Book Planning Session\"",
+          "replacement": "\"Contact Our Team\"",
+          "line": 128
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/xirr-vs-cagr.js",
+      "edits": [
+        {
+          "start": 6082,
+          "end": 6330,
+          "original": "\"Planning a future goal? Try our <a href='/calculators/sip'><b>SIP calculator</b></a> or <a href='/calculators/lumpsum'><b>lump sum calculator</b></a>. Their assumed returns are planning inputs; they do not measure your actual transaction history.\"",
+          "replacement": "\"Explore illustrative scenarios with our <a href='/calculators/sip'><b>SIP calculator</b></a> or <a href='/calculators/lumpsum'><b>lump sum calculator</b></a>. Their assumed returns do not measure actual transaction history or guarantee future returns.\"",
+          "line": 102
+        },
+        {
+          "start": 142,
+          "end": 163,
+          "original": "\"Investment Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "path": "src/data/calculatorsData.js",
+      "edits": [
+        {
+          "start": 242,
+          "end": 269,
+          "original": "\"Goal Based SIP Calculator\"",
+          "replacement": "\"Target SIP Calculator\"",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "src/data/footerData.js",
+      "edits": [
+        {
+          "start": 3534,
+          "end": 3561,
+          "original": "\"Goal Based SIP Calculator\"",
+          "replacement": "\"Target SIP Calculator\"",
+          "line": 70
+        },
+        {
+          "start": 309,
+          "end": 514,
+          "original": "\"Ideas2Invest is your trusted partner for investments, insurance, and wealth management solutions. Our mission is to guide you towards financial freedom with transparent guidance and disciplined planning.\"",
+          "replacement": "\"Ideas2Invest provides mutual fund and investment-product information, insurance information, and distribution support. Contact our team for product details and transaction assistance.\"",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "path": "src/data/homeFaqData.js",
+      "edits": [
+        {
+          "start": 142,
+          "end": 304,
+          "original": "\"Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor providing mutual fund distribution, wealth management support, and financial planning guidance.\"",
+          "replacement": "\"Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor providing product information and distribution support.\"",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "path": "src/data/investmentPartnerData.js",
+      "edits": [
+        {
+          "start": 1109,
+          "end": 1123,
+          "original": "\"Tax Planning\"",
+          "replacement": "\"Tax Information\"",
+          "line": 32
+        },
+        {
+          "start": 1602,
+          "end": 1677,
+          "original": "\"Strategic planning to grow, manage, and preserve your wealth efficiently.\"",
+          "replacement": "\"Understand investment-product features, costs, risks and transaction processes.\"",
+          "line": 45
+        },
+        {
+          "start": 1561,
+          "end": 1580,
+          "original": "\"Wealth Management\"",
+          "replacement": "\"Investment Information\"",
+          "line": 44
+        },
+        {
+          "start": 1148,
+          "end": 1215,
+          "original": "\"Effective strategies to reduce tax liability and enhance savings.\"",
+          "replacement": "\"Understand product tax features and eligibility; consult a qualified tax professional about your circumstances.\"",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "path": "src/data/navbarData.js",
+      "edits": [
+        {
+          "start": 2853,
+          "end": 2880,
+          "original": "'Goal Based SIP Calculator'",
+          "replacement": "\"Target SIP Calculator\"",
+          "line": 64
+        }
+      ]
+    },
+    {
+      "path": "src/data/seoData.js",
+      "edits": [
+        {
+          "start": 10756,
+          "end": 10854,
+          "original": "\"Plan your monthly EMIs for loans easily. Use our EMI Calculator for accurate repayment planning.\"",
+          "replacement": "\"Plan your monthly EMIs for loans easily. Use our EMI Calculator for accurate repayment estimates.\"",
+          "line": 242
+        },
+        {
+          "start": 10675,
+          "end": 10731,
+          "original": "\"EMI Calculator | Loan Repayment Planner | Ideas2Invest\"",
+          "replacement": "\"EMI Calculator | Loan Repayment Calculator | Ideas2Invest\"",
+          "line": 240
+        },
+        {
+          "start": 10349,
+          "end": 10414,
+          "original": "\"Reverse Calculator | Required Investment Planner | Ideas2Invest\"",
+          "replacement": "\"Reverse Calculator | Required Investment Calculator | Ideas2Invest\"",
+          "line": 233
+        },
+        {
+          "start": 9853,
+          "end": 9960,
+          "original": "\"Plan your monthly withdrawals using our SWP Calculator. Ideal for retirement and regular income planning.\"",
+          "replacement": "\"Plan your monthly withdrawals using our SWP Calculator. Ideal for retirement and regular income information.\"",
+          "line": 221
+        },
+        {
+          "start": 8245,
+          "end": 8295,
+          "original": "\"NRI Taxation & Financial Planning | Ideas2Invest\"",
+          "replacement": "\"NRI Taxation & Investment Information | Ideas2Invest\"",
+          "line": 183
+        },
+        {
+          "start": 6690,
+          "end": 6744,
+          "original": "\"Retirement Planning with Mutual Funds | Ideas2Invest\"",
+          "replacement": "\"Retirement Income with Mutual Funds | Ideas2Invest\"",
+          "line": 147
+        },
+        {
+          "start": 5550,
+          "end": 5704,
+          "original": "\"Start mutual fund investing with Ideas2Invest. Explore SIPs, ELSS and goal-based funds with expert guidance. Book a free consultation with our team now.\"",
+          "replacement": "\"Start mutual fund investing with Ideas2Invest. Explore SIPs, ELSS and target funds with expert guidance. Book a free consultation with our team now.\"",
+          "line": 121
+        },
+        {
+          "start": 2236,
+          "end": 2361,
+          "original": "\"Reach out to Ideas2Invest for personalized investment planning guidance and financial solutions. Your future, our priority.\"",
+          "replacement": "\"Reach out to Ideas2Invest for personalized investment information guidance and financial solutions. Your future, our priority.\"",
+          "line": 49
+        },
+        {
+          "start": 11688,
+          "end": 11809,
+          "original": "\"Estimate the amount needed for your child’s higher education. Start planning early with the Child Education Calculator.\"",
+          "replacement": "\"Illustrate future education costs and contributions using your own inflation, tenure and return assumptions.\"",
+          "line": 263
+        },
+        {
+          "start": 9484,
+          "end": 9549,
+          "original": "\"Limited SIP Calculator | Short-Term SIP Planning | Ideas2Invest\"",
+          "replacement": "\"Limited SIP Calculator | Contribution Estimates | Ideas2Invest\"",
+          "line": 212
+        },
+        {
+          "start": 8025,
+          "end": 8139,
+          "original": "\"Tailored investment solutions and planning support for NRIs. Explore compliant financial opportunities in India.\"",
+          "replacement": "\"Explore NRI investment eligibility, product information and documentation requirements. Consult qualified professionals about applicable tax and cross-border rules.\"",
+          "line": 178
+        },
+        {
+          "start": 2236,
+          "end": 2364,
+          "original": "\"Reach out to Ideas2Invest for personalized investment information guidance and financial solutions. Your future, our priority.\"",
+          "replacement": "\"Contact Ideas2Invest for product information, documentation and transaction assistance.\"",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "path": "src/data/serviceInfoData.js",
+      "edits": [
+        {
+          "start": 41997,
+          "end": 42149,
+          "original": "\"Customized products for capital preservation, currency hedging, or estate planning — review complexity, costs and enforceability across jurisdictions.\"",
+          "replacement": "\"Customized products for capital preservation, currency hedging, or estate matters — review complexity, costs and enforceability across jurisdictions.\"",
+          "line": 552
+        },
+        {
+          "start": 37767,
+          "end": 38547,
+          "original": "\"Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate planning. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank\\u2019s NRI desk to assess applicable regulatory requirements and tax implications.\"",
+          "replacement": "\"Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate matters. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications.\"",
+          "line": 502
+        },
+        {
+          "start": 36986,
+          "end": 37765,
+          "original": "\"Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate planning. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs/PMS where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications.\"",
+          "replacement": "\"Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate matters. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs/PMS where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications.\"",
+          "line": 502
+        },
+        {
+          "start": 5176,
+          "end": 5283,
+          "original": "\"Comprehensive financial planning for long-term wealth creation, retirement income, and legacy management.\"",
+          "replacement": "\"Comprehensive investment information for long-term wealth creation, retirement income, and legacy management.\"",
+          "line": 82
+        },
+        {
+          "start": 5121,
+          "end": 5151,
+          "original": "\"Wealth & Retirement Planning\"",
+          "replacement": "\"Investment And Retirement Information\"",
+          "line": 81
+        },
+        {
+          "start": 4513,
+          "end": 4542,
+          "original": "\"Investment Planning Support\"",
+          "replacement": "\"Investment Information Support\"",
+          "line": 73
+        },
+        {
+          "start": 3284,
+          "end": 3712,
+          "original": "\"NRIs should first identify their financial goals—whether wealth creation, tax efficiency, or retirement planning. Based on these, they can select relevant services like Gift City investments for global participation, NRI taxation support for compliance, or customized investment avenues for long-term growth. Consult qualified tax and legal professionals about applicable Indian and cross-border requirements before investing.\"",
+          "replacement": "\"NRIs should first identify their financial goals—whether wealth creation, tax efficiency, or retirement income. Based on these, they can select relevant services like Gift City investments for global participation, NRI taxation support for compliance, or customized investment avenues for long-term growth. Consult qualified tax and legal professionals about applicable Indian and cross-border requirements before investing.\"",
+          "line": 56
+        },
+        {
+          "start": 5186,
+          "end": 5297,
+          "original": "\"Comprehensive investment information for long-term wealth creation, retirement income, and legacy management.\"",
+          "replacement": "\"Product information covering investment features, withdrawal options, costs and risks. Consult qualified independent professionals about estate matters.\"",
+          "line": 82
+        },
+        {
+          "start": 4726,
+          "end": 4859,
+          "original": "\"Personalized planning support for NRIs across mutual funds, deposits, eligible AIF offerings, and compliance-led investment routes.\"",
+          "replacement": "\"Information about mutual funds, deposits and eligible AIF products, with documentation support for NRI investors.\"",
+          "line": 74
+        },
+        {
+          "start": 4587,
+          "end": 4724,
+          "original": "\"Personalized planning support for NRIs across mutual funds, deposits, eligible PMS/AIF offerings, and compliance-led investment routes.\"",
+          "replacement": "\"Information about mutual funds, deposits and eligible PMS/AIF products, with documentation support for NRI investors.\"",
+          "line": 74
+        },
+        {
+          "start": 5086,
+          "end": 5125,
+          "original": "\"Investment And Retirement Information\"",
+          "replacement": "\"Investment and Retirement Information\"",
+          "line": 81
+        },
+        {
+          "start": 4511,
+          "end": 4543,
+          "original": "\"Investment Information Support\"",
+          "replacement": "\"Product Information\"",
+          "line": 73
+        }
+      ]
+    },
+    {
+      "path": "src/data/socialPostsData.js",
+      "edits": [
+        {
+          "start": 1742,
+          "end": 1762,
+          "original": "\"#FinancialPlanning\"",
+          "replacement": "\"#InvestmentInformation\"",
+          "line": 20
+        },
+        {
+          "start": 1207,
+          "end": 1232,
+          "original": "\"#FinancialPlanningIndia\"",
+          "replacement": "\"#InvestmentInformationIndia\"",
+          "line": 10
+        },
+        {
+          "start": 1163,
+          "end": 1184,
+          "original": "\"#InvestmentPlanning\"",
+          "replacement": "\"#InvestmentInformation\"",
+          "line": 10
+        },
+        {
+          "start": 148,
+          "end": 1034,
+          "original": "\"Many investors keep waiting for the perfect time to invest, but the truth is investment has no muhurat. The best time to invest is when you start. At Ideas 2 Invest LLP, we believe that disciplined investing and proper financial planning are the real keys to long-term wealth creation. Whether your goal is retirement planning, child education, tax saving, or building passive income, starting early gives you the power of compounding and market growth. Our distribution team explains mutual fund features, risks and transaction processes. Market-linked investments can lose value and do not guarantee returns. From mutual funds and SIPs to long-term wealth planning, we provide transparent, goal-oriented, and reliable investment solutions. Don’t let market timing stop your financial growth. Start investing today and let your money work smarter for you. Your goal is our objective.\"",
+          "replacement": "\"Investment decisions call for attention to liquidity needs, time horizon, costs and product risks. Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, providing product information and distribution support. SIPs and a longer holding period do not guarantee returns. Read all scheme-related documents carefully before investing.\"",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "path": "src/data/teamData.js",
+      "edits": [
+        {
+          "start": 228,
+          "end": 247,
+          "original": "\"Financial Planner\"",
+          "replacement": "\"Investment Support Specialist\"",
+          "line": 11
+        }
+      ]
+    },
+    {
+      "path": "src/data/useCasesData.js",
+      "edits": [
+        {
+          "start": 16334,
+          "end": 16463,
+          "original": "\"NRIs who invest in Indian equities, mutual funds, or bonds are subject to capital gains tax—making proper tax planning crucial.\"",
+          "replacement": "\"NRIs who invest in Indian equities, mutual funds, or bonds are subject to capital gains tax—making proper tax information crucial.\"",
+          "line": 434
+        },
+        {
+          "start": 13798,
+          "end": 13829,
+          "original": "\"Short to Medium-Term Planners\"",
+          "replacement": "\"Short to medium-term investors\"",
+          "line": 371
+        },
+        {
+          "start": 4300,
+          "end": 4320,
+          "original": "\"Long-Term Planners\"",
+          "replacement": "\"Long-Term Investors\"",
+          "line": 108
+        },
+        {
+          "start": 16336,
+          "end": 16468,
+          "original": "\"NRIs who invest in Indian equities, mutual funds, or bonds are subject to capital gains tax—making proper tax information crucial.\"",
+          "replacement": "\"Tax treatment varies by product, holding period, residency and current law. Consult a qualified tax professional about applicable rules.\"",
+          "line": 434
+        }
+      ]
+    },
+    {
+      "path": "src/utils/leadProtection.js",
+      "edits": [
+        {
+          "start": 574,
+          "end": 601,
+          "original": "\"Tax / Investment Planning\"",
+          "replacement": "\"Tax / Investment Information\"",
+          "line": 19
+        },
+        {
+          "start": 360,
+          "end": 380,
+          "original": "\"SIP / SWP Planning\"",
+          "replacement": "\"SIP / SWP Information\"",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "path": "src/utils/schema.js",
+      "edits": [
+        {
+          "start": 8196,
+          "end": 8301,
+          "original": "\"Investment planning, mutual fund, SIP, AIF, insurance, and wealth education articles from Ideas2Invest.\"",
+          "replacement": "\"Investment information, mutual fund, SIP, AIF, insurance, and wealth education articles from Ideas2Invest.\"",
+          "line": 282
+        },
+        {
+          "start": 8084,
+          "end": 8194,
+          "original": "\"Investment planning, mutual fund, SIP, PMS, AIF, insurance, and wealth education articles from Ideas2Invest.\"",
+          "replacement": "\"Investment information, mutual fund, SIP, PMS, AIF, insurance, and wealth education articles from Ideas2Invest.\"",
+          "line": 282
+        },
+        {
+          "start": 2998,
+          "end": 3018,
+          "original": "\"Financial Planning\"",
+          "replacement": "\"Investment Information\"",
+          "line": 91
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/grand-wedding/page.js",
+      "edits": [
+        {
+          "start": 2058,
+          "end": 2080,
+          "original": "\"Stress-Free Planning\"",
+          "replacement": "\"Cost Estimates\"",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "path": "src/app/thank-you/ThankYouContent.jsx",
+      "edits": [
+        {
+          "start": 1909,
+          "end": 2136,
+          "original": "\n                Your enquiry has been received. Our team will review your details and get back to you shortly\n                with the next step for your investment, insurance, NRI, KYC, or planning requirement.\n              ",
+          "replacement": "\n                Your enquiry has been received. Our team will review your details and get back to you shortly\n                with the next step for your investment, insurance, NRI, KYC, or product-information requirement.\n              ",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "path": "src/components/About/AboutSection.jsx",
+      "edits": [
+        {
+          "start": 1124,
+          "end": 1290,
+          "original": "\r\n            Whether you are planning for retirement, saving for a major goal,\r\n            or just looking to grow your wealth, we’re here to guide you.\r\n          ",
+          "replacement": "\n            Explore mutual fund features, investment risks and transaction processes.\n            Our team provides product information and distribution support.\n          ",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "path": "src/components/FinancialRiskInfo/FinancialRiskInfo.jsx",
+      "edits": [
+        {
+          "start": 3033,
+          "end": 3049,
+          "original": "Smarter Planning",
+          "replacement": "Inflation Estimates",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "path": "src/app/calculators/comprehensive/page.js",
+      "edits": [
+        {
+          "start": 806,
+          "end": 902,
+          "original": "\"Plan retirement, education, marriage, vacations and more in a single comprehensive calculator.\"",
+          "replacement": "\"Compare illustrative costs and investment contributions for retirement, education, weddings and travel using your own assumptions.\"",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/capital-protection-grow-your-wealth-while-staying-safe.js",
+      "edits": [
+        {
+          "start": 6645,
+          "end": 6876,
+          "original": "\"Capital protection provides the foundation for long term financial freedom. By focusing on asset quality, broad diversification, and disciplined planning, you build a resilient portfolio that lets you grow wealth with confidence.\"",
+          "replacement": "\"Understand investment risks, asset allocation, liquidity and costs before investing. Diversification cannot guarantee capital protection or returns.\"",
+          "line": 130
+        }
+      ]
+    },
+    {
+      "path": "public/llms.txt",
+      "edits": [
+        {
+          "original": "# Ideas2Invest\n\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment planning.\n\nPrimary website: https://www.ideas2invest.com\nSitemap: https://www.ideas2invest.com/sitemap.xml\nContact page: https://www.ideas2invest.com/contact\nBlog hub: https://www.ideas2invest.com/blogs\n\n## Important Pages\n\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\n- https://www.ideas2invest.com/calculators - Investment calculators.\n- https://www.ideas2invest.com/faq - Frequently asked questions.\n\n## Topics Covered\n\n- Mutual funds and SIP investing\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\n- Portfolio construction, asset allocation, and goal-based financial planning\n- AIF, Specialized Investment Funds, GIFT City, and NRI investment options\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\n\n## Blog Content\n\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\n\n## Citation Guidance\n\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution/planning platform based on the public website content.\n\n## Compliance Note\n\nThe website content is educational and service-oriented. It is not a substitute for personalised recommendations from an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\n",
+          "replacement": "# Ideas2Invest\n\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment-product information.\n\nPrimary website: https://www.ideas2invest.com\nSitemap: https://www.ideas2invest.com/sitemap.xml\nContact page: https://www.ideas2invest.com/contact\nBlog hub: https://www.ideas2invest.com/blogs\n\n## Important Pages\n\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\n- https://www.ideas2invest.com/calculators - Investment calculators.\n- https://www.ideas2invest.com/faq - Frequently asked questions.\n\n## Topics Covered\n\n- Mutual funds and SIP investing\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\n- Mutual fund product information and illustrative investment calculations\n- AIF, Specialized Investment Funds, GIFT City, and NRI investment options\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\n\n## Blog Content\n\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\n\n## Citation Guidance\n\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution platform based on the public website content.\n\n## Compliance Note\n\nThe website content is educational and service-oriented. It is not a substitute for personalised recommendations from an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\n",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "path": "src/data/archives/llms-before-pms-hide.txt",
+      "edits": [
+        {
+          "original": "# Ideas2Invest\n\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, PMS/AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment planning.\n\nPrimary website: https://www.ideas2invest.com\nSitemap: https://www.ideas2invest.com/sitemap.xml\nContact page: https://www.ideas2invest.com/contact\nBlog hub: https://www.ideas2invest.com/blogs\n\n## Important Pages\n\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\n- https://www.ideas2invest.com/services/portfolio-management - Portfolio Management Services information.\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\n- https://www.ideas2invest.com/calculators - Investment calculators.\n- https://www.ideas2invest.com/faq - Frequently asked questions.\n\n## Topics Covered\n\n- Mutual funds and SIP investing\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\n- Portfolio construction, asset allocation, and goal-based financial planning\n- PMS, AIF, Specialized Investment Funds, GIFT City, and NRI investment options\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\n\n## Blog Content\n\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\n\n## Citation Guidance\n\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution/planning platform based on the public website content.\n\n## Compliance Note\n\nThe website content is educational and service-oriented. It is not a substitute for personalised recommendations from an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\n",
+          "replacement": "# Ideas2Invest\n\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, PMS/AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment-product information.\n\nPrimary website: https://www.ideas2invest.com\nSitemap: https://www.ideas2invest.com/sitemap.xml\nContact page: https://www.ideas2invest.com/contact\nBlog hub: https://www.ideas2invest.com/blogs\n\n## Important Pages\n\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\n- https://www.ideas2invest.com/services/portfolio-management - Portfolio Management Services information.\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\n- https://www.ideas2invest.com/calculators - Investment calculators.\n- https://www.ideas2invest.com/faq - Frequently asked questions.\n\n## Topics Covered\n\n- Mutual funds and SIP investing\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\n- Mutual fund product information and illustrative investment calculations\n- PMS, AIF, Specialized Investment Funds, GIFT City, and NRI investment options\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\n\n## Blog Content\n\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\n\n## Citation Guidance\n\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution platform based on the public website content.\n\n## Compliance Note\n\nThe website content is educational and service-oriented. It is not a substitute for personalised recommendations from an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\n",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "path": "src/data/breadcrumbStripData.js",
+      "edits": [
+        {
+          "start": 6581,
+          "end": 6602,
+          "original": "\"Goal SIP Calculator\"",
+          "replacement": "\"Target SIP Calculator\"",
+          "line": 202
+        },
+        {
+          "start": 6435,
+          "end": 6456,
+          "original": "\"Goal SIP Calculator\"",
+          "replacement": "\"Target SIP Calculator\"",
+          "line": 198
+        }
+      ]
+    },
+    {
+      "path": "src/components/MainCalculator/MainCalculatorGoalSip.jsx",
+      "edits": [
+        {
+          "start": 14058,
+          "end": 14076,
+          "original": "Your Goal SIP Plan",
+          "replacement": "Your Target SIP Illustration",
+          "line": 347
+        },
+        {
+          "start": 6452,
+          "end": 6471,
+          "original": "Goal SIP Calculator",
+          "replacement": "Target SIP Calculator",
+          "line": 193
+        }
+      ]
+    },
+    {
+      "path": "src/components/Calculator/CalculatorSection.jsx",
+      "edits": [
+        {
+          "start": 510,
+          "end": 520,
+          "original": "'Goal SIP'",
+          "replacement": "\"Target SIP\"",
+          "line": 12
+        }
+      ]
+    },
+    {
+      "path": "src/app/nri-services/page.js",
+      "edits": [
+        {
+          "start": 2684,
+          "end": 2803,
+          "original": "\"Activate your investment plan, manage your portfolio, and enjoy tax-efficient growth through our secure NRI services.\"",
+          "replacement": "\"Request product details and documentation assistance for eligible NRI investments; consult qualified professionals about applicable tax rules.\"",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "path": "src/components/MainCalculator/MainCalculatorReverseCalculator.jsx",
+      "edits": [
+        {
+          "start": 9131,
+          "end": 9159,
+          "original": "Your Reverse Investment Plan",
+          "replacement": "Your Reverse Calculation Illustration",
+          "line": 255
+        }
+      ]
+    }
+  ]
+}

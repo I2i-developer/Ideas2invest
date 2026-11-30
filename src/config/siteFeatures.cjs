@@ -8,11 +8,13 @@ const siteFeatures = Object.freeze({
   byTheNumbers: false,
   aboutJourney: false,
   aboutCompanyAndDirectorsNav: false,
+  planningServices: false,
 });
 
 const hiddenRouteRedirects = [
   ...(!siteFeatures.financialRiskMeter ? [{ source: '/calculators/financial-risk-meter', destination: '/calculators' }] : []),
   ...(!siteFeatures.pms ? [{ source: '/services/portfolio-management', destination: '/services' }] : []),
+  ...(!siteFeatures.planningServices ? [{ source: '/blogs/goal-based-financial-planning', destination: '/blogs' }] : []),
 ];
 const hiddenRoutes = hiddenRouteRedirects.map(route => route.source);
 
@@ -28,9 +30,13 @@ function publicPhoneText(text) {
   return siteFeatures.publicPhoneNumbers ? text : text.replace(/\n\u2022 Phone:[^\n]*/g, '');
 }
 
+function isPlanningContentVisible(text = '') {
+  return siteFeatures.planningServices || !/\bplann(?:ing|ers?)\b|goal[\s-]+(?:based|driven|oriented)/i.test(text);
+}
+
 function isPublicRoute(value = '') {
   const pathname = value.split(/[?#]/)[0].replace(/\/+$/, '') || '/';
   return !hiddenRoutes.some(route => pathname === route || pathname.startsWith(route + '/'));
 }
 
-module.exports = { siteFeatures, hiddenRoutes, hiddenRouteRedirects, isPublicRoute, pmsCopy, isPmsVisible, publicPhoneText };
+module.exports = { siteFeatures, hiddenRoutes, hiddenRouteRedirects, isPublicRoute, pmsCopy, isPmsVisible, publicPhoneText, isPlanningContentVisible };

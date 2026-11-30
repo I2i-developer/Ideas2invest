@@ -36,7 +36,7 @@ export default function WeddingCalculator() {
             icon: "/assets/icons/rising-cost.png",
         },
         {
-            title: "Stress-Free Planning",
+            title: "Cost Estimates",
             description: "Focus on celebrations while being financially prepared for every detail.",
             icon: "/assets/icons/stress-free.png",
         },

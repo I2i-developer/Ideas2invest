@@ -8,7 +8,7 @@ export const blog = {
     "Investing Basics",
     "Personal Finance",
     "Wealth Building",
-    "Financial Planning",
+    "Investment Information",
     "SIP Investing",
     "Portfolio Diversification",
     "Beginner Investing"

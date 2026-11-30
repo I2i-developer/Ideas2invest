@@ -181,7 +181,7 @@ export default function ComprehensiveCalculator() {
         totalFuture,
       },
       generatedAt: new Date().toISOString(),
-      note: "Assumptions: inflation and returns are nominal. This is an indicative plan.",
+      note: "Assumptions: inflation and returns are nominal. This is an illustrative calculation.",
     });
 
     // Smooth scroll to the results section after setting results
@@ -207,7 +207,7 @@ export default function ComprehensiveCalculator() {
     <div className={styles.page}>
       <motion.header initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className={styles.hero}>
         <h1>Comprehensive Financial Calculator</h1>
-        <p>Combine <strong>Retirement</strong>, <strong>Education</strong>, <strong>Marriage</strong>, <strong>Vacations</strong>, <strong>Term Cover</strong> and <strong>Custom Goals</strong> into a single plan. Inflation-adjusted targets, SIP + lumpsum mix and optimization for existing savings.</p>
+        <p>Combine <strong>Retirement</strong>, <strong>Education</strong>, <strong>Marriage</strong>, <strong>Vacations</strong>, <strong>Term Cover</strong> and <strong>Custom Goals</strong> in one illustrative calculation. Results use the assumptions you enter and do not assess product suitability or guarantee returns.</p>
         <div className={styles.heroActions}>
           <button className={styles.secondaryBtn} onClick={loadExampleBalu}>Load an Example</button>
           {/* <button className={styles.primaryBtn} onClick={calculateAll}>Calculate Plan</button> */}
@@ -289,7 +289,7 @@ export default function ComprehensiveCalculator() {
             <div ref={reportRef} id="report-to-pdf" />
           </div>
         </section>
-      <button className={styles.primaryBtn} onClick={calculateAll}>Calculate Plan</button>
+      <button className={styles.primaryBtn} onClick={calculateAll}>Calculate Estimates</button>
       </main>
     </div>
   );

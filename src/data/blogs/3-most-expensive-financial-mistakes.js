@@ -2,7 +2,7 @@ export const blog = {
   slug: "3-most-expensive-financial-mistakes-indians-make",
   title: "The 3 Most Expensive Financial Mistakes Indians Make",
   category: [
-    "Financial Planning",
+    "Investment Information",
     "Wealth Preservation",
     "Personal Finance India",
     "Risk Management",
@@ -61,7 +61,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "At <b>Ideas2Invest</b>, we map your Provident Fund directly to your long-term, non-negotiable retirement goals as part of robust <a href='/blogs/goal-based-financial-planning'><b>goal-based financial planning</b></a>. Consider the applicable transfer and withdrawal rules when changing jobs; transferring eligible balances may help preserve retirement savings."
+      text: "Provident Fund transfer and withdrawal rules can affect retirement savings. Review the applicable requirements when changing jobs; transferring eligible balances may help preserve retirement savings."
     },
 
     {
@@ -182,11 +182,11 @@ export const blog = {
   ],
   actions: {
     primary: {
-      label: "GOAL PLANNING CALCULATOR",
+      label: "EXPLORE CALCULATORS",
       href: "/calculators/goal-sip"
     },
     secondary: {
-      label: "BOOK PLANNING SESSION",
+      label: "CONTACT OUR TEAM",
       href: "/contact"
     }
   }

@@ -31,7 +31,7 @@ export default function EmiCalculator() {
             icon: "/assets/icons/repayment.png",
         },
         {
-            title: "Smart Financial Planning",
+            title: "Loan Repayment Estimates",
             description: "Adjust loan amount, tenure, or interest rate to fit your budget.",
             icon: "/assets/icons/planning.png",
         },

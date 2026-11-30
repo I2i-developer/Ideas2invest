@@ -1,6 +1,7 @@
 "use client";
 import styles from "./StrategicPlanningProcess.module.css";
 import Image from "next/image";
+import visibility from "@/config/siteFeatures.cjs";
 
 const steps = [
     {
@@ -36,6 +37,7 @@ const steps = [
 ];
 
 const StrategicPlanningProcessSection = () => {
+    if (!visibility.siteFeatures.planningServices) return null;
     return (
         <section className={styles.section}>
             <h2 className={styles.heading}>Strategic Planning Process</h2>

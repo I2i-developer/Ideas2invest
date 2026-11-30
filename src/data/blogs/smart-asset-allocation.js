@@ -3,8 +3,8 @@ export const blog = {
   title: "Smart Asset Allocation: How to Balance Risk and Reward",
   category: [
     "Investment Strategy",
-    "Wealth Management",
-    "Portfolio Planning",
+    "Investment Information",
+    "Portfolio Basics",
     "Personal Finance India",
     "Financial Basics",
     "Risk Management"
@@ -110,7 +110,7 @@ export const blog = {
     {
       type: "faq",
       question: "What is the 'Rule of 100' or '120'?",
-      answer: "It suggests subtracting your age from 100 (or 120) to find your equity percentage. While a good start, modern planning requires a more personalized <a href='/blogs/truth-about-india-real-inflation-rate'><b>view of the impact of inflation</b></a>."
+      answer: "Age-based rules are rough illustrations and cannot assess individual suitability. Consider the <a href='/blogs/truth-about-india-real-inflation-rate'><b>effect of inflation</b></a>, liquidity needs and capacity for loss; a rule of thumb is not a personalised recommendation."
     },
     {
       type: "faq",

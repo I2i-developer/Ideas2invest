@@ -53,7 +53,7 @@ const serviceInfoData = {
             "Globally compliant, tax-efficient, and transparent processes",
         ],
         howToChoose:
-            "NRIs should first identify their financial goals—whether wealth creation, tax efficiency, or retirement planning. Based on these, they can select relevant services like Gift City investments for global participation, NRI taxation support for compliance, or customized investment avenues for long-term growth. Consult qualified tax and legal professionals about applicable Indian and cross-border requirements before investing.",
+            "NRIs should first identify their financial goals—whether wealth creation, tax efficiency, or retirement income. Based on these, they can select relevant services like Gift City investments for global participation, NRI taxation support for compliance, or customized investment avenues for long-term growth. Consult qualified tax and legal professionals about applicable Indian and cross-border requirements before investing.",
         waysToInvest: [
             {
                 title: "Gift City Opportunities",
@@ -70,16 +70,16 @@ const serviceInfoData = {
         ],
         types: [
             {
-                title: "Investment Planning Support",
-                desc: visibility.pmsCopy("Personalized planning support for NRIs across mutual funds, deposits, eligible PMS/AIF offerings, and compliance-led investment routes.", "Personalized planning support for NRIs across mutual funds, deposits, eligible AIF offerings, and compliance-led investment routes."),
+                title: "Product Information",
+                desc: visibility.pmsCopy("Information about mutual funds, deposits and eligible PMS/AIF products, with documentation support for NRI investors.", "Information about mutual funds, deposits and eligible AIF products, with documentation support for NRI investors."),
             },
             {
                 title: "Taxation & Compliance",
                 desc: "Dedicated taxation support including filing, exemptions, DTAA benefits, and regulatory compliance.",
             },
             {
-                title: "Wealth & Retirement Planning",
-                desc: "Comprehensive financial planning for long-term wealth creation, retirement income, and legacy management.",
+                title: "Investment and Retirement Information",
+                desc: "Product information covering investment features, withdrawal options, costs and risks. Consult qualified independent professionals about estate matters.",
             },
         ],
     },
@@ -499,7 +499,7 @@ const serviceInfoData = {
             "Ability to optimise tax through DTAA provisions and careful product/account selection (consult a qualified tax professional)",
         ],
         howToChoose:
-            visibility.pmsCopy("Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate planning. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs/PMS where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications.", "Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate planning. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank\u2019s NRI desk to assess applicable regulatory requirements and tax implications."),
+            visibility.pmsCopy("Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate matters. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs/PMS where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications.", "Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate matters. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications."),
         waysToInvest: [
             {
                 title: "NRE / NRO / FCNR Bank Accounts & FDs",
@@ -549,7 +549,7 @@ const serviceInfoData = {
             },
             {
                 title: "Structured Products & Insurance-linked Solutions",
-                desc: "Customized products for capital preservation, currency hedging, or estate planning — review complexity, costs and enforceability across jurisdictions.",
+                desc: "Customized products for capital preservation, currency hedging, or estate matters — review complexity, costs and enforceability across jurisdictions.",
             },
         ],
     },

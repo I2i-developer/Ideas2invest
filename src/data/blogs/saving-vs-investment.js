@@ -2,14 +2,14 @@ export const blog = {
   slug: "savings-vs-investing-guide-2026",
   title: "Savings vs Investing: The Simple Path to Building Long-Term Wealth",
   category: [
-    "Financial Planning",
+    "Investment Information",
     "Wealth Building",
     "Investing Basics",
     "Personal Finance India",
     "Money Management",
     "Beginner Investing",
     "Inflation Strategy",
-    "Retirement Planning",
+    "Retirement Income",
     "Capital Growth",
     "Savings Tips"
   ],

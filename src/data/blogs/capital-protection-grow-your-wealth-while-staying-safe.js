@@ -127,7 +127,7 @@ export const blog = {
     },
     {
       type: "conclusion",
-      text: "Capital protection provides the foundation for long term financial freedom. By focusing on asset quality, broad diversification, and disciplined planning, you build a resilient portfolio that lets you grow wealth with confidence."
+      text: "Understand investment risks, asset allocation, liquidity and costs before investing. Diversification cannot guarantee capital protection or returns."
     },
     {
       type: "cta",

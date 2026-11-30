@@ -2,7 +2,7 @@ export const blog = {
   slug: "why-diy-investing-could-cost-you-lakhs",
   title: "The Invisible Cost of DIY: Why Managing Your Own Money Could Cost You Lakhs",
   category: [
-    "Wealth Management",
+    "Investment Information",
     "Investment Strategy",
     "Financial Psychology",
     "Personal Finance India",
@@ -16,7 +16,7 @@ export const blog = {
     "Behavioral Finance",
     "Mutual Funds",
     "Portfolio Review",
-    "Financial Planning",
+    "Investment Information",
     "Alpha",
     "Ideas2Invest"
   ],
@@ -85,7 +85,7 @@ export const blog = {
         headers: ["Feature", "DIY Investing", "Ideas2Invest Guidance"],
         rows: [
           ["<b>Decision Basis</b>", "Emotion & Trends", "Data & Goal-Linked Logic"],
-          ["<b>Tax Efficiency</b>", "Often Ignored", "Optimized (LTCG/STCG Planning)"],
+          ["<b>Tax Efficiency</b>", "Often Ignored", "Review applicable tax rules with a qualified professional"],
           ["<b>Risk Control</b>", "Minimal/Manual", "Institutional Asset Allocation"],
           ["<b>During Market Crash</b>", "High Panic Risk", "Disciplined Rebalancing"]
         ]

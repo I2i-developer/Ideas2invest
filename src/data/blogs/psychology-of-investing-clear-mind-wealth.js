@@ -10,7 +10,7 @@ export const blog = {
     "Indian Economy 2026",
     "Personal Finance India",
     "Risk Management",
-    "Financial Planning",
+    "Investment Information",
     "Asset Allocation",
     "Behavioral Finance"
   ],

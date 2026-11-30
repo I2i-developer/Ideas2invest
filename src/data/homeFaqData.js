@@ -3,7 +3,7 @@ export const homeFaqData = [
   {
     question: "What is Ideas2Invest?",
     answer:
-      "Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor providing mutual fund distribution, wealth management support, and financial planning guidance.",
+      "Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor providing product information and distribution support.",
   },
   {
     question: "Do you provide free consultations?",

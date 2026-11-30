@@ -36,7 +36,7 @@ export default function SipTopupCalculator() {
             icon: "/assets/icons/flexibility.png",
         },
         {
-            title: "Goal-Oriented Growth",
+            title: "Investment Growth",
             description: "Achieve big financial goals like retirement or children’s education sooner.",
             icon: "/assets/icons/goal-growth.png",
         },

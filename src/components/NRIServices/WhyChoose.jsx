@@ -6,7 +6,7 @@ export default function WhyChoose() {
       id: 1,
       title: "15+ Years of Expertise",
       description:
-        "Proven experience in NRI wealth management, investment planning support, and tax compliance.",
+        "Information and process support for NRI investment enquiries; tax matters require an appropriately qualified professional.",
       icon: "/assets/images/icons/expertise.svg",
     },
     {
@@ -20,7 +20,7 @@ export default function WhyChoose() {
       id: 3,
       title: "Tailored Solutions",
       description:
-        "Customized strategies for wealth creation, retirement planning, and cross-border investment management.",
+        "Product information and documentation assistance for eligible NRI investment routes.",
       icon: "/assets/images/icons/tailored.svg",
     },
     {

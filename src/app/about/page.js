@@ -23,6 +23,7 @@ import InvestmentPartnerSection from "@/components/InvestmentPartner/InvestmentP
 import JsonLd from "@/components/JsonLd/JsonLd";
 import directorsData from "@/data/directorsData";
 import { createPersonSchemas } from "@/utils/schema";
+import visibility from "@/config/siteFeatures.cjs";
 
 export const metadata = createPageMetadata(seoData["/about"]);
 
@@ -48,7 +49,7 @@ export default function About() {
       <CtaStripSection />
       <InvestmentPartnerSection />
       <BenefitsSection />
-      <JourneySection />
+      {visibility.siteFeatures.aboutJourney && <JourneySection />}
       {/* <TeamSection /> */}
       {/* <AwardsRecognition /> */}
       <DownloadAppSection />

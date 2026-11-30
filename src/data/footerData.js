@@ -18,8 +18,8 @@ export const footerData = {
       "Ideas2Invest is your trusted partner for investments, insurance, and wealth management solutions. Our mission is to guide you towards financial freedom with transparent guidance and disciplined planning.",
     address: "B 244, Block B, Naraina Industrial Area Phase-1, Naraina, New Delhi, 110028",
     email: "info@ideas2invest.in",
-    phone1: "+91 9810353354",
-    phone2: "+91 9711119175",
+    phone1: visibility.siteFeatures.publicPhoneNumbers ? "+91 9810353354" : null,
+    phone2: visibility.siteFeatures.publicPhoneNumbers ? "+91 9711119175" : null,
     socialLinks: [
       { icon: "FaFacebookF", url: "https://www.facebook.com/ideas2investt/" },
       { icon: "FaXTwitter", url: "https://twitter.com" },

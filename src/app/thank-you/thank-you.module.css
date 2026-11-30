@@ -160,7 +160,7 @@
   width: min(1008px, 100%);
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--support-columns, 3), minmax(0, 1fr));
   gap: 16.2px;
 }
 

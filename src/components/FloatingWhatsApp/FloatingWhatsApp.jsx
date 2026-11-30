@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import styles from "./FloatingWhatsApp.module.css";
+import visibility from "@/config/siteFeatures.cjs";
 
 export default function FloatingWhatsApp({
     phone = "9711119175",
@@ -9,6 +10,8 @@ export default function FloatingWhatsApp({
     companyName = "Ideas2Invest"
 }) {
     const [hover, setHover] = useState(false);
+
+    if (!visibility.siteFeatures.publicPhoneNumbers) return null;
 
     const digits = String(phone).replace(/\D/g, "");
     const finalMessage = `${message}\n\n— Sent from ${companyName} Website`;

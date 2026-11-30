@@ -4,6 +4,7 @@ import { useEffect, useState, useRef } from "react";
 import counterData from "@/data/counterData";
 import { motion, useInView } from "framer-motion";
 import Image from "next/image";
+import visibility from "@/config/siteFeatures.cjs";
 
 const Counter = ({ number, suffix, inView }) => {
   const [count, setCount] = useState(0);
@@ -37,7 +38,7 @@ const Counter = ({ number, suffix, inView }) => {
   );
 };
 
-const CounterSection = () => {
+const CounterSectionContent = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: false, amount: 0.4 });
 
@@ -101,4 +102,6 @@ const CounterSection = () => {
   );
 };
 
-export default CounterSection;
+export default function CounterSection() {
+  return visibility.siteFeatures.byTheNumbers ? <CounterSectionContent /> : null;
+}

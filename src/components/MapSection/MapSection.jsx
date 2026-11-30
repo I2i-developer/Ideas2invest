@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import styles from "./MapSection.module.css";
 import { MapPin, Phone, Mail } from "lucide-react";
+import visibility from "@/config/siteFeatures.cjs";
 
 const MapSection = () => {
   return (
@@ -23,11 +24,11 @@ const MapSection = () => {
             <MapPin className={styles.icon} />
             <span>B 244, Block B, Naraina Industrial Area Phase 1, Naraina, New Delhi, 110028</span>
           </div>
-          <div className={styles.infoItem}>
+          {visibility.siteFeatures.publicPhoneNumbers && <div className={styles.infoItem}>
             <Phone className={styles.icon} />
             <Link href="tel:9810353354">+91 9810353354</Link>
             <Link href="tel:9711119175">+91 9711119175</Link>
-          </div>
+          </div>}
           <div className={styles.infoItem}>
             <Mail className={styles.icon} />
             <Link href="mailto:info@ideas2invest.in">info@ideas2invest.in</Link>

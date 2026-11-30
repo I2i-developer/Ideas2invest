@@ -8,6 +8,9 @@ const visibility = require('../src/config/siteFeatures.cjs');
 (async () => {
   assert.equal(visibility.siteFeatures.financialRiskMeter, false);
   assert.equal(visibility.siteFeatures.pms, false);
+  assert.equal(visibility.siteFeatures.publicPhoneNumbers, false);
+  const contactText = 'Email: info@example.com\n\u2022 Phone: +91 9810353354 or +91 9711119175\n\u2022 Address: New Delhi';
+  assert.equal(visibility.publicPhoneText(contactText), 'Email: info@example.com\n\u2022 Address: New Delhi');
   for (const suffix of ['', '/', '?source=old-link', '#results', '/results']) {
     assert.equal(visibility.isPublicRoute('/calculators/financial-risk-meter' + suffix), false);
   }
@@ -43,5 +46,9 @@ const visibility = require('../src/config/siteFeatures.cjs');
   assert.equal(pmsRestored.module.exports.isPublicRoute('/calculators/financial-risk-meter'), false);
   assert.equal(pmsRestored.module.exports.pmsCopy('PMS / AIF', 'AIF'), 'PMS / AIF');
   assert.equal(pmsRestored.module.exports.isPmsVisible('PMS'), true);
+  const phonesRestored = { module: { exports: {} } };
+  vm.runInNewContext(fs.readFileSync(path.resolve('src/config/siteFeatures.cjs'), 'utf8').replace('publicPhoneNumbers: false', 'publicPhoneNumbers: true'), phonesRestored);
+  assert.equal(phonesRestored.module.exports.publicPhoneText(contactText), contactText);
+  assert.equal(phonesRestored.module.exports.siteFeatures.pms, false);
   console.log('Visibility checks passed: hidden routes, temporary redirects, sitemap exclusion and reversible restoration.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

@@ -62,6 +62,7 @@ import Link from "next/link";
 import styles from "./ContactCards.module.css";
 import { motion } from "framer-motion";
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import visibility from "@/config/siteFeatures.cjs";
 
 const contactInfo = [
   {
@@ -85,7 +86,7 @@ const contactInfo = [
     link: "https://maps.app.goo.gl/eZMTWZx2jrAnpYL29",
     cornerImage: "/assets/images/icons/card-corner-top-left.png"
   }
-];
+].filter(item => visibility.siteFeatures.publicPhoneNumbers || !item.link.startsWith('tel:'));
 
 export default function ContactCards() {
   return (

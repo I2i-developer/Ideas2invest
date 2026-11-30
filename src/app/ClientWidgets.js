@@ -22,7 +22,7 @@ export default function ClientWidgets() {
       `}</Script>
       <GoogleAnalyticsTracker />
       {visibility.siteFeatures.pms && <SifPosterModal />}
-      <FloatingWhatsApp />
+      {visibility.siteFeatures.publicPhoneNumbers && <FloatingWhatsApp />}
       {visibility.siteFeatures.aiAssistant && <AiAssistant />}
       <VercelMonitoring />
     </>

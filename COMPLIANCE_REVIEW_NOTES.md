@@ -4,7 +4,14 @@ These changes reduce identified public-content risks. They are not a certificati
 
 ## Reversible visibility controls
 
-`src/config/siteFeatures.cjs` is the single control point. The current inventory and restoration instructions are maintained in [HIDDEN_FEATURES.md](HIDDEN_FEATURES.md). Four features are currently paused:
+`src/config/siteFeatures.cjs` is the single control point. The current inventory and restoration instructions are maintained in [HIDDEN_FEATURES.md](HIDDEN_FEATURES.md). Eight independently controlled features are currently paused:
+
+- `aboutCompanyAndDirectorsNav`: the specific About Company and Directors submenu entry is hidden in desktop and mobile navigation. This does not hide the parent About Us link or restrict access to the About page.
+
+- `aboutJourney`: the full “Big Journeys Begin With Small Steps” timeline section is hidden from the About page, with its original component and content preserved.
+
+- `byTheNumbers`: the company statistics section is temporarily hidden globally at its component boundary; original data and animations are preserved.
+- `publicPhoneNumbers`: both business numbers, call links, phone-bearing WhatsApp shortcuts and structured-data telephone values are hidden. Email contact and enquiry forms remain available. Original values and functionality remain available through the switch.
 
 - `pms`: PMS pages, links, mixed-page copy, FAQs, comparisons, public metadata and enquiry choices are temporarily hidden. Direct service-page visits redirect to `/services`. Original implementation and wording remain in source. The original machine-readable summary is archived under `src/data/archives/llms-before-pms-hide.txt`.
 
@@ -56,3 +63,10 @@ The build was verified in an isolated copy outside OneDrive to avoid filesystem 
 - The SIF poster images were visually inspected and preserved; their PMS wording is why the popup is paused with PMS.
 - Targeted linting reported no errors. The previously existing `jsx-a11y/alt-text` warning on the poster's image spread remains; that image receives its alt text through `getImageProps` and the popup is currently hidden.
 - Full-content screenshots and code-graph updates were completed locally. No production deployment was performed.
+
+## Public phone visibility validation on 30 November 2026
+
+- Production build, visibility/restoration tests and existing lead-protection tests passed. Targeted linting had no errors; pre-existing image-optimisation warnings in Footer and ContactCards remain.
+- The 83-page HTTP crawl found neither business number nor call links in public text, attributes, links or JSON-LD. Earlier PMS/Risk Meter hiding checks also continued to pass.
+- Desktop and mobile Chrome checks covered the homepage, contact page, grievance page and the gated thank-you page. Both numbers and direct call/WhatsApp links were absent; email remained available and the thank-you support section used the email fallback. No form was submitted for these checks.
+- The current distributor label also rendered correctly with its ampersand. No production deployment was performed.

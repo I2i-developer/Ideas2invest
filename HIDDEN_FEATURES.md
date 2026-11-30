@@ -9,12 +9,18 @@ Updated 30 November 2026. This is the central record of features recently hidden
 | AI assistant | Paused | `aiAssistant: false` | The floating assistant is hidden. Both `/api/ai-chat` and `/api/ai-chat-old` return temporary-unavailability responses before calling external model/fund services. |
 | External customer reviews | Hidden | `externalReviews: false` | The homepage testimonials section and external review widget/script are paused. Original customer quotes remain unchanged in source. |
 | SIF announcement popup | Hidden with PMS | Follows `pms: false` | Both desktop and mobile posters contain the baked-in phrase “Before PMS”. The popup is paused without changing the original images. The SIF service page remains available. |
+| Public business phone numbers | Hidden | `publicPhoneNumbers: false` | +91 98103 53354 and +91 97111 19175 are hidden in the topbar, footer, contact cards, map contact details, grievance copy, thank-you page and structured data. Call links and direct WhatsApp shortcuts are hidden too. Original numbers remain in source for restoration. Email contact and enquiry forms remain available. |
+| By the Numbers section | Hidden | `byTheNumbers: false` | The company statistics section is hidden wherever the Counter component is used, including the About page. The original figures, icons and animated counters remain in source. |
+| Big Journeys Begin With Small Steps | Hidden on About | `aboutJourney: false` | The full journey timeline section is hidden from the About page. Its original component, milestones, images and animations remain available for restoration. |
+| About Company and Directors navbar item | Hidden in navbar | `aboutCompanyAndDirectorsNav: false` | This submenu entry is hidden in desktop and mobile navigation. The About Us parent item, other submenu entries and the `/about` page remain available. The original label and destination are preserved. |
 
 ## Restoring a feature
 
 1. Set the relevant flag to `true` in `src/config/siteFeatures.cjs` after the applicable review. Each feature can be restored independently.
 2. For PMS, also restore the machine-readable summary by copying `src/data/archives/llms-before-pms-hide.txt` to `public/llms.txt`. Reconcile any later edits to the public summary before replacing it. Public page copy and links restore automatically through the flag; the next build restores sitemap eligibility.
 3. Run `npm run test:visibility` with the expected states updated as appropriate, `npm run test:lead`, and `npm run build`. Verify the restored pages, navigation, enquiry forms and structured data before deploying.
+
+Restoring `publicPhoneNumbers` also restores the direct call and WhatsApp shortcuts. General WhatsApp sharing links for articles and calculator reports are independent and remain available because they do not contain either business number. External business listings and previously cached content are not changed by this switch.
 
 The original PMS page remains at `src/app/services/portfolio-management/page.js`. Original service data, FAQs and comparison content remain in their existing source modules. `pmsCopy(original, temporary)` retains mixed-page wording while selecting the temporary version. SIF comparison rows retain their original PMS column in source and omit that column while hidden. Original PMS images remain stored for restoration and are not rendered by public pages while hidden.
 

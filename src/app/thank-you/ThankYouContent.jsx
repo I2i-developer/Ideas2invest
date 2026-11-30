@@ -9,6 +9,7 @@ import Topbar from "@/components/Topbar/Topbar";
 import { footerData } from "@/data/footerData";
 import { consumeFormSubmitted } from "@/utils/formSubmission";
 import styles from "./thank-you.module.css";
+import visibility from "@/config/siteFeatures.cjs";
 
 export default function ThankYouContent() {
   const router = useRouter();
@@ -23,7 +24,7 @@ export default function ThankYouContent() {
     }
   }, [router]);
 
-  const phoneDigits = footerData.company.phone1.replace(/\D/g, "");
+  const phoneDigits = (footerData.company.phone1 || "").replace(/\D/g, "");
   const whatsappDigits = phoneDigits.startsWith("91") ? phoneDigits : `91${phoneDigits}`;
   const whatsappHref = `https://wa.me/${whatsappDigits}?text=${encodeURIComponent(
     "Hello Ideas2Invest, I just submitted an enquiry on your website."
@@ -100,19 +101,23 @@ export default function ThankYouContent() {
         </section>
 
         <section className={styles.supportBand} aria-label="Contact and resources">
-          <div className={styles.supportInner}>
+          <div className={styles.supportInner} style={{ "--support-columns": visibility.siteFeatures.publicPhoneNumbers ? 3 : 2 }}>
             <article className={styles.supportItem}>
-              <h2>Need urgent help?</h2>
+              {visibility.siteFeatures.publicPhoneNumbers ? <><h2>Need urgent help?</h2>
               <p>Call our team directly if you need a quicker response.</p>
-              <a href={`tel:${phoneDigits}`}>{footerData.company.phone1}</a>
+              <a href={`tel:${phoneDigits}`}>{footerData.company.phone1}</a></> : <>
+                <h2>Need help?</h2>
+                <p>Email our team with your enquiry reference or requirement.</p>
+                <a href={`mailto:${footerData.company.email}`}>{footerData.company.email}</a>
+              </>}
             </article>
-            <article className={styles.supportItem}>
+            {visibility.siteFeatures.publicPhoneNumbers && <article className={styles.supportItem}>
               <h2>Prefer WhatsApp?</h2>
               <p>Send us a message with your enquiry reference or requirement.</p>
               <a href={whatsappHref} target="_blank" rel="noopener noreferrer">
                 Message Ideas2Invest
               </a>
-            </article>
+            </article>}
             <article className={styles.supportItem}>
               <h2>Learn while you wait</h2>
               <p>Read investor guides and service updates from Ideas2Invest.</p>

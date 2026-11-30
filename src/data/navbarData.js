@@ -12,7 +12,7 @@ const navbarData = {
     { label: 'About Us', 
       path: '/about',
       children: [
-        { label: 'About Company and Directors', path: '/about' },
+        { label: 'About Company and Directors', path: '/about', feature: 'aboutCompanyAndDirectorsNav' },
         { label: 'News & Updates', path: '/news-updates' },
         { label: 'Resources & Downloads', path: '/resources' },
       ],
@@ -97,7 +97,9 @@ const publicNavbarData = {
   ...navbarData,
   links: navbarData.links.map(link => ({
     ...link,
-    ...(link.children && { children: link.children.filter(child => visibility.isPublicRoute(child.path)) }),
+    ...(link.children && { children: link.children.filter(child =>
+      visibility.isPublicRoute(child.path) && (!child.feature || visibility.siteFeatures[child.feature])
+    ) }),
   })),
 }
 

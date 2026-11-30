@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import styles from "./Footer.module.css";
 import { footerData } from "@/data/footerData";
+import visibility from "@/config/siteFeatures.cjs";
 import {
     FaFacebookF,
     FaLinkedinIn,
@@ -98,14 +99,14 @@ const Footer = () => {
                             <FaEnvelope className={styles.contactIcon} /> {footerData.company.email}
                         </Link>
                     </p>
-                    <p className={styles.phones}>
+                    {visibility.siteFeatures.publicPhoneNumbers && <p className={styles.phones}>
                         <Link href="tel:9810353354" className={styles.contact}>
                             <FaPhone className={styles.contactIcon} /> {footerData.company.phone1}
                         </Link>
                         <Link href="tel:9711119175" className={styles.contact}>
                             <FaPhone className={styles.contactIcon} /> {footerData.company.phone2}
                         </Link>
-                    </p>
+                    </p>}
                     <div className={styles.social}>
                         {footerData.company.socialLinks.map((s, i) => (
                             <a key={i} href={s.url} target="_blank" rel="noopener noreferrer">

@@ -67,7 +67,7 @@ export function createFinancialServiceSchema(footerData) {
     logo: absoluteUrl(company.logo),
     description:
       visibility.pmsCopy("Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, providing mutual fund, SIP, insurance, wealth management, PMS, AIF, corporate fixed deposit, and foreign investment services.", "Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, providing mutual fund, SIP, insurance, wealth management, AIF, corporate fixed deposit, and foreign investment services."),
-    telephone: [company.phone1, company.phone2],
+    ...(visibility.siteFeatures.publicPhoneNumbers && { telephone: [company.phone1, company.phone2].filter(Boolean) }),
     email: company.email,
     address: {
       "@type": "PostalAddress",

@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const legalContent = {
   privacy: [
     {
@@ -170,7 +171,7 @@ export const legalContent = {
     },
     {
       heading: "Contact Us",
-      text: "For further assistance, please contact our following officials:\n• Anju Bansal or Deepak Sooden \n• Email: info@ideas2invest.in. \n• Phone: +91 9810353354 or +91 9711119175 \n• Address: B 244, Block B, Naraina Industrial Area Phase-1, Naraina, New Delhi, 110028.",
+      text: visibility.publicPhoneText("For further assistance, please contact our following officials:\n• Anju Bansal or Deepak Sooden \n• Email: info@ideas2invest.in. \n• Phone: +91 9810353354 or +91 9711119175 \n• Address: B 244, Block B, Naraina Industrial Area Phase-1, Naraina, New Delhi, 110028."),
     },
   ],
 };

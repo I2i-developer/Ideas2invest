@@ -4,6 +4,10 @@ const siteFeatures = Object.freeze({
   externalReviews: false,
   aiAssistant: false,
   pms: false,
+  publicPhoneNumbers: false,
+  byTheNumbers: false,
+  aboutJourney: false,
+  aboutCompanyAndDirectorsNav: false,
 });
 
 const hiddenRouteRedirects = [
@@ -20,9 +24,13 @@ function isPmsVisible(text = '') {
   return siteFeatures.pms || !/\bpms\b|portfolio[\s-]+management/i.test(text);
 }
 
+function publicPhoneText(text) {
+  return siteFeatures.publicPhoneNumbers ? text : text.replace(/\n\u2022 Phone:[^\n]*/g, '');
+}
+
 function isPublicRoute(value = '') {
   const pathname = value.split(/[?#]/)[0].replace(/\/+$/, '') || '/';
   return !hiddenRoutes.some(route => pathname === route || pathname.startsWith(route + '/'));
 }
 
-module.exports = { siteFeatures, hiddenRoutes, hiddenRouteRedirects, isPublicRoute, pmsCopy, isPmsVisible };
+module.exports = { siteFeatures, hiddenRoutes, hiddenRouteRedirects, isPublicRoute, pmsCopy, isPmsVisible, publicPhoneText };

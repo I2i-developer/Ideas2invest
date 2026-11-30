@@ -82,7 +82,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "A regular plan may suit an investor who wants distributor assistance with product understanding and the investment process. Assess that support alongside the cost difference. Ideas2Invest is an <b>AMFI Registered Mutual Fund Distributor, ARN-113588</b>; it does not manage the scheme's portfolio."
+      text: "A regular plan may suit an investor who wants distributor assistance with product understanding and the investment process. Assess that support alongside the cost difference. Ideas2Invest is an <b>AMFI-registered Mutual Fund & SIF Distributor, ARN-113588</b>; it does not manage the scheme's portfolio."
     },
     { type: "heading", text: "How Fees Affect the Amount You Keep" },
     {

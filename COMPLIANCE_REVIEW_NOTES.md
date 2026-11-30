@@ -4,7 +4,9 @@ These changes reduce identified public-content risks. They are not a certificati
 
 ## Reversible visibility controls
 
-`src/config/siteFeatures.cjs` is the single control point. All three features are currently paused:
+`src/config/siteFeatures.cjs` is the single control point. The current inventory and restoration instructions are maintained in [HIDDEN_FEATURES.md](HIDDEN_FEATURES.md). Four features are currently paused:
+
+- `pms`: PMS pages, links, mixed-page copy, FAQs, comparisons, public metadata and enquiry choices are temporarily hidden. Direct service-page visits redirect to `/services`. Original implementation and wording remain in source. The original machine-readable summary is archived under `src/data/archives/llms-before-pms-hide.txt`.
 
 - `financialRiskMeter`: public links are filtered out of the header, footer and HTML sitemap. The optional homepage calculator component uses Goal SIP instead if mounted (that component was already commented out). Two blog buttons lead to the calculators directory. Direct Risk Meter visits temporarily redirect to `/calculators`; the page has a second render guard, noindex metadata, and is excluded from generated XML sitemaps. The implementation, original link records and assets remain available. Redirect responses do not carry a noindex header; the rendered page safeguard and sitemap exclusion are separate controls.
 - `externalReviews`: the homepage review section and external review script are paused. Original customer statements are preserved, not rewritten. Future third-party content needs review before re-enabling.
@@ -16,7 +18,7 @@ To restore a feature after approval, set its flag to `true`, rebuild and deploy.
 
 Public first-party copy uses information, distribution support or guidance where it previously presented Ideas2Invest as providing advice. Own-service advisor labels and the broken Wealth Advisory button were changed. Disclaimers still distinguish general information from personalised professional recommendations. Selected claims about guaranteed capital, impossible losses, regulatory protection, blanket direct-plan recommendations and a tax grandfathering assertion were corrected or qualified.
 
-Original unpublished customer quotes and commented historical code remain in source. Image filenames containing `advice` are retained to avoid breaking assets; they are not public service claims. The formal third-party product category **Advisory PMS** remains accurately named and its description attributes the service to the relevant registered portfolio manager. This is not an Ideas2Invest service designation.
+Original unpublished customer quotes and commented historical code remain in source. Image filenames containing `advice` are retained to avoid breaking assets; they are not public service claims. Original PMS terminology, including the formal third-party category **Advisory PMS**, is preserved in source but hidden from public pages while PMS is paused.
 
 ## Review required before sign-off
 
@@ -33,7 +35,7 @@ Primary reference documents consulted:
 - [AMFI revised code of conduct for mutual fund distributors](https://www.amfiindia.com/Themes/Theme1/downloads/RevisedCodeofConductforMutualFundDistributors-April2022.pdf)
 - [SEBI investment adviser FAQs](https://www.sebi.gov.in/sebi_data/faqfiles/sep-2024/1727418139473.pdf)
 
-## Validation completed
+## Previous validation before the PMS pause
 
 - Production build completed, including Next.js lint/type validation and XML sitemap generation.
 - Changed JavaScript/JSX files passed targeted ESLint checks with no warnings or errors.
@@ -44,3 +46,13 @@ Primary reference documents consulted:
 - Repository code graph updated. Original implementation and archived quotations preserved.
 
 The build was verified in an isolated copy outside OneDrive to avoid filesystem build-cache issues. No production deployment is included in this change.
+
+## PMS visibility validation on 30 November 2026
+
+- Production build and sitemap generation passed. Visibility/restoration tests and existing lead-protection tests passed.
+- An HTTP crawl checked 83 public pages for PMS text, links, metadata, image labels and JSON-LD references; none remained. The public machine-readable summary was checked separately.
+- Eight direct-URL variants across PMS and the Risk Meter returned the expected temporary redirects.
+- Chrome checks passed at 1440px, 768px and 390px: the PMS menu entry and enquiry option were absent, AIF remained available, SIF comparison headings and rows had matching columns, the PMS-bearing popup stayed hidden, and there was no document overflow or runtime exception.
+- The SIF poster images were visually inspected and preserved; their PMS wording is why the popup is paused with PMS.
+- Targeted linting reported no errors. The previously existing `jsx-a11y/alt-text` warning on the poster's image spread remains; that image receives its alt text through `getImageProps` and the popup is currently hidden.
+- Full-content screenshots and code-graph updates were completed locally. No production deployment was performed.

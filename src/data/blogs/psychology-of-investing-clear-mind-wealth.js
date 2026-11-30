@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const blog = {
   slug: "psychology-of-investing-clear-mind-wealth",
   title: "The Psychology of Investing: How a Clear Mind Builds True Wealth",
@@ -83,7 +84,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "At <b>Ideas2Invest</b>, our entire structure is built to protect you from emotional mistakes. We focus on <a href='/services/asset-allocation'><b>Asset Allocation</b></a> safely dividing your money across buckets like <a href='/mutual-funds'><b>Mutual Funds</b></a>, <a href='/services/portfolio-management'><b>Portfolio Management Services (PMS)</b></a>, and <a href='/services/alternative-investment-funds'><b>Alternative Investment Funds (AIF)</b></a>."
+      text: visibility.pmsCopy("At <b>Ideas2Invest</b>, our entire structure is built to protect you from emotional mistakes. We focus on <a href='/services/asset-allocation'><b>Asset Allocation</b></a> safely dividing your money across buckets like <a href='/mutual-funds'><b>Mutual Funds</b></a>, <a href='/services/portfolio-management'><b>Portfolio Management Services (PMS)</b></a>, and <a href='/services/alternative-investment-funds'><b>Alternative Investment Funds (AIF)</b></a>.", "At <b>Ideas2Invest</b>, our entire structure is built to protect you from emotional mistakes. We focus on <a href='/services/asset-allocation'><b>Asset Allocation</b></a> safely dividing your money across buckets like <a href='/mutual-funds'><b>Mutual Funds</b></a>, and <a href='/services/alternative-investment-funds'><b>Alternative Investment Funds (AIF)</b></a>.")
     },
     {
       type: "tip",

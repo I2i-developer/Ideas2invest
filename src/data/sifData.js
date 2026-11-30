@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const sifQuickFacts = [
   {
     value: "₹10 lakh",
@@ -55,7 +56,7 @@ export const sifSpectrum = [
     title: "AIF",
     description: "A privately pooled vehicle for alternative strategies, generally with a ₹1 crore minimum, subject to exceptions.",
   },
-];
+].filter(item => visibility.isPmsVisible(item.title));
 
 export const sifHowItWorks = [
   {
@@ -139,7 +140,7 @@ export const sifComparisonRows = [
   ["Liquidity", "Depends on scheme type", "Varies by strategy and may include a notice period", "Depends on portfolio mandate and holdings", "Often limited and fund-specific"],
   ["Complexity", "Low to high, depending on scheme", "Higher than conventional mutual funds", "High", "High"],
   ["Typical fit", "A broad range of investors", "Experienced investors who meet the threshold and understand added risk", "Investors seeking a separately managed portfolio", "Investors able to assess alternative and often illiquid strategies"],
-];
+].map(row => visibility.siteFeatures.pms ? row : row.filter((_, index) => index !== 3));
 
 export const sifBenefits = [
   "Access to differentiated investment strategies within a regulated framework",
@@ -188,7 +189,7 @@ export const sifInvestmentSteps = [
 
 export const sifFaqs = [
   { question: "What is a Specialized Investment Fund (SIF)?", answer: "A Specialized Investment Fund is a pooled, strategy-driven investment offered by an eligible AMC under SEBI's mutual fund regulatory framework. It allows more flexible investment approaches than conventional mutual fund schemes, including permitted long-short strategies." },
-  { question: "Why did SEBI introduce SIF?", answer: "SEBI introduced the framework to widen the range of regulated investment solutions and bridge the space between conventional mutual funds and products such as Portfolio Management Services." },
+  { question: "Why did SEBI introduce SIF?", answer: visibility.pmsCopy("SEBI introduced the framework to widen the range of regulated investment solutions and bridge the space between conventional mutual funds and products such as Portfolio Management Services.", "The framework broadens the range of regulated investment strategies available within the mutual fund framework.") },
   { question: "What is the minimum investment required for SIF?", answer: "The AMC must ensure an investor has at least ₹10 lakh in aggregate across all investment strategies offered by the same SIF at PAN level. Regular mutual fund holdings with that AMC are not included in this threshold." },
   { question: "Is SIF the same as a mutual fund?", answer: "No. SIF operates within the mutual fund regulatory framework, but it is a separate product category with a higher entry threshold, distinct branding, and specialised strategies that may use additional portfolio flexibility." },
   { question: "What is the difference between SIF and PMS?", answer: "SIF is a pooled structure in which investors hold units. PMS generally manages a segregated portfolio in the client's name and currently has a ₹50 lakh regulatory minimum. The investment approach, ownership, fees, and liquidity can also differ." },
@@ -202,11 +203,11 @@ export const sifFaqs = [
   { question: "How can Ideas2Invest help me evaluate SIF?", answer: "Ideas2Invest can help you understand the product, compare disclosed strategies, discuss suitability, and assist with the process where applicable. Distribution or transaction support is subject to all required certifications, registrations, and product availability." },
   { question: "Is SIF suitable for every investor?", answer: "No. SIF may be unsuitable for investors who do not understand complex strategies, cannot tolerate capital loss, need frequent liquidity, or would have to compromise essential financial goals to meet the threshold." },
   { question: "How are SIF investments taxed?", answer: "Tax treatment depends on the nature and classification of the relevant investment strategy and the tax law in force at the time. Review the strategy documents and consult a qualified tax professional for guidance relevant to your circumstances." },
-];
+].filter(item => visibility.isPmsVisible(item.question));
 
 export const sifRelatedServices = [
   { title: "Mutual Funds", href: "/mutual-funds", description: "Explore conventional pooled investment options for a broad range of goals." },
   { title: "Portfolio Management Services", href: "/services/portfolio-management", description: "Understand separately managed portfolios for eligible investors." },
   { title: "Alternative Investment Funds", href: "/services/alternative-investment-funds", description: "Learn about privately pooled alternative investment structures." },
-];
+].filter(item => visibility.isPublicRoute(item.href));
 

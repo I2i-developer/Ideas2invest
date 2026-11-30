@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 // data/seoData.js
 const BASE_URL = "https://www.ideas2invest.com";
 
@@ -6,7 +7,7 @@ const seoData = {
   default: {
     title: "Ideas2Invest – Your Trusted Investment & Wealth Partner",
     description:
-      "Explore smart investment options with Ideas2Invest. From mutual funds to insurance and portfolio management, we help you achieve financial freedom.",
+      visibility.pmsCopy("Explore smart investment options with Ideas2Invest. From mutual funds to insurance and portfolio management, we help you achieve financial freedom.", "Explore smart investment options with Ideas2Invest. From mutual funds to insurance, we help you achieve financial freedom."),
     canonical: `${BASE_URL}`,
     openGraph: {
       title: "Ideas2Invest – Investment Made Easy",
@@ -29,7 +30,7 @@ const seoData = {
   "/": {
     title: "Ideas2Invest – Your All-in-One Investment Partner",
     description:
-      "Invest confidently with Ideas2Invest. Explore mutual funds, SIPs, insurance, PMS/AIF access and dollar investment support with an AMFI-registered distributor.",
+      visibility.pmsCopy("Invest confidently with Ideas2Invest. Explore mutual funds, SIPs, insurance, PMS/AIF access and dollar investment support with an AMFI-registered Mutual Fund & SIF Distributor.", "Invest confidently with Ideas2Invest. Explore mutual funds, SIPs, insurance, AIF access and dollar investment support with an AMFI-registered Mutual Fund & SIF Distributor."),
     canonical: `${BASE_URL}/`,
   },
 
@@ -53,7 +54,7 @@ const seoData = {
   "/services": {
     title: "Our Services – Comprehensive Investment Solutions | Ideas2Invest",
     description:
-      "Discover a full range of investment and wealth management services, from mutual funds to insurance and portfolio management.",
+      visibility.pmsCopy("Discover a full range of investment and wealth management services, from mutual funds to insurance and portfolio management.", "Discover a full range of investment and wealth management services, from mutual funds to insurance."),
     canonical: `${BASE_URL}/services`,
   },
 
@@ -331,7 +332,7 @@ const seoData = {
   "/faq": {
     title: "Frequently Asked Questions (FAQ) | Ideas2Invest",
     description:
-      "Find answers to common questions about investing, SIPs, mutual funds, insurance, and portfolio management at Ideas2Invest.",
+      visibility.pmsCopy("Find answers to common questions about investing, SIPs, mutual funds, insurance, and portfolio management at Ideas2Invest.", "Find answers to common questions about investing, SIPs, mutual funds, and insurance at Ideas2Invest."),
     canonical: `${BASE_URL}/faq`,
   },
 

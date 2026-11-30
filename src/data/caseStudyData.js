@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 const caseStudyData = {
     dollarInvestment: {
         title: "Case Study: How Dollar Investment via GIFT City Works",
@@ -50,7 +51,7 @@ const caseStudyData = {
             id: 2,
             title: "Choosing the Right Service",
             description:
-            "She selects Ideas2Invest’s NRI Services, including Gift City investment options, NRI taxation guidance, and information about portfolio management services.",
+            visibility.pmsCopy("She selects Ideas2Invest’s NRI Services, including Gift City investment options, NRI taxation guidance, and information about portfolio management services.", "She selects Ideas2Invest\u2019s NRI Services, including Gift City investment options, NRI taxation guidance."),
             icon: "/assets/images/icons/investment.svg",
         },
         {

@@ -52,7 +52,7 @@ export const footerData = {
     { label: "Alternative Investment Fund (AIF)", url: "/services/alternative-investment-funds" },
     { label: "Specialized Investment Fund (SIF)", url: "/services/specialized-investment-funds" },
     { label: "Corporate Fixed Deposit (FD)", url: "/services/corporate-fixed-deposits" },
-  ],
+  ].filter(link => visibility.isPublicRoute(link.url)),
   mutualFunds: [
     { label: "Systematic Investment Plan (SIP)", url: "/mutual-funds/sip" },
     { label: "ELSS Tax Saving", url: "/mutual-funds/elss-tax-saving" },
@@ -84,7 +84,7 @@ export const footerData = {
     { label: "Site Map", url: "/sitemap", icon: "FaSitemap" },
   ],
   amfi: {
-    text: "AMFI-registered Mutual Fund Distributor",
+    text: "AMFI-registered Mutual Fund & SIF Distributor",
     arn: "113588",
     registrationDate: "08-Jun-2016",
     validity: "04-Aug-2028",

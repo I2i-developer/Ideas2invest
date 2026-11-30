@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 // /data/processData.js
 
 const serviceProcessData = {
@@ -34,7 +35,7 @@ const serviceProcessData = {
   aif: {
     processTitle: "Our Alternative Investment Funds Process",
     processImage: "/assets/images/services/mutual-funds/process.jpg",
-    processAlt: "Portfolio Management Process",
+    processAlt: visibility.pmsCopy("Portfolio Management Process", "Alternative Investment Process"),
   },
   corporateFD: {
     processTitle: "Our Corporate Fixed Deposits Process",

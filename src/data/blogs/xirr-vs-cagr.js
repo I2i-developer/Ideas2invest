@@ -142,7 +142,7 @@ export const blog = {
     },
     {
       type: "cta",
-      text: "Need help understanding your mutual fund statement? Speak with Ideas2Invest, an AMFI Registered Mutual Fund Distributor, ARN-113588.",
+      text: "Need help understanding your mutual fund statement? Speak with Ideas2Invest, an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588.",
       buttonText: "Discuss My Mutual Fund Statement",
       href: "/contact"
     },

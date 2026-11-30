@@ -1,4 +1,6 @@
 "use client";
+import visibility from "@/config/siteFeatures.cjs";
+
 
 import React, { useCallback, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -30,7 +32,7 @@ const ceoQuotes = [
 const serviceOptions = [
   "Mutual Funds",
   "SIP / SWP Planning",
-  "PMS / AIF",
+  visibility.pmsCopy("PMS / AIF", "Alternative Investment Funds (AIF)"),
   "Specialized Investment Fund (SIF)",
   "GIFT City / Dollar Investment",
   "Insurance",

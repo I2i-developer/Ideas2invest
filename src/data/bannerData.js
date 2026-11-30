@@ -1,14 +1,15 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const bannerData = {
   about: {
     title: "About Ideas2Invest",
     description:
-      "At Ideas2Invest, we simplify investing for you. As an AMFI-registered Mutual Fund Distributor, we provide reliable guidance in mutual funds, insurance, and wealth management, ensuring your money works smarter for a secure future.",
+      "At Ideas2Invest, we simplify investing for you. As an AMFI-registered Mutual Fund & SIF Distributor, we provide reliable guidance in mutual funds, insurance, and wealth management, ensuring your money works smarter for a secure future.",
     bannerImage: "/assets/images/banner/hero1.jpg",
   },
   services: {
     title: "Comprehensive Financial Solutions, All in One Place",
     description:
-      "At Ideas2Invest, we offer a complete spectrum of services — from mutual funds, insurance, and portfolio management to alternative investments and global opportunities. Whatever your goal, our team helps you invest smarter, plan better, and secure your future with confidence.",
+      visibility.pmsCopy("At Ideas2Invest, we offer a complete spectrum of services — from mutual funds, insurance, and portfolio management to alternative investments and global opportunities. Whatever your goal, our team helps you invest smarter, plan better, and secure your future with confidence.", "At Ideas2Invest, we offer a complete spectrum of services \u2014 from mutual funds, insurance to alternative investments and global opportunities. Whatever your goal, our team helps you invest smarter, plan better, and secure your future with confidence."),
     bannerImage: "/assets/images/pagebanner/servicebanner.png"
   },
   mutualFunds: {
@@ -56,7 +57,7 @@ export const bannerData = {
   sif: {
     title: "Explore Advanced Investment Strategies with SIF",
     description:
-      "Understand specialised, professionally managed strategies designed to bridge the space between Mutual Funds and PMS.",
+      visibility.pmsCopy("Understand specialised, professionally managed strategies designed to bridge the space between Mutual Funds and PMS.", "Explore specialised strategies offered within the mutual fund regulatory framework."),
     bannerImage: "/assets/images/services/sif.webp",
   },
   corporateFD: {

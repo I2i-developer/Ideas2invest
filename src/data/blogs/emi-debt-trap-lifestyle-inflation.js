@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const blog = {
   slug: "emi-debt-trap-lifestyle-inflation",
   title: "The EMI Debt Trap: How Upgrading Your Lifestyle is Downgrading Your Future",
@@ -131,7 +132,7 @@ export const blog = {
     },
     {
       type: "cta",
-      text: "If you are ready to stop funding depreciating assets and start <a href='/services/portfolio-management'><b>building real, lasting wealth</b></a>, reach out to the Ideas2Invest team today. Your Goal • Our Objective.",
+      text: visibility.pmsCopy("If you are ready to stop funding depreciating assets and start <a href='/services/portfolio-management'><b>building real, lasting wealth</b></a>, reach out to the Ideas2Invest team today. Your Goal • Our Objective.", "If you are ready to stop funding depreciating assets and start <a href='/mutual-funds'><b>building real, lasting wealth</b></a>, reach out to the Ideas2Invest team today. Your Goal \u2022 Our Objective."),
       buttonText: "Book a Planning Call",
       href: "/contact"
     },

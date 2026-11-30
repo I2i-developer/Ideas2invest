@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const faqData = [
   {
     category: "Mutual Funds",
@@ -119,7 +120,7 @@ export const faqData = [
   },
 
   {
-    category: "Portfolio Management Services (PMS) & AIF",
+    category: visibility.pmsCopy("Portfolio Management Services (PMS) & AIF", "Alternative Investment Funds (AIF)"),
     items: [
       {
         question: "What is Portfolio Management Services (PMS)?",
@@ -155,7 +156,7 @@ export const faqData = [
       {
         question: "Is Ideas2Invest SEBI registered?",
         answer:
-          "Ideas2Invest is an AMFI Registered Mutual Fund Distributor and follows applicable compliance and due diligence standards for investor protection.",
+          "Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor and follows applicable compliance and due diligence standards for investor protection.",
       },
       {
         question: "Does Ideas2Invest charge any fees for investment guidance?",
@@ -174,4 +175,4 @@ export const faqData = [
       },
     ],
   },
-];
+].map(group => ({ ...group, items: group.items.filter(item => visibility.isPmsVisible(item.question) && visibility.isPmsVisible(item.answer)) })).filter(group => group.items.length > 0);

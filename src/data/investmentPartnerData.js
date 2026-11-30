@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 const investmentPartnerData = {
   leftColumn: [
     {
@@ -35,7 +36,7 @@ const investmentPartnerData = {
   ],
   additionalItems: [
     {
-      title: "PMS / AIF",
+      title: visibility.pmsCopy("PMS / AIF", "Alternative Investment Funds (AIF)"),
       description: "Tailored portfolio strategies for high-net-worth individuals.",
       icon: "/assets/images/icons/portfolio-mgmnt.png",
     },

@@ -1,6 +1,6 @@
 # Ideas2Invest
 
-Ideas2Invest is an AMFI Registered Mutual Fund Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, PMS/AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment planning.
+Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment planning.
 
 Primary website: https://www.ideas2invest.com
 Sitemap: https://www.ideas2invest.com/sitemap.xml
@@ -12,7 +12,6 @@ Blog hub: https://www.ideas2invest.com/blogs
 - https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.
 - https://www.ideas2invest.com/about - Company story, leadership, and background.
 - https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.
-- https://www.ideas2invest.com/services/portfolio-management - Portfolio Management Services information.
 - https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.
 - https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.
 - https://www.ideas2invest.com/services/gift-city - GIFT City investment information.
@@ -25,7 +24,7 @@ Blog hub: https://www.ideas2invest.com/blogs
 - Mutual funds and SIP investing
 - Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education
 - Portfolio construction, asset allocation, and goal-based financial planning
-- PMS, AIF, Specialized Investment Funds, GIFT City, and NRI investment options
+- AIF, Specialized Investment Funds, GIFT City, and NRI investment options
 - Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans
 - Investor behavior, inflation, compounding, emergency funds, and financial discipline
 

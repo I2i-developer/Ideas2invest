@@ -131,7 +131,7 @@ export const blog = {
     },
     {
       type: "cta",
-      text: "Want to understand mutual fund categories and their risks? Speak with Ideas2Invest, an AMFI-registered Mutual Fund Distributor, ARN-113588.",
+      text: "Want to understand mutual fund categories and their risks? Speak with Ideas2Invest, an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588.",
       buttonText: "Book Your Consultation",
       href: "/contact"
     }

@@ -1,4 +1,6 @@
 "use client";
+import visibility from "@/config/siteFeatures.cjs";
+
 import React from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
@@ -38,12 +40,12 @@ const journeyData = [
   {
     year: "Next",
     title: "Advanced Financial Solutions",
-    desc: "The offering widened to include PMS, AIF, GIFT City opportunities, loan facilitation, and other specialized solutions for eligible clients.",
+    desc: visibility.pmsCopy("The offering widened to include PMS, AIF, GIFT City opportunities, loan facilitation, and other specialized solutions for eligible clients.", "The offering widened to include AIF, GIFT City opportunities, loan facilitation, and other specialized solutions for eligible clients."),
   },
   {
     year: "SIF",
     title: "SIF Services Added",
-    desc: "This year, Specialized Investment Funds were added to help eligible investors explore a new regulated category between mutual funds and PMS.",
+    desc: visibility.pmsCopy("This year, Specialized Investment Funds were added to help eligible investors explore a new regulated category between mutual funds and PMS.", "This year, Specialized Investment Funds were added as a separate regulated category for eligible investors."),
   },
   {
     year: "Today",

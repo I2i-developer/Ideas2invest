@@ -21,7 +21,7 @@ export default function ClientWidgets() {
         gtag('config', 'G-TTWMS72K7P', { page_path: window.location.pathname });
       `}</Script>
       <GoogleAnalyticsTracker />
-      <SifPosterModal />
+      {visibility.siteFeatures.pms && <SifPosterModal />}
       <FloatingWhatsApp />
       {visibility.siteFeatures.aiAssistant && <AiAssistant />}
       <VercelMonitoring />

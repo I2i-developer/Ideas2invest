@@ -5,6 +5,7 @@ import { getImageProps } from "next/image";
 import Link from "next/link";
 import { X } from "lucide-react";
 import styles from "./SifPosterModal.module.css";
+import visibility from "@/config/siteFeatures.cjs";
 
 const SIF_PATH = "/services/specialized-investment-funds";
 const SESSION_KEY = "ideas2invest-sif-poster-seen-v1";
@@ -30,6 +31,7 @@ export default function SifPosterModal() {
   }, []);
 
   useEffect(() => {
+    if (!visibility.siteFeatures.pms) return undefined;
     if (window.location.pathname === SIF_PATH) return undefined;
 
     try {
@@ -92,7 +94,7 @@ export default function SifPosterModal() {
     };
   }, [closeModal, isOpen]);
 
-  if (!isOpen) return null;
+  if (!visibility.siteFeatures.pms || !isOpen) return null;
 
   const commonImageProps = {
     alt: "Explore Specialized Investment Funds with Ideas2Invest",

@@ -3,15 +3,26 @@ const siteFeatures = Object.freeze({
   financialRiskMeter: false,
   externalReviews: false,
   aiAssistant: false,
+  pms: false,
 });
 
-const hiddenRoutes = siteFeatures.financialRiskMeter
-  ? []
-  : ['/calculators/financial-risk-meter'];
+const hiddenRouteRedirects = [
+  ...(!siteFeatures.financialRiskMeter ? [{ source: '/calculators/financial-risk-meter', destination: '/calculators' }] : []),
+  ...(!siteFeatures.pms ? [{ source: '/services/portfolio-management', destination: '/services' }] : []),
+];
+const hiddenRoutes = hiddenRouteRedirects.map(route => route.source);
+
+function pmsCopy(original, temporary) {
+  return siteFeatures.pms ? original : temporary;
+}
+
+function isPmsVisible(text = '') {
+  return siteFeatures.pms || !/\bpms\b|portfolio[\s-]+management/i.test(text);
+}
 
 function isPublicRoute(value = '') {
   const pathname = value.split(/[?#]/)[0].replace(/\/+$/, '') || '/';
   return !hiddenRoutes.some(route => pathname === route || pathname.startsWith(route + '/'));
 }
 
-module.exports = { siteFeatures, hiddenRoutes, isPublicRoute };
+module.exports = { siteFeatures, hiddenRoutes, hiddenRouteRedirects, isPublicRoute, pmsCopy, isPmsVisible };

@@ -1,8 +1,9 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const homeFaqData = [
   {
     question: "What is Ideas2Invest?",
     answer:
-      "Ideas2Invest is an AMFI Registered Mutual Fund Distributor providing mutual fund distribution, wealth management support, and financial planning guidance.",
+      "Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor providing mutual fund distribution, wealth management support, and financial planning guidance.",
   },
   {
     question: "Do you provide free consultations?",
@@ -21,11 +22,11 @@ export const homeFaqData = [
   {
     question: "What services do you offer?",
     answer:
-      "We offer mutual fund investments, insurance solutions, portfolio management, and more tailored financial services.",
+      visibility.pmsCopy("We offer mutual fund investments, insurance solutions, portfolio management, and more tailored financial services.", "We offer mutual fund investments, insurance solutions, and more tailored financial services."),
   },
   {
     question: "Are you AMFI registered?",
     answer:
-      "Yes, we are AMFI Registered Mutual Fund Distributor with ARN - 113588.",
+      "Yes, we are AMFI-registered Mutual Fund & SIF Distributor with ARN - 113588.",
   },
 ];

@@ -89,7 +89,7 @@
 .quickCard h3 { color: var(--color-primary); font-size: 17px; margin: 8px 0; }
 .quickCard p { color: #526273; font-size: 13px; line-height: 1.6; margin: 0; }
 
-.spectrum { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.spectrum { display: grid; grid-template-columns: repeat(var(--spectrum-columns, 4), minmax(0, 1fr)); gap: 16px; }
 .spectrumItem {
   position: relative;
   min-height: 185px;
@@ -167,7 +167,7 @@
 .supportGrid p { color: #526273; font-size: 12.5px; line-height: 1.55; margin: 0; }
 .complianceNote { max-width: 880px; margin-left: auto; margin-right: auto; font-size: 13px; }
 
-.relatedGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.relatedGrid { grid-template-columns: repeat(var(--related-columns, 3), minmax(0, 1fr)); }
 .relatedCard { display: block; border: 1px solid #dce6ef; border-radius: 8px; padding: 22px; color: inherit; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
 .relatedCard:hover { transform: translateY(-4px); box-shadow: 0 9px 24px rgba(15, 42, 68, .1); }
 .relatedCard:focus-visible { outline: 3px solid #8bc99a; outline-offset: 3px; }

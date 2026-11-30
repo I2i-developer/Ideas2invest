@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 const serviceInfoData = {
     mutualFunds: {
         sectionTitle: "Everything You Need to Know About Mutual Funds",
@@ -70,7 +71,7 @@ const serviceInfoData = {
         types: [
             {
                 title: "Investment Planning Support",
-                desc: "Personalized planning support for NRIs across mutual funds, deposits, eligible PMS/AIF offerings, and compliance-led investment routes.",
+                desc: visibility.pmsCopy("Personalized planning support for NRIs across mutual funds, deposits, eligible PMS/AIF offerings, and compliance-led investment routes.", "Personalized planning support for NRIs across mutual funds, deposits, eligible AIF offerings, and compliance-led investment routes."),
             },
             {
                 title: "Taxation & Compliance",
@@ -488,7 +489,7 @@ const serviceInfoData = {
         sectionTitle: "Investing in India: A Practical Guide for NRIs",
         sectionSubTitle: "Investments for Non-Resident Indians (NRIs)",
         definition:
-            "Investments for NRIs (Non-Resident Indians) cover a wide range of financial products and structures that allow Indians living abroad to participate in India’s growth while managing currency, tax and repatriation needs. NRIs can invest through regulated routes under FEMA and RBI guidelines using specific account types (NRE, NRO, FCNR) and schemes such as the Portfolio Investment Scheme (PIS) for equities. Popular instruments include bank deposits, mutual funds, direct equity, government and corporate bonds, real estate (subject to restrictions), REITs, AIFs/PMS for eligible investors, and structured products. Each product differs in repatriability, taxability, liquidity and documentation requirements — so selecting the right combination depends on residency status, income source in India, long-term goals, and currency exposure preferences.",
+            visibility.pmsCopy("Investments for NRIs (Non-Resident Indians) cover a wide range of financial products and structures that allow Indians living abroad to participate in India’s growth while managing currency, tax and repatriation needs. NRIs can invest through regulated routes under FEMA and RBI guidelines using specific account types (NRE, NRO, FCNR) and schemes such as the Portfolio Investment Scheme (PIS) for equities. Popular instruments include bank deposits, mutual funds, direct equity, government and corporate bonds, real estate (subject to restrictions), REITs, AIFs/PMS for eligible investors, and structured products. Each product differs in repatriability, taxability, liquidity and documentation requirements — so selecting the right combination depends on residency status, income source in India, long-term goals, and currency exposure preferences.", "Investments for NRIs (Non-Resident Indians) cover a wide range of financial products and structures that allow Indians living abroad to participate in India\u2019s growth while managing currency, tax and repatriation needs. NRIs can invest through regulated routes under FEMA and RBI guidelines using specific account types (NRE, NRO, FCNR) and schemes such as the Portfolio Investment Scheme (PIS) for equities. Popular instruments include bank deposits, mutual funds, direct equity, government and corporate bonds, real estate (subject to restrictions), REITs, AIFs for eligible investors, and structured products. Each product differs in repatriability, taxability, liquidity and documentation requirements \u2014 so selecting the right combination depends on residency status, income source in India, long-term goals, and currency exposure preferences."),
         advantages: [
             "Access to a fast-growing emerging market and diversified investment opportunities",
             "Flexible repatriation options via NRE/FCNR accounts for principal and/or returns (subject to rules)",
@@ -498,7 +499,7 @@ const serviceInfoData = {
             "Ability to optimise tax through DTAA provisions and careful product/account selection (consult a qualified tax professional)",
         ],
         howToChoose:
-            "Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate planning. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs/PMS where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications.",
+            visibility.pmsCopy("Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate planning. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs/PMS where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank’s NRI desk to assess applicable regulatory requirements and tax implications.", "Start by confirming your residential status for tax and regulatory purposes, then define your objectives: capital appreciation, income, repatriation or estate planning. Choose the right account (NRE for fully repatriable INR holdings, NRO for Indian-source income, FCNR to avoid forex risk) and pick instruments that match your horizon and liquidity needs. For equity exposure use the PIS route; for alternatives consider SEBI-regulated AIFs where eligible. Always check tax implications (TDS, capital gains rules), DTAA benefits with your country of residence, KYC requirements, and any repatriation limits. When in doubt, consult qualified cross-border tax and legal professionals or your bank\u2019s NRI desk to assess applicable regulatory requirements and tax implications."),
         waysToInvest: [
             {
                 title: "NRE / NRO / FCNR Bank Accounts & FDs",
@@ -521,8 +522,8 @@ const serviceInfoData = {
                 desc: "Invest in residential/commercial property (subject to FEMA limits) or access real estate via REITs/INVITs for liquidity and professional management.",
             },
             {
-                title: "Alternative Investments & PMS/AIFs",
-                desc: "Eligible NRIs can access private equity, venture capital, hedge strategies, or discretionary PMS/AIFs for higher-return, long-horizon allocations (minimum ticket sizes and eligibility apply).",
+                title: visibility.pmsCopy("Alternative Investments & PMS/AIFs", "Alternative Investments & AIFs"),
+                desc: visibility.pmsCopy("Eligible NRIs can access private equity, venture capital, hedge strategies, or discretionary PMS/AIFs for higher-return, long-horizon allocations (minimum ticket sizes and eligibility apply).", "Eligible NRIs can access private equity, venture capital, hedge strategies, or AIFs for higher-return, long-horizon allocations (minimum ticket sizes and eligibility apply)."),
             },
         ],
         types: [
@@ -543,7 +544,7 @@ const serviceInfoData = {
                 desc: "Direct property (with restrictions) or listed vehicles like REITs/INVITs that give exposure to commercial real estate with better liquidity.",
             },
             {
-                title: "Alternatives (AIFs, PE/VC, PMS)",
+                title: visibility.pmsCopy("Alternatives (AIFs, PE/VC, PMS)", "Alternatives (AIFs, PE/VC)"),
                 desc: "Private-market and manager-driven strategies for accredited or eligible NRIs seeking institutional-style exposure and potential alpha.",
             },
             {
@@ -589,8 +590,8 @@ const serviceInfoData = {
                 desc: "Direct property investment (with certain FEMA restrictions) or listed real-estate vehicles like REITs/INVITs for liquidity and professional management; capital gains and rental income are taxable in India.",
             },
             {
-                title: "Alternatives (PMS, AIFs, Private Equity)",
-                desc: "Eligible NRIs (subject to minimums and investor criteria) can access AIFs, PMS or private equity for institutional-style exposure — these carry specific tax and lock-in considerations.",
+                title: visibility.pmsCopy("Alternatives (PMS, AIFs, Private Equity)", "Alternatives (AIFs, Private Equity)"),
+                desc: visibility.pmsCopy("Eligible NRIs (subject to minimums and investor criteria) can access AIFs, PMS or private equity for institutional-style exposure — these carry specific tax and lock-in considerations.", "Eligible NRIs (subject to minimums and investor criteria) can access AIFs, or private equity for institutional-style exposure \u2014 these carry specific tax and lock-in considerations."),
             },
         ],
         types: [

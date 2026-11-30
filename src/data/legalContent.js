@@ -40,7 +40,7 @@ export const legalContent = {
   disclaimer: [
     {
       heading: "General Disclaimer",
-      text: "Ideas2Invest (“we,” “our,” or “us”) is an AMFI-registered Mutual Fund Distributor, ARN-113588. This website provides general educational information, not personalised financial, legal or tax recommendations. It is not a substitute for consultation with an appropriately qualified and, where required, registered professional.",
+      text: "Ideas2Invest (“we,” “our,” or “us”) is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588. This website provides general educational information, not personalised financial, legal or tax recommendations. It is not a substitute for consultation with an appropriately qualified and, where required, registered professional.",
     },
     {
       heading: "No Investment Guarantee",

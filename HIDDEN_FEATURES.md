@@ -1,0 +1,29 @@
+# Temporarily hidden website features
+
+Updated 30 November 2026. This is the central record of features recently hidden for the AMFI due diligence review. Their implementation is preserved. Visibility settings are in `src/config/siteFeatures.cjs`; changes take effect after rebuilding and deploying.
+
+| Feature | Current state | Setting | Public behaviour |
+| --- | --- | --- | --- |
+| Portfolio Management Services (PMS) | Hidden | `pms: false` | The service page redirects temporarily to `/services`. PMS links, cards, enquiry options, FAQs, blog tags and references, NRI references, SIF comparisons and related-service content are hidden or use alternate copy. PMS is omitted from public metadata, structured data, the XML/HTML sitemaps and `llms.txt`. |
+| Financial Risk Meter | Hidden | `financialRiskMeter: false` | Its page redirects temporarily to `/calculators`; public links and sitemap entries are hidden. Original calculator code and assets remain. |
+| AI assistant | Paused | `aiAssistant: false` | The floating assistant is hidden. Both `/api/ai-chat` and `/api/ai-chat-old` return temporary-unavailability responses before calling external model/fund services. |
+| External customer reviews | Hidden | `externalReviews: false` | The homepage testimonials section and external review widget/script are paused. Original customer quotes remain unchanged in source. |
+| SIF announcement popup | Hidden with PMS | Follows `pms: false` | Both desktop and mobile posters contain the baked-in phrase “Before PMS”. The popup is paused without changing the original images. The SIF service page remains available. |
+
+## Restoring a feature
+
+1. Set the relevant flag to `true` in `src/config/siteFeatures.cjs` after the applicable review. Each feature can be restored independently.
+2. For PMS, also restore the machine-readable summary by copying `src/data/archives/llms-before-pms-hide.txt` to `public/llms.txt`. Reconcile any later edits to the public summary before replacing it. Public page copy and links restore automatically through the flag; the next build restores sitemap eligibility.
+3. Run `npm run test:visibility` with the expected states updated as appropriate, `npm run test:lead`, and `npm run build`. Verify the restored pages, navigation, enquiry forms and structured data before deploying.
+
+The original PMS page remains at `src/app/services/portfolio-management/page.js`. Original service data, FAQs and comparison content remain in their existing source modules. `pmsCopy(original, temporary)` retains mixed-page wording while selecting the temporary version. SIF comparison rows retain their original PMS column in source and omit that column while hidden. Original PMS images remain stored for restoration and are not rendered by public pages while hidden.
+
+## Other temporary presentation changes
+
+**Comprehensive Financial Planner** is currently displayed as **Comprehensive Financial Calculator**. Its functionality and `/calculators/comprehensive` URL remain available. The displayed title is in the calculator component, `src/data/bannerData.js` and the page metadata; navigation, footer and breadcrumbs also use Calculator. This is a name change, not a hidden feature.
+
+Public advisory wording and several guarantee claims were previously revised. Those are content corrections rather than paused functionality; details are in `COMPLIANCE_REVIEW_NOTES.md`. Historical commented-out components unrelated to these changes are not part of this recent-hide register.
+
+The current distributor label in website text is **AMFI-registered Mutual Fund & SIF Distributor**. The archived machine-readable summary also uses this label so restoring PMS does not restore the older wording. The hidden SIF poster images remain preserved originals; their baked-in distributor wording and PMS references need updating before reusing those images publicly.
+
+These changes do not remove search-engine caches, external media or previously downloaded content. They do not certify regulatory compliance. Production deployment status must be checked separately; editing this repository does not update the live website automatically.

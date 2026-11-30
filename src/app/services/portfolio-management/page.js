@@ -26,10 +26,16 @@ import caseStudyData from "@/data/caseStudyData";
 import seoData from "@/data/seoData";
 import { createPageMetadata } from "@/utils/metadata";
 import RelatedServiceCallout from "@/components/RelatedServiceCallout/RelatedServiceCallout";
+import { notFound } from "next/navigation";
+import visibility from "@/config/siteFeatures.cjs";
 
-export const metadata = createPageMetadata(seoData["/services/portfolio-management"]);
+export const metadata = {
+  ...createPageMetadata(seoData["/services/portfolio-management"]),
+  ...(!visibility.siteFeatures.pms && { robots: { index: false, follow: false } }),
+};
 
 export default function PMS() {
+    if (!visibility.siteFeatures.pms) notFound();
     const { title, steps } = howToInvestData.pms;
     const { processTitle, processImage, processAlt } = serviceProcessData.pms;
     const {

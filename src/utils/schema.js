@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 export const SITE_URL = "https://www.ideas2invest.com";
 
 export function absoluteUrl(path) {
@@ -65,7 +66,7 @@ export function createFinancialServiceSchema(footerData) {
     url: SITE_URL,
     logo: absoluteUrl(company.logo),
     description:
-      "Ideas2Invest is an AMFI Registered Mutual Fund Distributor, ARN-113588, providing mutual fund, SIP, insurance, wealth management, PMS, AIF, corporate fixed deposit, and foreign investment services.",
+      visibility.pmsCopy("Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, providing mutual fund, SIP, insurance, wealth management, PMS, AIF, corporate fixed deposit, and foreign investment services.", "Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, providing mutual fund, SIP, insurance, wealth management, AIF, corporate fixed deposit, and foreign investment services."),
     telephone: [company.phone1, company.phone2],
     email: company.email,
     address: {
@@ -88,7 +89,7 @@ export function createFinancialServiceSchema(footerData) {
       "Corporate Fixed Deposits",
       "Foreign Investment",
       "Financial Planning",
-    ],
+    ].filter(visibility.isPmsVisible),
   };
 }
 
@@ -278,7 +279,7 @@ export function createBlogListingSchema(blogItems) {
         url: `${SITE_URL}/blogs`,
         name: "Ideas2Invest Blog",
         description:
-          "Investment planning, mutual fund, SIP, PMS, AIF, insurance, and wealth education articles from Ideas2Invest.",
+          visibility.pmsCopy("Investment planning, mutual fund, SIP, PMS, AIF, insurance, and wealth education articles from Ideas2Invest.", "Investment planning, mutual fund, SIP, AIF, insurance, and wealth education articles from Ideas2Invest."),
         isPartOf: {
           "@type": "WebSite",
           "@id": `${SITE_URL}/#website`,

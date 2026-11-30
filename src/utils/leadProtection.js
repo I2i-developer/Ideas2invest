@@ -1,3 +1,4 @@
+const visibility = require("../config/siteFeatures.cjs");
 const crypto = require("crypto");
 
 const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
@@ -10,7 +11,7 @@ const identitySubmissionTimes = new Map();
 const SERVICE_INTERESTS = [
   "Mutual Funds",
   "SIP / SWP Planning",
-  "PMS / AIF",
+  visibility.pmsCopy("PMS / AIF", "Alternative Investment Funds (AIF)"),
   "Specialized Investment Fund (SIF)",
   "GIFT City / Dollar Investment",
   "Insurance",

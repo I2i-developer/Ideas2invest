@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 import { blog as mutualFundBasics } from "./mutual-fund-basics";
 import { blog as mutualFundTypes } from "./mutual-fund-types";
 import { blog as FourSmartWaysToMaximizeSIPReturns} from "./4-smart-ways-maximize-sip"
@@ -52,4 +53,8 @@ export const blogs = [
     arbitrageFundsVsLiquidFunds,
     xirrVsCagr,
     totalExpenseRatio,
-];
+].map(blog => ({
+  ...blog,
+  category: Array.isArray(blog.category) ? blog.category.filter(visibility.isPmsVisible) : blog.category,
+  tags: Array.isArray(blog.tags) ? blog.tags.filter(visibility.isPmsVisible) : blog.tags,
+}));

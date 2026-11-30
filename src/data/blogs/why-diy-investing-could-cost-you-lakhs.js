@@ -76,7 +76,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "We focus on your personal life map, not just a stock chart. As an <a href='/about'><b>AMFI-registered mutual fund distributor</b></a>, our core motto—<b>'Your Goal • Our Objective'</b>—means we help you stay disciplined when market noise tries to push you off course."
+      text: "We focus on your personal life map, not just a stock chart. As an <a href='/about'><b>AMFI-registered Mutual Fund & SIF Distributor</b></a>, our core motto—<b>'Your Goal • Our Objective'</b>—means we help you stay disciplined when market noise tries to push you off course."
     },
 
     {

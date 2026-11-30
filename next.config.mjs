@@ -26,9 +26,9 @@ const nextConfig = {
     qualities: [85],
   },
   async redirects() {
-    return visibility.hiddenRoutes.map(source => ({
+    return visibility.hiddenRouteRedirects.map(({ source, destination }) => ({
       source: `${source}/:path*`,
-      destination: '/calculators',
+      destination,
       permanent: false,
     }));
   },

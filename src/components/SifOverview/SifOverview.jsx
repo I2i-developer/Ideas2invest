@@ -1,4 +1,5 @@
 import Link from "next/link";
+import visibility from "@/config/siteFeatures.cjs";
 import {
   sifAudiences,
   sifBenefits,
@@ -35,9 +36,9 @@ export default function SifOverview() {
             derivatives, while remaining subject to regulatory limits, risk management, and disclosure requirements.
           </p>
           <p>
-            SIFs are intended to bridge the space between conventional <Link href="/mutual-funds">Mutual Funds</Link>
+            {visibility.siteFeatures.pms ? <>SIFs are intended to bridge the space between conventional <Link href="/mutual-funds">Mutual Funds</Link>
             {" "}and <Link href="/services/portfolio-management">Portfolio Management Services</Link>. They are not a
-            replacement for either, and they are not suitable for every investor. The right choice depends on the
+            replacement for either, and they are not suitable for every investor.</> : <>Compared with conventional <Link href="/mutual-funds">Mutual Funds</Link>, SIFs offer specialised strategies and are not suitable for every investor.</>} The right choice depends on the
             strategy, time horizon, liquidity needs, and ability to understand and tolerate additional risk.
           </p>
           <div className={styles.thresholdNote}>
@@ -77,7 +78,7 @@ export default function SifOverview() {
               not automatically mean better returns.
             </p>
           </div>
-          <div className={styles.spectrum}>
+          <div className={styles.spectrum} style={{ "--spectrum-columns": sifSpectrum.length }}>
             {sifSpectrum.map((item, index) => (
               <article className={`${styles.spectrumItem} ${item.featured ? styles.featured : ""}`} key={item.title}>
                 <span className={styles.stepNumber}>{index + 1}</span>
@@ -148,17 +149,17 @@ export default function SifOverview() {
         <div className={styles.wideContainer}>
           <div className={styles.sectionHeading}>
             <p className={styles.eyebrow}>Compare structures</p>
-            <h2 id="comparison-title">SIF vs Mutual Funds vs PMS vs AIF</h2>
+            <h2 id="comparison-title">{visibility.pmsCopy("SIF vs Mutual Funds vs PMS vs AIF", "SIF vs Mutual Funds vs AIF")}</h2>
             <p>These are general comparisons. Product documents and current regulations govern each offering.</p>
           </div>
-          <div className={styles.tableScroller} tabIndex="0" role="region" aria-label="Comparison of SIF, mutual funds, PMS, and AIF">
+          <div className={styles.tableScroller} tabIndex="0" role="region" aria-label={visibility.pmsCopy("Comparison of SIF, mutual funds, PMS, and AIF", "Comparison of SIF, mutual funds, and AIF")}>
             <table className={styles.comparisonTable}>
               <thead>
                 <tr>
                   <th scope="col">Parameter</th>
                   <th scope="col">Mutual Funds</th>
                   <th scope="col" className={styles.sifColumn}>SIF</th>
-                  <th scope="col">PMS</th>
+                  {visibility.siteFeatures.pms && <th scope="col">PMS</th>}
                   <th scope="col">AIF</th>
                 </tr>
               </thead>
@@ -239,7 +240,7 @@ export default function SifOverview() {
             ))}
           </div>
           <p className={styles.complianceNote}>
-            Ideas2Invest is an AMFI-registered Mutual Fund Distributor, ARN-113588. Any SIF distribution or transaction
+            Ideas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588. Any SIF distribution or transaction
             support is subject to applicable certifications, regulatory requirements, and product availability.
           </p>
         </div>
@@ -251,7 +252,7 @@ export default function SifOverview() {
             <p className={styles.eyebrow}>Continue exploring</p>
             <h2 id="related-title">Related Investment Solutions</h2>
           </div>
-          <div className={styles.relatedGrid}>
+          <div className={styles.relatedGrid} style={{ "--related-columns": sifRelatedServices.length }}>
             {sifRelatedServices.map((service) => (
               <Link href={service.href} className={styles.relatedCard} key={service.href}>
                 <h3>{service.title}</h3><p>{service.description}</p><span>Learn more</span>

@@ -7,7 +7,7 @@ import styles from "./page.module.css";
 export const metadata = {
   title: "Commission Disclosure | Ideas2Invest",
   description:
-    "Commission disclosure for mutual fund regular plans distributed by Ideas2Invest, AMFI registered Mutual Fund Distributor ARN-113588.",
+    "Commission disclosure for mutual fund regular plans distributed by Ideas2Invest, AMFI-registered Mutual Fund & SIF Distributor ARN-113588.",
   alternates: {
     canonical: "https://www.ideas2invest.com/disclosures",
   },
@@ -38,7 +38,7 @@ export default function DisclosuresPage() {
           <h1 id="disclosure-title">Disclosures</h1>
           <p>
             Commission-rate disclosure for mutual fund regular plans distributed
-            by Ideas2Invest, AMFI registered Mutual Fund Distributor{" "}
+            by Ideas2Invest, AMFI-registered Mutual Fund & SIF Distributor{" "}
             <strong>{commissionDisclosure.arn}</strong>.
           </p>
         </section>

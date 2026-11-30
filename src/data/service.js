@@ -1,3 +1,4 @@
+import visibility from "@/config/siteFeatures.cjs";
 const services = [
   {
     title: 'Mutual Funds',
@@ -82,4 +83,4 @@ const services = [
   },
 ]
 
-export default services
+export default services.filter(service => visibility.isPublicRoute("/" + service.slug))

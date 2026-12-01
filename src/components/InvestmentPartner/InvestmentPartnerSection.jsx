@@ -23,7 +23,7 @@ const InvestmentPartnerSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          Comprehensive & personalized solutions tailored to your financial goals.
+          Product information, documentation and distribution support.
         </motion.p>
       </div>
 

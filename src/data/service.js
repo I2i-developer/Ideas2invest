@@ -4,7 +4,7 @@ const services = [
     title: 'Mutual Funds',
     slug: 'mutual-funds',
     image: '/assets/images/services/2.jpg',
-    description: 'Wide range of mutual fund services tailored to your goals.',
+    description: "Mutual fund product information and distribution support.",
     subServices: [
       {
         title: 'SIP (Systematic Investment Plan)',

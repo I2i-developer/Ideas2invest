@@ -14,7 +14,7 @@ import { createPageMetadata } from "@/utils/metadata";
 export const metadata = createPageMetadata({
     title: "Target SIP Calculator | Ideas2Invest",
     description:
-        "Estimate a monthly SIP contribution using a target amount, time horizon and assumed return. Results are illustrative, not personalised recommendations.",
+        "Estimate a monthly SIP contribution using a target amount, time horizon and assumed return. Results are illustrative, not recommendations for individual circumstances.",
     canonical: "https://www.ideas2invest.com/calculators/goal-sip",
 });
 

@@ -12,7 +12,7 @@ export default function ServiceCards() {
     },
     {
       title: "NRI Taxation",
-      desc: "Navigate Indian and global taxation with clarity and compliance, tailored for NRIs across the globe.",
+      desc: "Read information about tax documentation and cross-border requirements; consult a qualified tax professional about the applicable rules.",
       link: "/nri-services/taxation",
       img: "/images/nri/taxation.jpg",
       alt: "NRI Taxation Guidance"

@@ -29,15 +29,15 @@ export default function About() {
             your financial journey.
           </p>
           <p>
-            Our team of experts provides personalized investment strategies
-            tailored to your unique goals.
+            Our team provides product information and distribution support.
+            Contact us for help with documentation and transaction processes.
           </p>
           <p>
             Explore mutual fund features, investment risks and transaction processes.
             Our team provides product information and distribution support.
           </p>
           <p>
-            Focused on innovation and client-centric services, Ideas 2 Invest delivers personalized financial strategies to create long-term value for individuals and businesses.
+            Ideas2Invest supports investors with product information, documentation and transaction assistance.
           </p>
           <Link href="https://ideas2invest.wealthmagic.in/" className={styles.ctaBtn}>Open Free Account Now</Link>
         </motion.div>

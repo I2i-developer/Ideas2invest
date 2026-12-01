@@ -111,7 +111,7 @@ export const blog = {
     },
     {
       type: "cta",
-      text: "Build a legacy that lasts. Contact the Ideas2Invest wealth desk today for a personalized review of your portfolio.",
+      text: "Contact Ideas2Invest for fund information, disclosed costs and transaction assistance.",
       buttonText: "Review My Portfolio",
       href: "/contact"
     },

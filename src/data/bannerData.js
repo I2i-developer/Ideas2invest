@@ -15,7 +15,7 @@ export const bannerData = {
   mutualFunds: {
     title: "Unlock Financial Growth with Mutual Funds",
     description:
-      "We help you grow your wealth with the right mutual fund strategies tailored to your goals, risk appetite, and financial journey.",
+      "Explore mutual fund features, costs, risks and transaction processes. Our team provides product information and distribution support.",
     bannerImage: "/assets/images/services/2.jpg",
   },
   dollarInvestment: {
@@ -27,7 +27,7 @@ export const bannerData = {
   lifeInsurance: {
     title: "Protect What Matters Most with Life Insurance",
     description:
-      "Protect your loved ones’ future with comprehensive life insurance solutions tailored to your needs.",
+      "Understand life insurance features, available coverage options and the applicable policy terms.",
     bannerImage: "/assets/images/services/life-insurance.jpg",
   },
   healthInsurance: {
@@ -69,7 +69,7 @@ export const bannerData = {
   sip: {
     title: "Start Your Wealth Journey with Systematic Investment Plans (SIP)",
     description:
-      "Invest regularly and build wealth over time with our SIP solutions tailored to your financial goals.",
+      "Learn how periodic mutual fund contributions work. SIPs are market-linked and do not guarantee returns or eliminate investment risk.",
     bannerImage: "/assets/images/services/sip.jpg",
   },
   elss: {
@@ -80,7 +80,7 @@ export const bannerData = {
   },
   empoweringWomen: {
     title: "Take Charge of Your Wealth: Mutual Funds for Women",
-    description: "Unlock financial independence with tailored mutual fund solutions that help women grow, secure, and manage their wealth confidently.",
+    description: "Explore mutual fund features, costs, risks and distribution support for women investors.",
     bannerImage: "/assets/images/services/women-investors.jpg",
   },
   foreignInvestors: {
@@ -90,7 +90,7 @@ export const bannerData = {
   },
   retirementIncome: {
     title: "Secure Your Retirement with Mutual Funds",
-    description: "Plan for a steady post-retirement income using strategic mutual fund investments tailored to your goals.",
+    description: "Understand mutual fund withdrawal methods, costs, liquidity and risks. Market-linked returns and future income are not guaranteed.",
     bannerImage: "/assets/images/services/retirement-income.jpg",
   },
   changeDistributor: {
@@ -117,7 +117,7 @@ export const bannerData = {
     bannerImage: "/assets/images/services/nri-taxation-copy.jpg",
   },
   nriInvestment: {
-    title: "Tailored & Seamless Investment Solutions for Global NRIs",
+    title: "Investment Information and Process Support for NRIs",
     description:
       "Unlock seamless access to India’s diverse investment opportunities. From mutual funds and equities to real estate and fixed deposits, we help NRIs build wealth securely and efficiently.",
     bannerImage: "/assets/images/services/nri-investment.jpg",
@@ -149,7 +149,7 @@ export const bannerData = {
   comprehensivePlanner: {
     title: "Comprehensive Financial Calculator",
     description:
-      "Compare illustrative estimates for retirement, education, weddings, travel and other target amounts using your own assumptions. Results do not constitute a personalised financial service or product recommendation.",
+      "Compare illustrative estimates for retirement, education, weddings, travel and other target amounts using your own assumptions. Results do not assess individual suitability or recommend a product.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   lumpsum: {
@@ -179,7 +179,7 @@ export const bannerData = {
   weddingCalculator: {
     title: "Plan the Wedding of Your Dreams Without Financial Worries",
     description:
-      "Estimate a future wedding budget using current costs, a time period and an assumed inflation rate. Any investment illustrations are hypothetical, not personalised recommendations.",
+      "Estimate a future wedding budget using current costs, a time period and an assumed inflation rate. Any investment illustrations are hypothetical and do not assess individual suitability or recommend a product.",
     bannerImage: "/assets/images/banner/allcalculatorsbanner.jpg",
   },
   vacationCalculator: {

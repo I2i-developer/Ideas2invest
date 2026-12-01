@@ -126,7 +126,7 @@ export default function ReportExport({ results, reportRef, userInfo, isLoggedIn 
         </button>
         {!isLoggedIn && (
           <p style={{ color: "#d00", marginTop: "8px", fontSize: "0.9rem" }}>
-            🔒 Please log in to download your personalized report.
+            🔒 Please log in to download your calculation report.
           </p>
         )}
       </div>

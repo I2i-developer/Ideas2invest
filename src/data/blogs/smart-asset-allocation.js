@@ -110,7 +110,7 @@ export const blog = {
     {
       type: "faq",
       question: "What is the 'Rule of 100' or '120'?",
-      answer: "Age-based rules are rough illustrations and cannot assess individual suitability. Consider the <a href='/blogs/truth-about-india-real-inflation-rate'><b>effect of inflation</b></a>, liquidity needs and capacity for loss; a rule of thumb is not a personalised recommendation."
+      answer: "Age-based rules are rough illustrations and cannot assess individual suitability. Consider the <a href='/blogs/truth-about-india-real-inflation-rate'><b>effect of inflation</b></a>, liquidity needs and capacity for loss; a rule of thumb is not a recommendation for individual circumstances."
     },
     {
       type: "faq",

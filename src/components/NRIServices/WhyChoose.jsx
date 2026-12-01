@@ -13,12 +13,12 @@ export default function WhyChoose() {
       id: 2,
       title: "Trusted by NRIs Worldwide",
       description:
-        "Serving clients across 20+ countries with secure, compliant, and personalized investment solutions.",
+        "Providing product information and process support for clients across 20+ countries, subject to applicable eligibility and product requirements.",
       icon: "/assets/images/icons/trusted.svg",
     },
     {
       id: 3,
-      title: "Tailored Solutions",
+      title: "Product Information",
       description:
         "Product information and documentation assistance for eligible NRI investment routes.",
       icon: "/assets/images/icons/tailored.svg",
@@ -45,7 +45,7 @@ export default function WhyChoose() {
         Why Choose Ideas2Invest for NRI Financial Services?
       </h2>
       <p className={styles.subHeading}>
-        Unlock hassle-free investment, taxation, and compliance solutions tailored for Non-Resident Indians.
+        Explore NRI investment information, documentation and applicable eligibility requirements.
       </p>
       <div className={styles.whyGrid}>
         {benefits.map((benefit) => (

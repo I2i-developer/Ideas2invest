@@ -37,7 +37,7 @@ const investmentPartnerData = {
   additionalItems: [
     {
       title: visibility.pmsCopy("PMS / AIF", "Alternative Investment Funds (AIF)"),
-      description: "Tailored portfolio strategies for high-net-worth individuals.",
+      description: "Product information for eligible investors, subject to the relevant terms and entry requirements.",
       icon: "/assets/images/icons/portfolio-mgmnt.png",
     },
     {

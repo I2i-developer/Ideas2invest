@@ -78,7 +78,7 @@ const howToInvestData = {
         id: 1,
         title: "Choose Your NRI Service",
         description:
-          "Select the right service for your needs—Gift City investments, NRI taxation support, or tailored investment solutions designed for NRIs.",
+          "Review information about GIFT City investment routes and available NRI services, including eligibility and documentation requirements.",
         icon: "/assets/images/icons/howtoinvest1.svg",
       },
       {

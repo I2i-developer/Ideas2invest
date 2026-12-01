@@ -40,9 +40,9 @@ const serviceInfoData = {
     },
     nriServices: {
         sectionTitle: "Comprehensive NRI Services in India",
-        sectionSubTitle: "Tailored Financial & Investment Solutions for NRIs",
+        sectionSubTitle: "Investment Information and Process Support for NRIs",
         definition:
-            "Our NRI Services are designed to simplify financial management, taxation, and investments for Non-Resident Indians (NRIs) across the globe. Whether you are looking to invest in India through innovative platforms like GIFT City, manage your tax liabilities efficiently, or explore customized investment options, Ideas2Invest provides complete end-to-end solutions. With deep expertise in cross-border finance and compliance, we empower NRIs to seamlessly participate in India’s high-growth economy while ensuring regulatory ease, tax benefits, and transparent execution.",
+            "Ideas2Invest provides product information and documentation assistance for eligible NRI investment routes, including GIFT City options. Product availability, taxation and repatriation conditions depend on applicable rules and the investor's circumstances. Consult qualified tax and legal professionals about cross-border requirements.",
         advantages: [
             "End-to-end financial solutions for NRIs under one platform",
             "Investment opportunities in equities, debt, mutual funds, and AIFs",
@@ -53,7 +53,7 @@ const serviceInfoData = {
             "Globally compliant, tax-efficient, and transparent processes",
         ],
         howToChoose:
-            "NRIs should first identify their financial goals—whether wealth creation, tax efficiency, or retirement income. Based on these, they can select relevant services like Gift City investments for global participation, NRI taxation support for compliance, or customized investment avenues for long-term growth. Consult qualified tax and legal professionals about applicable Indian and cross-border requirements before investing.",
+            "NRI investment products have different eligibility, banking, taxation and repatriation requirements. Review the relevant product documents and consult qualified tax and legal professionals about applicable Indian and cross-border rules.",
         waysToInvest: [
             {
                 title: "Gift City Opportunities",
@@ -64,7 +64,7 @@ const serviceInfoData = {
                 desc: "Simplify your tax compliance with professional guidance on double taxation treaties, capital gains, and income repatriation.",
             },
             {
-                title: "Tailored NRI Investments",
+                title: "NRI Investment Information",
                 desc: "Explore India-focused mutual funds, fixed deposits, and alternative assets curated to suit NRI investor needs.",
             },
         ],
@@ -253,7 +253,7 @@ const serviceInfoData = {
             "Covers medical expenses, vehicle damages, property loss, and travel risks",
             "Protects valuable assets from natural disasters, theft, and accidents",
             "Offers financial support during emergencies without depleting savings",
-            "Customizable plans for individuals, families, and businesses",
+            "Policy options and coverage levels vary by insurer and product terms",
             "Tax benefits on certain general insurance policies (like health insurance)",
         ],
         howToChoose:
@@ -549,7 +549,7 @@ const serviceInfoData = {
             },
             {
                 title: "Structured Products & Insurance-linked Solutions",
-                desc: "Customized products for capital preservation, currency hedging, or estate matters — review complexity, costs and enforceability across jurisdictions.",
+                desc: "Product structures differ in purpose, complexity, costs and restrictions. Consult appropriately qualified professionals about cross-border and estate matters.",
             },
         ],
     },

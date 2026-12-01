@@ -181,7 +181,7 @@ export const blog = {
     },
     {
       type: "cta",
-      text: "Explore illustrative investment calculators to understand contributions, time horizons and assumed returns. Calculator results are not personalised product recommendations.",
+      text: "Explore illustrative investment calculators to understand contributions, time horizons and assumed returns. Calculator results are not recommendations for individual circumstances.",
       buttonText: visibility.siteFeatures.financialRiskMeter ? "Check my Risk Profile" : "Explore Calculators",
       href: visibility.siteFeatures.financialRiskMeter ? "/calculators/financial-risk-meter" : "/calculators"
     },

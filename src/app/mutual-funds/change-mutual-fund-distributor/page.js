@@ -37,7 +37,7 @@ export default function ChangeDistributorPage() {
     const benefits = [
         {
             title: "Better Guidance",
-            description: "Switch to a distributor who understands your goals and provides personalized investment guidance.",
+            description: "Ask the distributor for product information, applicable charges and transaction assistance.",
             icon: "/assets/images/icons/advice.svg",
             image: "/assets/images/services/advice.jpg",
         },
@@ -79,7 +79,7 @@ export default function ChangeDistributorPage() {
         },
         {
             title: "Confirm & Start",
-            description: "Once processed, your investments are with your new distributor, and you can enjoy personalized guidance.",
+            description: "Once the change is approved, request investment records, product information and transaction assistance from your new distributor.",
             icon: "/assets/images/icons/start.png",
         },
     ];
@@ -87,7 +87,7 @@ export default function ChangeDistributorPage() {
     const personas = [
         {
             name: "Young Investor",
-            tagline: "Looking for personalized guidance",
+            tagline: "Seeking product information",
             avatar: "/assets/images/icons/young.png",
             image: "/assets/images/personas/distributor1.jpg",
             title: "Smart Start",
@@ -107,7 +107,7 @@ export default function ChangeDistributorPage() {
             description: "Consolidating holdings may make investment records easier to access and review.",
             benefits: [
                 "Simplified portfolio",
-                "Customized investment guidance",
+                "Product information and transaction support",
                 "Better tax efficiency",
             ],
         },
@@ -154,7 +154,7 @@ export default function ChangeDistributorPage() {
                 "No paperwork",
                 "Existing relationship maintained",
             ],
-            cons: ["May not get personalized guidance", "Limited portfolio optimization"],
+            cons: ["May need to obtain product information separately", "Support depends on the selected service provider"],
             highlight: false,
         },
         {
@@ -200,7 +200,7 @@ export default function ChangeDistributorPage() {
             />
             <ServiceCTASection
                 title="Switch Your Distributor Today"
-                description="Get personalized guidance and consolidate your investments under one trusted distributor."
+                description={"Get product information and assistance with consolidating investment records."}
                 benefits={[
                     "Simplified investment tracking",
                     "Better guidance for SIP & Lumpsum",

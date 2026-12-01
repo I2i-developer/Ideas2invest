@@ -73,7 +73,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "By pooling resources, mutual funds provide access to institutional risk management that is difficult to replicate individually. Explore our framework for <a href='/blogs/smart-asset-allocation'><b>smart asset allocation</b></a> to see how we build resilient portfolios tailored to long-term goals."
+      text: "A mutual fund pools investors' money, and its appointed fund manager makes investment decisions within the scheme mandate. Our article on <a href='/blogs/smart-asset-allocation'><b>asset allocation</b></a> explains general concepts; diversification does not guarantee returns or capital protection."
     },
 
     {

@@ -105,7 +105,7 @@ export default function FaqPage() {
       {/* CTA */}
       <div className={styles.cta}>
         <h3>Still have questions?</h3>
-        <p>Contact our support team for personalized guidance.</p>
+        <p>Contact our support team for product information and process assistance.</p>
         <a href="/contact" className={styles.ctaBtn}>Contact Us</a>
       </div>
     </div>

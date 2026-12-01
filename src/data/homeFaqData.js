@@ -22,7 +22,7 @@ export const homeFaqData = [
   {
     question: "What services do you offer?",
     answer:
-      visibility.pmsCopy("We offer mutual fund investments, insurance solutions, portfolio management, and more tailored financial services.", "We offer mutual fund investments, insurance solutions, and more tailored financial services."),
+      visibility.pmsCopy("We offer mutual fund investments, insurance solutions, portfolio management, and related product information and process support.", "We offer mutual fund investments, insurance solutions, and related product information and process support."),
   },
   {
     question: "Are you AMFI registered?",

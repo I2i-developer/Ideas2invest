@@ -68,7 +68,7 @@ const comparisonData = {
       {
         id: 5,
         label: "Diversification",
-        left: "Wide choice across asset classes—equities, debt, AIFs, REITs, and fixed-income products tailored for NRIs.",
+        left: "Information about asset classes and products available to eligible NRIs, subject to the applicable product and regulatory requirements.",
         right: "Limited investment options and exposure to only a few asset classes due to regulatory and logistical constraints.",
       },
     ],
@@ -433,7 +433,7 @@ const comparisonData = {
       {
         id: 6,
         label: "Regulatory Environment",
-        left: "Globally benchmarked, transparent, and investor-friendly IFSC regulations tailored for NRIs and foreign nationals.",
+        left: "IFSC investment routes have specific eligibility, disclosure and regulatory requirements for NRIs and foreign nationals.",
         right: "Traditional routes are often fragmented across multiple Indian regulators, causing delays and complexity.",
       },
     ],

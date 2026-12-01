@@ -14,6 +14,12 @@ const visibility = require('../src/config/siteFeatures.cjs');
   assert.equal(visibility.isPlanningContentVisible('Retirement planner checklist'), false);
   assert.equal(visibility.isPlanningContentVisible('Systematic Investment Plan information'), true);
   assert.equal(visibility.isPlanningContentVisible('Quarterly market performance'), true);
+  for (const text of ['tailored', 'Tailor-Made', 'tailor made', 'tailormade', 'tailored made', 'bespoke', 'customized', 'customisable', 'customization', 'personalized', 'personalised', 'personalize', 'personalisation', 'made-to-measure', 'custom-built']) {
+    assert.equal(visibility.hasBespokeWording(text), true, text);
+  }
+  for (const text of ['Product information and distribution support', 'Custom Goal', 'Quarterly market performance']) {
+    assert.equal(visibility.hasBespokeWording(text), false, text);
+  }
   const contactText = 'Email: info@example.com\n\u2022 Phone: +91 9810353354 or +91 9711119175\n\u2022 Address: New Delhi';
   assert.equal(visibility.publicPhoneText(contactText), 'Email: info@example.com\n\u2022 Address: New Delhi');
   for (const suffix of ['', '/', '?source=old-link', '#results', '/results']) {

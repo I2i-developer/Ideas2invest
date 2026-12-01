@@ -21,7 +21,7 @@ export const faqData = [
       {
         question: "How can I choose the right Mutual Fund for my goals?",
         answer:
-          "The right fund depends on your investment goal, risk appetite, and time horizon. For instance, equity funds suit long-term growth, while debt funds are better for short-term stability. You can consult Ideas2Invest experts for personalized guidance.",
+          "Fund categories differ in assets, mandates, costs, liquidity and risks. Read the relevant scheme documents. Ideas2Invest can explain product features and transaction processes; recommendations for individual circumstances require an appropriately qualified and, where required, registered professional.",
       },
       {
         question: "Can I withdraw my Mutual Fund investment anytime?",

@@ -211,9 +211,10 @@ export default async function handler(req, res) {
 }
 
 function sendFilteredResults(res, news, category) {
-  let filtered = news.filter(item => visibility.isPlanningContentVisible(
-    [item.title, item.description, item.content].filter(Boolean).join(' ')
-  ));
+  let filtered = news.filter(item => {
+    const text = [item.title, item.description, item.content].filter(Boolean).join(' ');
+    return visibility.isPlanningContentVisible(text) && !visibility.hasBespokeWording(text);
+  });
 
   if (category !== "All") {
     filtered = filtered.filter((item) =>

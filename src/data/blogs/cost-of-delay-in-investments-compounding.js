@@ -85,7 +85,7 @@ export const blog = {
     },
     {
       type: "paragraph",
-      text: "We structure portfolios using proper [tooltip:Asset Allocation|The strategy of dividing an investment portfolio among different asset categories, such as equities, debt, and cash, to balance risk and reward.] tailored to your unique financial milestones. Discover more about this framework in our detailed post on <a href='/blogs/smart-asset-allocation'><b>smart asset allocation</b></a>."
+      text: "[tooltip:Asset Allocation|The division of an investment portfolio among asset classes such as equity, debt and cash.] is a general investment concept. Read our <a href='/blogs/smart-asset-allocation'><b>asset allocation guide</b></a> for an educational explanation. Ideas2Invest provides product information and distribution support."
     },
 
     {

@@ -83,3 +83,14 @@ The build was verified in an isolated copy outside OneDrive to avoid filesystem 
 - Desktop and mobile Chrome checks covered the homepage, About, Services, the Target SIP and Comprehensive calculators, the blog hub and news. The calculator example produced its Calculation Summary without planning wording. Controlled news fixtures confirmed that planning-language stories were hidden while other news remained visible; no real news API request was needed for this check.
 - Calculator numeric constants and operators were checked against the original source and remained unchanged. This is a wording/visibility validation, not a certification of calculator suitability or regulatory compliance. Source identifiers, image filenames and non-public archives may retain historical terminology.
 - No production deployment was performed.
+
+## Bespoke service wording validation on 30 November 2026
+
+- Public tailored/tailor-made, bespoke, customised/customized and personalised/personalized service claims were rephrased as product information, documentation, coverage options and transaction support. Full claims were rewritten where changing a single adjective would leave the same implication.
+- Disclaimers still distinguish general information from suitability assessments and recommendations for individual circumstances, and still direct readers to appropriately qualified professionals. Privacy/cookie text retains its information-use and browsing-preference disclosures.
+- Original changed wording is recorded in `src/data/archives/bespoke-wording-20261130.json`. Original customer quotations, currently hidden PMS/risk/planning content and technical asset filenames are preserved. No matching wording was found inside SVG asset text.
+- News filtering applies to fresh and cached responses and to the client display. Stories containing the targeted wording are omitted without rewriting third-party articles. Tests cover British/American spellings and variants such as tailor-made, tailormade, made-to-measure and custom-built; a calculator's Custom Goal input is unaffected.
+- Production build, sitemap generation, visibility tests and lead-protection tests passed. Targeted linting reported no errors; the existing news-hook dependency and image-optimisation warnings remain.
+- An 82-page HTTP crawl found no targeted wording in public text, labels, metadata or JSON-LD, and no regressions to the earlier planning, PMS, Risk Meter or phone controls. Machine-readable summary and redirect checks passed.
+- Desktop and mobile checks passed on Home, About, Services, Contact, NRI Services, FAQ, Change Distributor, the Comprehensive calculator and News. The calculator example produced its summary. Controlled news fixtures hid the bespoke-service story and retained the ordinary market story. No real news API request was needed for that check.
+- The final build was checked against the edited source. No production deployment was performed.

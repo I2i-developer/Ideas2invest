@@ -25,7 +25,7 @@ import { createPageMetadata } from "@/utils/metadata";
 
 export const metadata = createPageMetadata({
   title: "NRI Services in India | Ideas2Invest",
-  description: "Discover NRI-focused financial services including Gift City investments, taxation solutions, and tailored investment opportunities for NRIs worldwide.",
+  description: "Explore NRI investment-product information, GIFT City investment routes and applicable eligibility and documentation requirements.",
   canonical: "https://www.ideas2invest.com/nri-services"
 });
 
@@ -34,7 +34,7 @@ export default function NRIServices() {
   const steps2 = [
     {
       title: "Select Your NRI Service",
-      description: "Choose from Gift City investments, NRI taxation support, or tailored investment solutions that align with your goals.",
+      description: "Review information about GIFT City investment routes, NRI tax documentation and available investment products.",
       icon: "/assets/images/icons/plan.png",
     },
     {

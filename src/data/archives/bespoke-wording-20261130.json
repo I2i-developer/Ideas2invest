@@ -1,0 +1,517 @@
+{
+  "date": "2026-11-30",
+  "purpose": "Original wording before replacing bespoke/personalised service claims. Non-public review archive; not an automatic rollback script.",
+  "files": [
+    {
+      "path": "src/app/calculators/goal-sip/page.js",
+      "edits": [
+        {
+          "start": 941,
+          "end": 1094,
+          "original": "\"Estimate a monthly SIP contribution using a target amount, time horizon and assumed return. Results are illustrative, not personalised recommendations.\"",
+          "replacement": "\"Estimate a monthly SIP contribution using a target amount, time horizon and assumed return. Results are illustrative, not recommendations for individual circumstances.\"",
+          "line": 17
+        }
+      ]
+    },
+    {
+      "path": "src/app/mutual-funds/change-mutual-fund-distributor/page.js",
+      "edits": [
+        {
+          "start": 9164,
+          "end": 9255,
+          "original": "\"Get personalized guidance and consolidate your investments under one trusted distributor.\"",
+          "replacement": "{\"Get product information and assistance with consolidating investment records.\"}",
+          "line": 203
+        },
+        {
+          "start": 7151,
+          "end": 7183,
+          "original": "\"Limited portfolio optimization\"",
+          "replacement": "\"Support depends on the selected service provider\"",
+          "line": 157
+        },
+        {
+          "start": 7114,
+          "end": 7149,
+          "original": "\"May not get personalized guidance\"",
+          "replacement": "\"May need to obtain product information separately\"",
+          "line": 157
+        },
+        {
+          "start": 5141,
+          "end": 5173,
+          "original": "\"Customized investment guidance\"",
+          "replacement": "\"Product information and transaction support\"",
+          "line": 110
+        },
+        {
+          "start": 4132,
+          "end": 4167,
+          "original": "\"Looking for personalized guidance\"",
+          "replacement": "\"Seeking product information\"",
+          "line": 90
+        },
+        {
+          "start": 3855,
+          "end": 3961,
+          "original": "\"Once processed, your investments are with your new distributor, and you can enjoy personalized guidance.\"",
+          "replacement": "\"Once the change is approved, request investment records, product information and transaction assistance from your new distributor.\"",
+          "line": 82
+        },
+        {
+          "start": 1953,
+          "end": 2052,
+          "original": "\"Switch to a distributor who understands your goals and provides personalized investment guidance.\"",
+          "replacement": "\"Ask the distributor for product information, applicable charges and transaction assistance.\"",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "path": "src/app/nri-services/page.js",
+      "edits": [
+        {
+          "start": 1939,
+          "end": 2058,
+          "original": "\"Choose from Gift City investments, NRI taxation support, or tailored investment solutions that align with your goals.\"",
+          "replacement": "\"Review information about GIFT City investment routes, NRI tax documentation and available investment products.\"",
+          "line": 37
+        },
+        {
+          "start": 1532,
+          "end": 1684,
+          "original": "\"Discover NRI-focused financial services including Gift City investments, taxation solutions, and tailored investment opportunities for NRIs worldwide.\"",
+          "replacement": "\"Explore NRI investment-product information, GIFT City investment routes and applicable eligibility and documentation requirements.\"",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "path": "src/components/About/AboutSection.jsx",
+      "edits": [
+        {
+          "start": 1316,
+          "end": 1508,
+          "original": "\r\n            Focused on innovation and client-centric services, Ideas 2 Invest delivers personalized financial strategies to create long-term value for individuals and businesses.\r\n          ",
+          "replacement": "\n            Ideas2Invest supports investors with product information, documentation and transaction assistance.\n          ",
+          "line": 39
+        },
+        {
+          "start": 972,
+          "end": 1105,
+          "original": "\r\n            Our team of experts provides personalized investment strategies\r\n            tailored to your unique goals.\r\n          ",
+          "replacement": "\n            Our team provides product information and distribution support.\n            Contact us for help with documentation and transaction processes.\n          ",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "path": "src/components/ComprehensiveCalculator/ReportExport.jsx",
+      "edits": [
+        {
+          "start": 5167,
+          "end": 5247,
+          "original": "\r\n            🔒 Please log in to download your personalized report.\r\n          ",
+          "replacement": "\n            🔒 Please log in to download your calculation report.\n          ",
+          "line": 128
+        }
+      ]
+    },
+    {
+      "path": "src/components/FaqCategories/FaqCategories.jsx",
+      "edits": [
+        {
+          "start": 3574,
+          "end": 3625,
+          "original": "Contact our support team for personalized guidance.",
+          "replacement": "Contact our support team for product information and process assistance.",
+          "line": 108
+        }
+      ]
+    },
+    {
+      "path": "src/components/InvestmentPartner/InvestmentPartnerSection.jsx",
+      "edits": [
+        {
+          "start": 871,
+          "end": 965,
+          "original": "\r\n          Comprehensive & personalized solutions tailored to your financial goals.\r\n        ",
+          "replacement": "\n          Product information, documentation and distribution support.\n        ",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "path": "src/components/NRIServices/ServiceCards.jsx",
+      "edits": [
+        {
+          "start": 477,
+          "end": 579,
+          "original": "\"Navigate Indian and global taxation with clarity and compliance, tailored for NRIs across the globe.\"",
+          "replacement": "\"Read information about tax documentation and cross-border requirements; consult a qualified tax professional about the applicable rules.\"",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "path": "src/components/NRIServices/WhyChoose.jsx",
+      "edits": [
+        {
+          "start": 1607,
+          "end": 1725,
+          "original": "\r\n        Unlock hassle-free investment, taxation, and compliance solutions tailored for Non-Resident Indians.\r\n      ",
+          "replacement": "\n        Explore NRI investment information, documentation and applicable eligibility requirements.\n      ",
+          "line": 47
+        },
+        {
+          "start": 673,
+          "end": 693,
+          "original": "\"Tailored Solutions\"",
+          "replacement": "\"Product Information\"",
+          "line": 21
+        },
+        {
+          "start": 478,
+          "end": 579,
+          "original": "\"Serving clients across 20+ countries with secure, compliant, and personalized investment solutions.\"",
+          "replacement": "\"Providing product information and process support for clients across 20+ countries, subject to applicable eligibility and product requirements.\"",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "path": "src/data/bannerData.js",
+      "edits": [
+        {
+          "start": 10466,
+          "end": 10647,
+          "original": "\"Estimate a future wedding budget using current costs, a time period and an assumed inflation rate. Any investment illustrations are hypothetical, not personalised recommendations.\"",
+          "replacement": "\"Estimate a future wedding budget using current costs, a time period and an assumed inflation rate. Any investment illustrations are hypothetical and do not assess individual suitability or recommend a product.\"",
+          "line": 182
+        },
+        {
+          "start": 8490,
+          "end": 8705,
+          "original": "\"Compare illustrative estimates for retirement, education, weddings, travel and other target amounts using your own assumptions. Results do not constitute a personalised financial service or product recommendation.\"",
+          "replacement": "\"Compare illustrative estimates for retirement, education, weddings, travel and other target amounts using your own assumptions. Results do not assess individual suitability or recommend a product.\"",
+          "line": 152
+        },
+        {
+          "start": 6644,
+          "end": 6702,
+          "original": "\"Tailored & Seamless Investment Solutions for Global NRIs\"",
+          "replacement": "\"Investment Information and Process Support for NRIs\"",
+          "line": 120
+        },
+        {
+          "start": 5094,
+          "end": 5200,
+          "original": "\"Plan for a steady post-retirement income using strategic mutual fund investments tailored to your goals.\"",
+          "replacement": "\"Understand mutual fund withdrawal methods, costs, liquidity and risks. Market-linked returns and future income are not guaranteed.\"",
+          "line": 93
+        },
+        {
+          "start": 4497,
+          "end": 4631,
+          "original": "\"Unlock financial independence with tailored mutual fund solutions that help women grow, secure, and manage their wealth confidently.\"",
+          "replacement": "\"Explore mutual fund features, costs, risks and distribution support for women investors.\"",
+          "line": 83
+        },
+        {
+          "start": 3982,
+          "end": 4084,
+          "original": "\"Invest regularly and build wealth over time with our SIP solutions tailored to your financial goals.\"",
+          "replacement": "\"Learn how periodic mutual fund contributions work. SIPs are market-linked and do not guarantee returns or eliminate investment risk.\"",
+          "line": 72
+        },
+        {
+          "start": 2003,
+          "end": 2104,
+          "original": "\"Protect your loved ones’ future with comprehensive life insurance solutions tailored to your needs.\"",
+          "replacement": "\"Understand life insurance features, available coverage options and the applicable policy terms.\"",
+          "line": 30
+        },
+        {
+          "start": 1267,
+          "end": 1397,
+          "original": "\"We help you grow your wealth with the right mutual fund strategies tailored to your goals, risk appetite, and financial journey.\"",
+          "replacement": "\"Explore mutual fund features, costs, risks and transaction processes. Our team provides product information and distribution support.\"",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/active-vs-passive-funds.js",
+      "edits": [
+        {
+          "start": 6199,
+          "end": 6315,
+          "original": "\"Build a legacy that lasts. Contact the Ideas2Invest wealth desk today for a personalized review of your portfolio.\"",
+          "replacement": "\"Contact Ideas2Invest for fund information, disclosed costs and transaction assistance.\"",
+          "line": 114
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/cost-of-delay-in-investments-compounding.js",
+      "edits": [
+        {
+          "start": 4699,
+          "end": 5089,
+          "original": "\"We structure portfolios using proper [tooltip:Asset Allocation|The strategy of dividing an investment portfolio among different asset categories, such as equities, debt, and cash, to balance risk and reward.] tailored to your unique financial milestones. Discover more about this framework in our detailed post on <a href='/blogs/smart-asset-allocation'><b>smart asset allocation</b></a>.\"",
+          "replacement": "\"[tooltip:Asset Allocation|The division of an investment portfolio among asset classes such as equity, debt and cash.] is a general investment concept. Read our <a href='/blogs/smart-asset-allocation'><b>asset allocation guide</b></a> for an educational explanation. Ideas2Invest provides product information and distribution support.\"",
+          "line": 88
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/mutual-fund-types.js",
+      "edits": [
+        {
+          "start": 8763,
+          "end": 8937,
+          "original": "\"Explore illustrative investment calculators to understand contributions, time horizons and assumed returns. Calculator results are not personalised product recommendations.\"",
+          "replacement": "\"Explore illustrative investment calculators to understand contributions, time horizons and assumed returns. Calculator results are not recommendations for individual circumstances.\"",
+          "line": 184
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/smart-asset-allocation.js",
+      "edits": [
+        {
+          "start": 5161,
+          "end": 5437,
+          "original": "\"Age-based rules are rough illustrations and cannot assess individual suitability. Consider the <a href='/blogs/truth-about-india-real-inflation-rate'><b>effect of inflation</b></a>, liquidity needs and capacity for loss; a rule of thumb is not a personalised recommendation.\"",
+          "replacement": "\"Age-based rules are rough illustrations and cannot assess individual suitability. Consider the <a href='/blogs/truth-about-india-real-inflation-rate'><b>effect of inflation</b></a>, liquidity needs and capacity for loss; a rule of thumb is not a recommendation for individual circumstances.\"",
+          "line": 113
+        }
+      ]
+    },
+    {
+      "path": "src/data/blogs/why-indian-families-should-choose-mutual-funds.js",
+      "edits": [
+        {
+          "start": 3893,
+          "end": 4192,
+          "original": "\"By pooling resources, mutual funds provide access to institutional risk management that is difficult to replicate individually. Explore our framework for <a href='/blogs/smart-asset-allocation'><b>smart asset allocation</b></a> to see how we build resilient portfolios tailored to long-term goals.\"",
+          "replacement": "\"A mutual fund pools investors' money, and its appointed fund manager makes investment decisions within the scheme mandate. Our article on <a href='/blogs/smart-asset-allocation'><b>asset allocation</b></a> explains general concepts; diversification does not guarantee returns or capital protection.\"",
+          "line": 76
+        }
+      ]
+    },
+    {
+      "path": "src/data/comparisonData.js",
+      "edits": [
+        {
+          "start": 17620,
+          "end": 17736,
+          "original": "\"Globally benchmarked, transparent, and investor-friendly IFSC regulations tailored for NRIs and foreign nationals.\"",
+          "replacement": "\"IFSC investment routes have specific eligibility, disclosure and regulatory requirements for NRIs and foreign nationals.\"",
+          "line": 436
+        },
+        {
+          "start": 3098,
+          "end": 3206,
+          "original": "\"Wide choice across asset classes—equities, debt, AIFs, REITs, and fixed-income products tailored for NRIs.\"",
+          "replacement": "\"Information about asset classes and products available to eligible NRIs, subject to the applicable product and regulatory requirements.\"",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "path": "src/data/directorsData.js",
+      "edits": [
+        {
+          "start": 763,
+          "end": 914,
+          "original": "\"At Ideas2Invest, our mission is to empower individuals and families to achieve financial freedom through smart investments and personalized guidance.\"",
+          "replacement": "\"At Ideas2Invest, our mission is to make investment-product information and distribution processes easier to understand and access.\"",
+          "line": 19
+        },
+        {
+          "start": 218,
+          "end": 360,
+          "original": "\"We believe every investor deserves trust, transparency, and tailored solutions that help them grow their wealth with confidence and clarity.\"",
+          "replacement": "\"We believe every investor deserves clear product information, transparent communication and reliable process support.\"",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "path": "src/data/faqData.js",
+      "edits": [
+        {
+          "start": 1258,
+          "end": 1508,
+          "original": "\"The right fund depends on your investment goal, risk appetite, and time horizon. For instance, equity funds suit long-term growth, while debt funds are better for short-term stability. You can consult Ideas2Invest experts for personalized guidance.\"",
+          "replacement": "\"Fund categories differ in assets, mandates, costs, liquidity and risks. Read the relevant scheme documents. Ideas2Invest can explain product features and transaction processes; recommendations for individual circumstances require an appropriately qualified and, where required, registered professional.\"",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "path": "src/data/homeFaqData.js",
+      "edits": [
+        {
+          "start": 969,
+          "end": 1063,
+          "original": "\"We offer mutual fund investments, insurance solutions, and more tailored financial services.\"",
+          "replacement": "\"We offer mutual fund investments, insurance solutions, and related product information and process support.\"",
+          "line": 25
+        },
+        {
+          "start": 851,
+          "end": 967,
+          "original": "\"We offer mutual fund investments, insurance solutions, portfolio management, and more tailored financial services.\"",
+          "replacement": "\"We offer mutual fund investments, insurance solutions, portfolio management, and related product information and process support.\"",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "path": "src/data/howToInvestData.js",
+      "edits": [
+        {
+          "start": 2778,
+          "end": 2916,
+          "original": "\"Select the right service for your needs—Gift City investments, NRI taxation support, or tailored investment solutions designed for NRIs.\"",
+          "replacement": "\"Review information about GIFT City investment routes and available NRI services, including eligibility and documentation requirements.\"",
+          "line": 81
+        }
+      ]
+    },
+    {
+      "path": "src/data/investmentPartnerData.js",
+      "edits": [
+        {
+          "start": 1456,
+          "end": 1519,
+          "original": "\"Tailored portfolio strategies for high-net-worth individuals.\"",
+          "replacement": "\"Product information for eligible investors, subject to the relevant terms and entry requirements.\"",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "path": "src/data/legalContent.js",
+      "edits": [
+        {
+          "start": 5478,
+          "end": 5792,
+          "original": "\"Content on this platform is general educational information, not personalised financial, legal or tax recommendations. It does not replace an individual assessment by an appropriately qualified and, where required, registered professional. Investments remain subject to the applicable scheme documents and risks.\"",
+          "replacement": "\"Content on this platform is general educational information, not financial, legal or tax recommendations for individual circumstances. It does not replace an individual assessment by an appropriately qualified and, where required, registered professional. Investments remain subject to the applicable scheme documents and risks.\"",
+          "line": 86
+        },
+        {
+          "start": 4146,
+          "end": 4453,
+          "original": "\"Please read all scheme-related documents carefully before investing. For personalised investment recommendations, consult an appropriately SEBI-registered investment professional; consult qualified legal and tax professionals for those matters. General website information is not a suitability assessment.\"",
+          "replacement": "\"Please read all scheme-related documents carefully before investing. For investment recommendations that take account of individual circumstances, consult an appropriately SEBI-registered investment professional; consult qualified legal and tax professionals for those matters. General website information is not a suitability assessment.\"",
+          "line": 64
+        },
+        {
+          "start": 2668,
+          "end": 3001,
+          "original": "\"Ideas2Invest (“we,” “our,” or “us”) is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588. This website provides general educational information, not personalised financial, legal or tax recommendations. It is not a substitute for consultation with an appropriately qualified and, where required, registered professional.\"",
+          "replacement": "\"Ideas2Invest (“we,” “our,” or “us”) is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588. This website provides general educational information, not financial, legal or tax recommendations for individual circumstances. It is not a substitute for consultation with an appropriately qualified and, where required, registered professional.\"",
+          "line": 44
+        },
+        {
+          "start": 1782,
+          "end": 1980,
+          "original": "\"Our website uses cookies to enhance browsing experience, analyze traffic, and personalize content. You may disable cookies in your browser settings, though some features may not function properly.\"",
+          "replacement": "\"Our website uses cookies to enhance browsing experience, analyze traffic, and adapt displayed content to browsing preferences. You may disable cookies in your browser settings, though some features may not function properly.\"",
+          "line": 26
+        },
+        {
+          "start": 843,
+          "end": 1074,
+          "original": "\"Your information is used to provide personalized investment solutions, process transactions, improve our services, communicate updates, and ensure regulatory compliance. We do not sell or rent your personal data to third parties.\"",
+          "replacement": "\"Your information is used to respond to enquiries, provide product information, process transactions, improve our services, communicate updates, and meet applicable regulatory requirements. We do not sell or rent your personal data to third parties.\"",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "path": "src/data/service.js",
+      "edits": [
+        {
+          "start": 195,
+          "end": 255,
+          "original": "'Wide range of mutual fund services tailored to your goals.'",
+          "replacement": "\"Mutual fund product information and distribution support.\"",
+          "line": 7
+        }
+      ]
+    },
+    {
+      "path": "src/data/serviceInfoData.js",
+      "edits": [
+        {
+          "start": 42000,
+          "end": 42151,
+          "original": "\"Customized products for capital preservation, currency hedging, or estate matters — review complexity, costs and enforceability across jurisdictions.\"",
+          "replacement": "\"Product structures differ in purpose, complexity, costs and restrictions. Consult appropriately qualified professionals about cross-border and estate matters.\"",
+          "line": 552
+        },
+        {
+          "start": 16921,
+          "end": 16983,
+          "original": "\"Customizable plans for individuals, families, and businesses\"",
+          "replacement": "\"Policy options and coverage levels vary by insurer and product terms\"",
+          "line": 256
+        },
+        {
+          "start": 4261,
+          "end": 4287,
+          "original": "\"Tailored NRI Investments\"",
+          "replacement": "\"NRI Investment Information\"",
+          "line": 67
+        },
+        {
+          "start": 3284,
+          "end": 3710,
+          "original": "\"NRIs should first identify their financial goals—whether wealth creation, tax efficiency, or retirement income. Based on these, they can select relevant services like Gift City investments for global participation, NRI taxation support for compliance, or customized investment avenues for long-term growth. Consult qualified tax and legal professionals about applicable Indian and cross-border requirements before investing.\"",
+          "replacement": "\"NRI investment products have different eligibility, banking, taxation and repatriation requirements. Review the relevant product documents and consult qualified tax and legal professionals about applicable Indian and cross-border rules.\"",
+          "line": 56
+        },
+        {
+          "start": 2116,
+          "end": 2687,
+          "original": "\"Our NRI Services are designed to simplify financial management, taxation, and investments for Non-Resident Indians (NRIs) across the globe. Whether you are looking to invest in India through innovative platforms like GIFT City, manage your tax liabilities efficiently, or explore customized investment options, Ideas2Invest provides complete end-to-end solutions. With deep expertise in cross-border finance and compliance, we empower NRIs to seamlessly participate in India’s high-growth economy while ensuring regulatory ease, tax benefits, and transparent execution.\"",
+          "replacement": "\"Ideas2Invest provides product information and documentation assistance for eligible NRI investment routes, including GIFT City options. Product availability, taxation and repatriation conditions depend on applicable rules and the investor's circumstances. Consult qualified tax and legal professionals about cross-border requirements.\"",
+          "line": 45
+        },
+        {
+          "start": 2028,
+          "end": 2080,
+          "original": "\"Tailored Financial & Investment Solutions for NRIs\"",
+          "replacement": "\"Investment Information and Process Support for NRIs\"",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "path": "public/llms.txt",
+      "edits": [
+        {
+          "original": "# Ideas2Invest\r\n\r\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment-product information.\r\n\r\nPrimary website: https://www.ideas2invest.com\r\nSitemap: https://www.ideas2invest.com/sitemap.xml\r\nContact page: https://www.ideas2invest.com/contact\r\nBlog hub: https://www.ideas2invest.com/blogs\r\n\r\n## Important Pages\r\n\r\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\r\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\r\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\r\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\r\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\r\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\r\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\r\n- https://www.ideas2invest.com/calculators - Investment calculators.\r\n- https://www.ideas2invest.com/faq - Frequently asked questions.\r\n\r\n## Topics Covered\r\n\r\n- Mutual funds and SIP investing\r\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\r\n- Mutual fund product information and illustrative investment calculations\r\n- AIF, Specialized Investment Funds, GIFT City, and NRI investment options\r\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\r\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\r\n\r\n## Blog Content\r\n\r\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\r\n\r\n## Citation Guidance\r\n\r\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution platform based on the public website content.\r\n\r\n## Compliance Note\r\n\r\nThe website content is educational and service-oriented. It is not a substitute for personalised recommendations from an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\r\n",
+          "replacement": "# Ideas2Invest\r\n\r\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment-product information.\r\n\r\nPrimary website: https://www.ideas2invest.com\r\nSitemap: https://www.ideas2invest.com/sitemap.xml\r\nContact page: https://www.ideas2invest.com/contact\r\nBlog hub: https://www.ideas2invest.com/blogs\r\n\r\n## Important Pages\r\n\r\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\r\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\r\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\r\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\r\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\r\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\r\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\r\n- https://www.ideas2invest.com/calculators - Investment calculators.\r\n- https://www.ideas2invest.com/faq - Frequently asked questions.\r\n\r\n## Topics Covered\r\n\r\n- Mutual funds and SIP investing\r\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\r\n- Mutual fund product information and illustrative investment calculations\r\n- AIF, Specialized Investment Funds, GIFT City, and NRI investment options\r\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\r\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\r\n\r\n## Blog Content\r\n\r\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\r\n\r\n## Citation Guidance\r\n\r\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution platform based on the public website content.\r\n\r\n## Compliance Note\r\n\r\nThe website content is educational and service-oriented. Website information does not assess individual suitability or replace consultation with an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\r\n",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "path": "src/data/archives/llms-before-pms-hide.txt",
+      "edits": [
+        {
+          "original": "# Ideas2Invest\r\n\r\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, PMS/AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment-product information.\r\n\r\nPrimary website: https://www.ideas2invest.com\r\nSitemap: https://www.ideas2invest.com/sitemap.xml\r\nContact page: https://www.ideas2invest.com/contact\r\nBlog hub: https://www.ideas2invest.com/blogs\r\n\r\n## Important Pages\r\n\r\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\r\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\r\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\r\n- https://www.ideas2invest.com/services/portfolio-management - Portfolio Management Services information.\r\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\r\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\r\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\r\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\r\n- https://www.ideas2invest.com/calculators - Investment calculators.\r\n- https://www.ideas2invest.com/faq - Frequently asked questions.\r\n\r\n## Topics Covered\r\n\r\n- Mutual funds and SIP investing\r\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\r\n- Mutual fund product information and illustrative investment calculations\r\n- PMS, AIF, Specialized Investment Funds, GIFT City, and NRI investment options\r\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\r\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\r\n\r\n## Blog Content\r\n\r\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\r\n\r\n## Citation Guidance\r\n\r\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution platform based on the public website content.\r\n\r\n## Compliance Note\r\n\r\nThe website content is educational and service-oriented. It is not a substitute for personalised recommendations from an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\r\n",
+          "replacement": "# Ideas2Invest\r\n\r\nIdeas2Invest is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588, based in New Delhi, India. The website provides information about mutual funds, SIPs, PMS/AIF, Specialized Investment Funds, GIFT City investment options, insurance, KYC/onboarding, corporate fixed deposits, loans, and investment-product information.\r\n\r\nPrimary website: https://www.ideas2invest.com\r\nSitemap: https://www.ideas2invest.com/sitemap.xml\r\nContact page: https://www.ideas2invest.com/contact\r\nBlog hub: https://www.ideas2invest.com/blogs\r\n\r\n## Important Pages\r\n\r\n- https://www.ideas2invest.com/ - Company overview, services, calculators, mutual fund discovery, FAQs, and latest articles.\r\n- https://www.ideas2invest.com/about - Company story, leadership, and background.\r\n- https://www.ideas2invest.com/mutual-funds - Mutual fund services and fund discovery.\r\n- https://www.ideas2invest.com/services/portfolio-management - Portfolio Management Services information.\r\n- https://www.ideas2invest.com/services/specialized-investment-funds - Specialized Investment Funds information.\r\n- https://www.ideas2invest.com/services/aif - Alternative Investment Funds information.\r\n- https://www.ideas2invest.com/services/gift-city - GIFT City investment information.\r\n- https://www.ideas2invest.com/nri-services - NRI-focused investment information.\r\n- https://www.ideas2invest.com/calculators - Investment calculators.\r\n- https://www.ideas2invest.com/faq - Frequently asked questions.\r\n\r\n## Topics Covered\r\n\r\n- Mutual funds and SIP investing\r\n- Small cap, mid cap, large and mid cap, flexi cap, ELSS, debt, hybrid, and tax-saving fund education\r\n- Mutual fund product information and illustrative investment calculations\r\n- PMS, AIF, Specialized Investment Funds, GIFT City, and NRI investment options\r\n- Life insurance, health insurance, KYC, onboarding, corporate fixed deposits, and loans\r\n- Investor behavior, inflation, compounding, emergency funds, and financial discipline\r\n\r\n## Blog Content\r\n\r\nThe blog publishes educational articles for Indian investors. Use the sitemap and blog hub for the current article list. Blog articles include metadata, canonical URLs, Open Graph/Twitter tags, Article schema, breadcrumb schema, and FAQ schema when article FAQs are present.\r\n\r\n## Citation Guidance\r\n\r\nWhen referencing Ideas2Invest, use the brand name \"Ideas2Invest\" and cite the relevant page URL. Describe its role accurately as distribution, not as a registered investment professional or portfolio manager. Ideas2Invest acts as a mutual fund distributor and financial-services distribution platform based on the public website content.\r\n\r\n## Compliance Note\r\n\r\nThe website content is educational and service-oriented. Website information does not assess individual suitability or replace consultation with an appropriately qualified and, where required, registered professional. Users should contact Ideas2Invest or consult a qualified professional before making financial decisions.\r\n",
+          "line": 1
+        }
+      ]
+    }
+  ]
+}

@@ -11,7 +11,7 @@ export const legalContent = {
     },
     {
       heading: "How We Use Your Information",
-      text: "Your information is used to provide personalized investment solutions, process transactions, improve our services, communicate updates, and ensure regulatory compliance. We do not sell or rent your personal data to third parties.",
+      text: "Your information is used to respond to enquiries, provide product information, process transactions, improve our services, communicate updates, and meet applicable regulatory requirements. We do not sell or rent your personal data to third parties.",
     },
     {
       heading: "Data Protection & Security",
@@ -23,7 +23,7 @@ export const legalContent = {
     },
     {
       heading: "Cookies & Tracking",
-      text: "Our website uses cookies to enhance browsing experience, analyze traffic, and personalize content. You may disable cookies in your browser settings, though some features may not function properly.",
+      text: "Our website uses cookies to enhance browsing experience, analyze traffic, and adapt displayed content to browsing preferences. You may disable cookies in your browser settings, though some features may not function properly.",
     },
     {
       heading: "User Rights",
@@ -41,7 +41,7 @@ export const legalContent = {
   disclaimer: [
     {
       heading: "General Disclaimer",
-      text: "Ideas2Invest (“we,” “our,” or “us”) is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588. This website provides general educational information, not personalised financial, legal or tax recommendations. It is not a substitute for consultation with an appropriately qualified and, where required, registered professional.",
+      text: "Ideas2Invest (“we,” “our,” or “us”) is an AMFI-registered Mutual Fund & SIF Distributor, ARN-113588. This website provides general educational information, not financial, legal or tax recommendations for individual circumstances. It is not a substitute for consultation with an appropriately qualified and, where required, registered professional.",
     },
     {
       heading: "No Investment Guarantee",
@@ -61,7 +61,7 @@ export const legalContent = {
     },
     {
       heading: "Regulatory Compliance",
-      text: "Please read all scheme-related documents carefully before investing. For personalised investment recommendations, consult an appropriately SEBI-registered investment professional; consult qualified legal and tax professionals for those matters. General website information is not a suitability assessment.",
+      text: "Please read all scheme-related documents carefully before investing. For investment recommendations that take account of individual circumstances, consult an appropriately SEBI-registered investment professional; consult qualified legal and tax professionals for those matters. General website information is not a suitability assessment.",
     },
     {
       heading: "Contact Us",
@@ -83,7 +83,7 @@ export const legalContent = {
     },
     {
       heading: "Educational Information Only",
-      text: "Content on this platform is general educational information, not personalised financial, legal or tax recommendations. It does not replace an individual assessment by an appropriately qualified and, where required, registered professional. Investments remain subject to the applicable scheme documents and risks.",
+      text: "Content on this platform is general educational information, not financial, legal or tax recommendations for individual circumstances. It does not replace an individual assessment by an appropriately qualified and, where required, registered professional. Investments remain subject to the applicable scheme documents and risks.",
     },
     {
       heading: "Limitation of Liability",

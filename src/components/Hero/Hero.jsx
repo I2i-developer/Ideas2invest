@@ -91,14 +91,16 @@ export default function HeroSlider() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.5 }}
         >
-          <p className={styles.trustText}>Partnered with</p>
+          <p className={styles.trustText}>Empanelled with</p>
           <div className={styles.logos}>
-            <Image src="/assets/images/banner/hdfc-life.svg" alt="HDFC Life Partner" width={100} height={50} />
-            <Image src="/assets/images/banner/bajaj.png" alt="Bajaj Partner" width={180} height={54} />
-            <Image src="/assets/images/banner/hdfc-ergo.png" alt="HDFC Ergo Partner" width={55} height={54} />
-            <Image src="/assets/images/banner/niva-bupa.png" alt="Niva Bupa Partner" width={110} height={50} />
-            <Image src="/assets/images/banner/pnb-housing.png" alt="PNB Housing Partner" width={140} height={50} />
-            <Image src="/assets/images/banner/nuvama.jpg" alt="Nuvama Partner" width={120} height={34} />
+            <Image src="/assets/images/mutual-logos/motilal mf.webp" alt="Motilal Oswal Mutual Fund" width={180} height={88} />
+            <Image src="/assets/images/hero-amcs/invesco.png" alt="Invesco Mutual Fund" width={180} height={88} />
+            <Image src="/assets/images/mutual-logos/trust mf.png" alt="Trust Mutual Fund" width={180} height={88} />
+            <Image src="/assets/images/mutual-logos/dsp mf.png" alt="DSP Mutual Fund" width={180} height={88} />
+            <Image src="/assets/images/mutual-logos/jm financial mf.png" alt="JM Financial Mutual Fund" width={220} height={88} quality={85} className={styles.jmLogo} />
+          </div>
+          <div className={`${styles.logos} ${styles.secondLogoRow}`}>
+            <Image src="/assets/images/hero-amcs/hsbc-mutual-fund.svg" alt="HSBC Mutual Fund" width={180} height={88} />
           </div>
         </motion.div>
       </div>

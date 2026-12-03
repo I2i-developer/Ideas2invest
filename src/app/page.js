@@ -15,6 +15,7 @@ import CtaStripSection from "@/components/CtaStrip/CtaStripSection";
 import CalculatorSection from "@/components/Calculator/CalculatorSection";
 import SipCalculator from "@/components/SipCalculator/SipCalculator";
 import AboutSection from "@/components/About/AboutSection";
+import AssociatePartners from "@/components/AssociatePartners/AssociatePartners";
 import OurAssociates from "@/components/OurAssociates/OurAssociates";
 import ExploreFunds from "@/components/ExploreFunds/ExploreFunds";
 import Benefits from "@/components/Benefits/Benefits";
@@ -44,7 +45,7 @@ export default function Home() {
       <Navbar />
       <TickerStrip />
       <Hero />
-      <ServicesSection />
+      <ServicesSection highlightAdvisorAppointments />
       <OurAssociates />
       <GetStarted />
       {/* <Counter /> */}
@@ -56,6 +57,7 @@ export default function Home() {
       <CtaStripSection />
       <ExploreFunds />
       <DownloadAppSection />
+      <AssociatePartners />
       <StartSIPSection />
       {/* <CalculatorSection /> */}
       <BillionaireClub />

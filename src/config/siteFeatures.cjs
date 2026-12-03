@@ -1,7 +1,7 @@
 // Temporary due-diligence controls. Re-enable only after review, then rebuild/deploy.
 const siteFeatures = Object.freeze({
   financialRiskMeter: false,
-  externalReviews: false,
+  externalReviews: true,
   aiAssistant: false,
   pms: false,
   publicPhoneNumbers: false,

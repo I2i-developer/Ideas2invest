@@ -132,6 +132,10 @@ export default function Navbar() {
               priority
             />
           </motion.div>
+          <span className={styles.registration}>
+            AMFI-registered Mutual Fund &amp; SIF Distributor
+            <span className={styles.arn}> | ARN - 113588</span>
+          </span>
           {/* <Image
             src={navbarData.logo.src}
             alt={navbarData.logo.alt}

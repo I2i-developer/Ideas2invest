@@ -57,6 +57,35 @@
   gap: 36px;
 }
 
+.titleWithIntro {
+  margin-bottom: 18px;
+}
+
+.serviceIntro {
+  max-width: 864px;
+  margin: 0 auto 36px;
+  text-align: center;
+  color: #444;
+  font-size: 15.3px;
+  line-height: 1.7;
+}
+
+.serviceHighlight {
+  display: inline-block;
+  margin: 16.2px 0 0;
+  padding: 5.4px 10.8px;
+  border-radius: 6px;
+  background: #eaf2fb;
+  color: #003366;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.serviceHighlight + .cardTitle {
+  margin-top: 6px;
+}
+
 .card {
   position: relative;
   overflow: hidden;

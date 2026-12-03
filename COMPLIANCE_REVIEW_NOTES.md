@@ -4,7 +4,7 @@ These changes reduce identified public-content risks. They are not a certificati
 
 ## Reversible visibility controls
 
-`src/config/siteFeatures.cjs` is the single control point. The current inventory and restoration instructions are maintained in [HIDDEN_FEATURES.md](HIDDEN_FEATURES.md). Nine independently controlled features are currently paused:
+`src/config/siteFeatures.cjs` is the single control point. The current inventory and restoration instructions are maintained in [HIDDEN_FEATURES.md](HIDDEN_FEATURES.md). Eight independently controlled features are currently paused. External Google reviews were re-enabled at the user's request on 1 December 2026:
 
 - `planningServices`: the planning process section and dedicated goal-based planning article are hidden, and matching news items are filtered without altering third-party wording. General site copy and calculator descriptions use information and illustrative-calculation language. Original changed wording is retained in `src/data/archives/planning-wording-20261130.json`; formal product names and calculator mathematics are preserved. This is a wording/visibility change, not a regulatory approval of the underlying activities.
 
@@ -18,7 +18,6 @@ These changes reduce identified public-content risks. They are not a certificati
 - `pms`: PMS pages, links, mixed-page copy, FAQs, comparisons, public metadata and enquiry choices are temporarily hidden. Direct service-page visits redirect to `/services`. Original implementation and wording remain in source. The original machine-readable summary is archived under `src/data/archives/llms-before-pms-hide.txt`.
 
 - `financialRiskMeter`: public links are filtered out of the header, footer and HTML sitemap. The optional homepage calculator component uses Goal SIP instead if mounted (that component was already commented out). Two blog buttons lead to the calculators directory. Direct Risk Meter visits temporarily redirect to `/calculators`; the page has a second render guard, noindex metadata, and is excluded from generated XML sitemaps. The implementation, original link records and assets remain available. Redirect responses do not carry a noindex header; the rendered page safeguard and sitemap exclusion are separate controls.
-- `externalReviews`: the homepage review section and external review script are paused. Original customer statements are preserved, not rewritten. Future third-party content needs review before re-enabling.
 - `aiAssistant`: the global assistant is paused and both current and legacy chat APIs return a temporary-unavailability response before making an external model request. The existing fund-suggestion implementation is preserved for separate suitability, claims and compliance review.
 
 To restore a feature after approval, set its flag to `true`, rebuild and deploy. Restoring the Risk Meter flag automatically restores its original links, page and sitemap eligibility. No source files need to be recovered or rewritten. Pausing the assistant or review widget is independent of the Risk Meter.
@@ -94,3 +93,7 @@ The build was verified in an isolated copy outside OneDrive to avoid filesystem 
 - An 82-page HTTP crawl found no targeted wording in public text, labels, metadata or JSON-LD, and no regressions to the earlier planning, PMS, Risk Meter or phone controls. Machine-readable summary and redirect checks passed.
 - Desktop and mobile checks passed on Home, About, Services, Contact, NRI Services, FAQ, Change Distributor, the Comprehensive calculator and News. The calculator example produced its summary. Controlled news fixtures hid the bespoke-service story and retained the ordinary market story. No real news API request was needed for that check.
 - The final build was checked against the edited source. No production deployment was performed.
+
+## Google reviews restored on 1 December 2026
+
+At the user's explicit request, `externalReviews` is enabled again. This restores the homepage review section and the existing Google review widget/script. Other feature switches are unchanged. External review text is not rewritten or passed through the first-party wording/news filters; previous validation results above describe the site before this restoration. The source change requires rebuilding and deploying to update the live site.

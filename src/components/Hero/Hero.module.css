@@ -1,6 +1,7 @@
 .hero {
   position: relative;
-  height: 70vh;
+  height: auto;
+  padding: 54px 18px;
   background-color: #f0f0f0;
   background-size: cover;
   background-position: center;
@@ -22,13 +23,13 @@
   z-index: 2;
   text-align: center;
   padding: 0 18px;
-  max-width: 765px;
+  max-width: 1040px;
 }
 
 .heading {
   font-size: 2.7rem;
   font-weight: 700;
-  margin-top: 13.5px;
+  margin-top: 0;
   margin-bottom: 18px;
   color: var(--color-primary);
 }
@@ -41,10 +42,13 @@
 }
 
 .ctaWrapper {
-  margin-bottom: 27px;
+  margin-bottom: 0;
 }
 
 .cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   /* background-color: var(--color-primary); */
   background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
   padding: 12.6px 25.2px;
@@ -63,22 +67,45 @@
 }
 
 .trustedBy {
-  margin-top: 22.5px;
+  margin-top: 36px;
 }
 
 .trustText {
-  font-size: 12.6px;
+  margin-top: 0;
+  font-size: 15.6px;
   font-weight: 500;
   color: #444;
-  margin-bottom: 13.5px;
+  margin-bottom: 4.5px;
   letter-spacing: 1.5px;
 }
 
 .logos {
+  background-color: #f0f0f0;
   display: flex;
   justify-content: center;
   gap: 18px;
+  align-items: center;
   flex-wrap: wrap;
+}
+
+.logos img {
+  width: 150px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.logos:not(.secondLogoRow) img:first-child {
+  object-fit: cover;
+}
+
+.logos img.jmLogo {
+  width: 190px;
+  height: 80px;
+  mix-blend-mode: multiply;
+}
+
+.secondLogoRow {
+  margin-top: 12px;
 }
 
 /* Hero base styles remain same as you shared */
@@ -86,7 +113,7 @@
 /* Tablet (≤ 991px) */
 @media (max-width: 991px) {
   .hero {
-    height: 60vh; /* reduce height */
+    height: auto;
     padding: 36px 18px;
   }
 
@@ -113,13 +140,13 @@
 @media (max-width: 768px) {
   .hero {
     height: auto; /* let content define height */
-    padding: 54px 18px;
+    padding: 32px 18px 54px;
     text-align: center;
   }
 
   .heading {
     font-size: 2.7rem;
-    margin-top: 9px;
+    margin-top: 0;
     line-height: 1.3;
   }
 
@@ -135,7 +162,7 @@
   }
 
   .trustedBy {
-    margin-top: 18px;
+    margin-top: 36px;
   }
 
   .trustText {
@@ -148,8 +175,10 @@
   }
 
   .logos img {
-    max-height: 36px; /* prevent oversized logos */
-    max-width: 162px;
+    height: 72px;
+    max-height: 72px; /* prevent oversized logos */
+    width: 150px;
+    max-width: 150px;
     object-fit: contain;
   }
 }
@@ -170,8 +199,10 @@
   }
 
   .logos img {
-    max-height: 27px;
-    max-width: 90px;
+    height: 68px;
+    max-height: 68px;
+    width: min(135px, calc((100vw - 90px) / 2));
+    max-width: min(135px, calc((100vw - 90px) / 2));
   }
 }
 

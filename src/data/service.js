@@ -40,6 +40,12 @@ const services = [
     isNew: true,
   },
   {
+    title: 'Alternative Investment Funds (AIF)',
+    slug: 'services/alternative-investment-funds',
+    image: '/assets/images/services/aif.jpg',
+    description: 'Explore AIFs for diversified, high-growth opportunities.',
+  },
+  {
     title: 'Dollar Investment',
     slug: 'services/dollar-investment',
     image: '/assets/images/services/dollar.jpg',
@@ -68,12 +74,6 @@ const services = [
     slug: 'services/portfolio-management',
     image: '/assets/images/services/pms.jpg',
     description: 'Expert-led investment management for high-net-worth individuals.',
-  },
-  {
-    title: 'Alternative Investment Funds (AIF)',
-    slug: 'services/alternative-investment-funds',
-    image: '/assets/images/services/aif.jpg',
-    description: 'Explore AIFs for diversified, high-growth opportunities.',
   },
   {
     title: 'Corporate Fixed Deposits',

@@ -7,7 +7,7 @@
 }
 
 .container {
-  max-width: 1152px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 10.8px 14.4px;
   display: flex;
@@ -17,8 +17,25 @@
 
 .logo {
   display: flex;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-shrink: 0;
+  max-width: 238px;
+  color: #003366;
+  text-decoration: none;
 }
+
+.registration {
+  display: block;
+  margin-top: 4px;
+  max-width: 238px;
+  font-size: 10.5px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.arn { white-space: nowrap; }
+
 
 /* Main nav links */
 .navLinks {
@@ -310,7 +327,7 @@
 }
 
 /* Responsive Navbar */
-@media (max-width: 991px) {
+@media (max-width: 1180px) {
   .container {
     padding: 10.8px 18px;
   }
@@ -458,4 +475,9 @@
   .mobileCta:last-child:hover {
     background-color: #0046b8;
   }
+}
+
+@media (max-width: 480px) {
+  .logo { max-width: 238px; }
+  .registration { font-size: 10px; max-width: 238px; }
 }

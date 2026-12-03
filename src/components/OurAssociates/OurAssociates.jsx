@@ -129,7 +129,7 @@ const OurAssociates = () => {
 
   return (
     <section className={styles.associatesSection}>
-      <h2 className={styles.heading}>Our Associates</h2>
+      <h2 className={styles.heading}>Who we are empanelled with</h2>
 
       {/* First scroll (left to right) */}
       <div className={styles.scrollerWrapper}>

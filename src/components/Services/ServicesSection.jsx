@@ -108,8 +108,24 @@ import styles from './ServicesSection.module.css'
 import { motion, AnimatePresence } from 'framer-motion'
 import { FaChevronDown, FaChevronUp } from 'react-icons/fa'
 
-export default function ServicesSection() {
+const homepageServiceHighlights = {
+    'services/life-insurance': {
+        label: 'Individual Advisor Appointments',
+        description: 'Ideas2Invest appoints individual advisors for life insurance.',
+    },
+    'services/health-insurance': {
+        label: 'Individual Advisor Appointments',
+        description: 'Ideas2Invest appoints individual advisors for health insurance.',
+    },
+    'services/general-insurance': {
+        label: 'Individual Advisor Appointments',
+        description: 'Ideas2Invest appoints individual advisors for general insurance.',
+    },
+}
+
+export default function ServicesSection({ highlightAdvisorAppointments = false }) {
     const [activeIndex, setActiveIndex] = useState(null)
+
 
     const toggleSubServices = (index) => {
         setActiveIndex((prev) => (prev === index ? null : index))
@@ -123,9 +139,17 @@ export default function ServicesSection() {
                 </svg>
             </div>
             <div className={styles.container}>
-                <h2 className={styles.title}>Our Services</h2>
+                <h2 className={`${styles.title} ${highlightAdvisorAppointments ? styles.titleWithIntro : ''}`}>Our Services</h2>
+                {highlightAdvisorAppointments && (
+                    <p className={styles.serviceIntro}>
+                        Ideas2Invest primarily works as a <strong>mutual fund distributor</strong>.{' '}
+                        For life and general insurance, we <strong>appoint individual advisors</strong>.
+                    </p>
+                )}
                 <div className={styles.cardsGrid}>
-                    {services.map((service, index) => (
+                    {services.map((service, index) => {
+                        const highlight = highlightAdvisorAppointments ? homepageServiceHighlights[service.slug] : null
+                        return (
                         <div key={index} className={styles.card}>
                             {service.isNew && (
                                 <span className={styles.newBadge} aria-label="New service">
@@ -159,8 +183,13 @@ export default function ServicesSection() {
                                         className={styles.image}
                                     />
                                 </div> */}
+                                {highlight && (
+                                    <p className={styles.serviceHighlight}>
+                                        {highlight.label}
+                                    </p>
+                                )}
                                 <h3 className={styles.cardTitle}>{service.title}</h3>
-                                <p className={styles.cardDescription}>{service.description}</p>
+                                <p className={styles.cardDescription}>{highlight?.description ?? service.description}</p>
                             </Link>
 
                             {service.subServices && (
@@ -199,7 +228,8 @@ export default function ServicesSection() {
                                 </div>
                             )}
                         </div>
-                    ))}
+                        )
+                    })}
                 </div>
             </div>
             <div className={styles.waveBottom}>

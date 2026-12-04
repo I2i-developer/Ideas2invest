@@ -75,6 +75,7 @@ export const footerData = {
   ].filter(link => visibility.isPublicRoute(link.url)),
   policies: [
     { label: "Disclaimer", url: "/legal/disclaimer", icon: "FaFileAlt" },
+    { label: "Mutual Fund Risk Factors", url: "/legal/risk-factors", icon: "FaFileAlt" },
     { label: "Privacy Policy", url: "/legal/privacy-policy", icon: "FaUserShield" },
     { label: "Terms & Conditions", url: "/legal/terms-conditions", icon: "FaFileContract" },
     { label: "SID/SAI/KIM", url: "https://www.sebi.gov.in/filings/mutual-funds.html", icon: "FaBook" },

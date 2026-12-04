@@ -79,9 +79,10 @@ const sitemapData = [
     ],
   },
   {
-    title: "Privacy",
+    title: "Legal",
     links: [
       { name: "Disclaimer", href: "/legal/disclaimer" },
+      { name: "Mutual Fund Risk Factors", href: "/legal/risk-factors" },
       { name: "Privacy Policy", href: "/legal/privacy-policy" },
       { name: "Terms & Conditions", href: "/legal/terms-conditions" },
       { name: "Code of Conduct", href: "/legal/code-of-conduct" },

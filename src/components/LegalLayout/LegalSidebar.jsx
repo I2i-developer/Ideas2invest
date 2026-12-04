@@ -36,6 +36,7 @@ const LegalSidebar = () => {
   const links = [
     { name: "Privacy Policy", path: "/legal/privacy-policy" },
     { name: "Disclaimer", path: "/legal/disclaimer" },
+    { name: "Mutual Fund Risk Factors", path: "/legal/risk-factors" },
     { name: "Terms & Conditions", path: "/legal/terms-conditions" },
     { name: "SID/SAI/KIM", path: "https://www.sebi.gov.in/filings/mutual-funds.html" },
     { name: "Code of Conduct", path: "/legal/code-of-conduct" },

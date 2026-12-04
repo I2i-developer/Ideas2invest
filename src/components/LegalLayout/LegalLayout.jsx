@@ -4,9 +4,9 @@ import styles from "./LegalLayout.module.css";
 import { motion } from "framer-motion";
 import LegalSidebar from "./LegalSidebar";
 
-const LegalLayout = ({ title, subtitle, content }) => {
+const LegalLayout = ({ title, subtitle, content = [], children, className = '' }) => {
   return (
-    <div className={styles.container}>
+    <div className={`${styles.container} ${className}`}>
       {/* Hero Banner */}
       <motion.div
         className={styles.hero}
@@ -31,7 +31,7 @@ const LegalLayout = ({ title, subtitle, content }) => {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 0.8 }}
         >
-          {content.map((section, index) => (
+          {children || content.map((section, index) => (
             <div key={index} className={styles.section}>
               <h2>{section.heading}</h2>
               {/* <p>{section.text}</p> */}

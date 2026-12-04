@@ -345,6 +345,12 @@ const seoData = {
   },
 
   // ---------------- LEGAL ----------------
+  "/legal/risk-factors": {
+    title: "Mutual Fund Risk Factors | Ideas2Invest",
+    description: "Understand mutual fund risks, segregated portfolios, redemption restrictions, new fund offers and scheme winding up before investing.",
+    canonical: `${BASE_URL}/legal/risk-factors`,
+  },
+
   "/legal/privacy-policy": {
     title: "Privacy Policy | Ideas2Invest",
     description:

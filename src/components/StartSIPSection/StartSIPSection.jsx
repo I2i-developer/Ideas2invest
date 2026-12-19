@@ -20,7 +20,7 @@ const StartSIPSection = () => {
             <div className={styles.right}>
                 <div className={styles.inputWrapper}>
                     <span className={styles.prefix}>+91</span>
-                    <input
+                    <input inputMode="numeric" name="mobile" autoComplete="tel-national"
                         type="tel"
                         placeholder="Enter your Mobile no."
                         className={styles.input}

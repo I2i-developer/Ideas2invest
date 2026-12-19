@@ -166,7 +166,7 @@ const Footer = () => {
                         <p>Subscribe to our Newsletter</p>
                         <form onSubmit={handleSubmit} className={styles.formNewsletter}>
                             <div className={styles.inputGroup}>
-                                <input
+                                <input name="email" autoComplete="email"
                                     className={styles.inputField}
                                     type="email"
                                     placeholder="Your Email Address"

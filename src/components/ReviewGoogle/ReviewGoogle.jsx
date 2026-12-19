@@ -89,7 +89,7 @@ export default function ReviewPage() {
 
             <form onSubmit={handleSubmit} className={styles.form}>
               <div>
-                <input
+                <input autoComplete="off"
                   type="text"
                   name="clientName"
                   placeholder="Client Name"
@@ -103,7 +103,7 @@ export default function ReviewPage() {
                 )}
               </div>
               <div>
-                <input
+                <input autoComplete="off"
                   type="email"
                   name="clientEmail"
                   placeholder="Client Email"

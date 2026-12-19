@@ -1,6 +1,5 @@
 "use client";
-import visibility from "@/config/siteFeatures.cjs";
-
+import ContactFields from "@/components/ContactFields/ContactFields";
 
 import { useCallback, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -9,25 +8,10 @@ import { markFormSubmitted } from "@/utils/formSubmission";
 import styles from "./FaqAndContact.module.css";
 import { homeFaqData } from "@/data/homeFaqData";
 
-const serviceOptions = [
-  "Mutual Funds",
-  "SIP / SWP Information",
-  visibility.pmsCopy("PMS / AIF", "Alternative Investment Funds (AIF)"),
-  "Specialized Investment Fund (SIF)",
-  "GIFT City / Dollar Investment",
-  "Insurance",
-  "KYC / Onboarding",
-  "Tax / Investment Information",
-  "NRI Services",
-  "General Enquiry",
-];
-
 const createInitialFormData = () => ({
   name: "",
   phone: "",
   email: "",
-  serviceInterest: "Mutual Funds",
-  message: "",
   renderedAt: Date.now(),
   cfTurnstileToken: "",
 });
@@ -54,13 +38,17 @@ export default function FAQContactSection() {
 
   const validateForm = () => {
     const phoneRegex = /^[6-9]\d{9}$/;
+    const phoneDigits = formData.phone.replace(/\D/g, "");
+    const normalizedPhone = phoneDigits.length === 12 && phoneDigits.startsWith("91")
+      ? phoneDigits.slice(2)
+      : phoneDigits.length === 11 && phoneDigits.startsWith("0")
+        ? phoneDigits.slice(1)
+        : phoneDigits;
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!formData.name.trim()) return "Full name is required.";
-    if (!phoneRegex.test(formData.phone)) return "Enter a valid Indian phone number.";
+    if (!phoneRegex.test(normalizedPhone)) return "Enter a valid Indian phone number.";
     if (!emailRegex.test(formData.email)) return "Enter a valid email address.";
-    if (!formData.serviceInterest) return "Please select a service.";
-    if (!formData.message.trim()) return "Please add a short message.";
     return null;
   };
 
@@ -139,47 +127,12 @@ export default function FAQContactSection() {
         <div className={styles.contact}>
           <h2 className={styles.heading}>Get in Touch</h2>
           <form className={styles.form} onSubmit={handleSubmit}>
-            <div className={styles.formGroup}>
-              <input type="text" name="name" placeholder=" " value={formData.name} onChange={handleChange} required />
-              <label>Full Name</label>
-            </div>
-
-            <div className={styles.formGroup}>
-              <input type="tel" name="phone" placeholder=" " value={formData.phone} onChange={handleChange} required />
-              <label>Phone Number</label>
-            </div>
-
-            <div className={styles.formGroup}>
-              <input type="email" name="email" placeholder=" " value={formData.email} onChange={handleChange} required />
-              <label>Email Address</label>
-            </div>
-
-            <div className={styles.formGroup}>
-              <select
-                name="serviceInterest"
-                value={formData.serviceInterest}
-                onChange={handleChange}
-                className={styles.serviceSelect}
-                required
-              >
-                {serviceOptions.map((service) => (
-                  <option key={service} value={service}>
-                    {service}
-                  </option>
-                ))}
-              </select>
-              <label className={styles.selectLabel}>Interested Service</label>
-            </div>
-
-            <div className={styles.formGroup}>
-              <textarea name="message" rows="4" placeholder=" " value={formData.message} onChange={handleChange} required />
-              <label>Message</label>
-            </div>
+            <ContactFields values={formData} onChange={handleChange} />
 
             <TurnstileField siteKey={turnstileSiteKey} onVerify={handleTurnstileVerify} />
 
             <button type="submit" disabled={isSubmitting}>
-              {isSubmitting ? "Sending..." : "Send Message"}
+              {isSubmitting ? "Sending..." : "Send Enquiry"}
             </button>
 
             {status.message && (

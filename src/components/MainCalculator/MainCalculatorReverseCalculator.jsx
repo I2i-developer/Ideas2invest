@@ -118,7 +118,7 @@ const MainCalculatorReverseCalculator = () => {
 
           <div className={styles.formGroup}>
             <div className={styles.inputWrapper}>
-              <input
+              <input name="name" autoComplete="name"
                 type="text"
                 id="name"
                 placeholder=" "
@@ -237,11 +237,11 @@ const MainCalculatorReverseCalculator = () => {
 
             <div className={styles.modalInputRow}>
               <div className={styles.inputWrapper}>
-                <input type="email" id="reverseEmail" placeholder=" " />
+                <input name="email" autoComplete="email" type="email" id="reverseEmail" placeholder=" " />
                 <label htmlFor="reverseEmail">Enter Email Id</label>
               </div>
               <div className={styles.inputWrapper}>
-                <input type="tel" id="reverseMobile" placeholder=" " />
+                <input inputMode="tel" name="phone" autoComplete="tel" type="tel" id="reverseMobile" placeholder=" " />
                 <label htmlFor="reverseMobile">Enter Mobile No</label>
               </div>
               <button className={styles.sendBtn}>

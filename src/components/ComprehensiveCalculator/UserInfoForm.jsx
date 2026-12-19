@@ -10,7 +10,7 @@ export default function UserInfoForm({ userInfo, setUserInfo }) {
       <div className={styles.row}>
         <div className={styles.col}>
           <label>Name</label>
-          <input value={userInfo.name} onChange={(e) => update("name", e.target.value)} />
+          <input name="name" autoComplete="name" value={userInfo.name} onChange={(e) => update("name", e.target.value)} />
         </div>
         <div className={styles.col}>
           <label>Age</label>

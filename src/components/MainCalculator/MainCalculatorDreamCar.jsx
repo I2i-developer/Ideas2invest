@@ -143,7 +143,7 @@ const MainCalculator = () => {
 
                     <div className={styles.formGroup}>
                         <div className={styles.inputWrapper}>
-                            <input
+                            <input name="name" autoComplete="name"
                                 type="text"
                                 id="name"
                                 placeholder=" "

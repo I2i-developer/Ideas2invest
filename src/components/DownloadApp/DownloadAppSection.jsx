@@ -72,7 +72,7 @@ const DownloadAppSection = () => {
             Get the link to download the App.
           </p>
           <form onSubmit={handleSubmit} className={styles.inputWrapper}>
-            <input
+            <input name="email" autoComplete="email"
               type="email"
               placeholder="Enter your email address"
               value={email}

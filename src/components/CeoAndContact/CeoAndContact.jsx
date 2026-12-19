@@ -1,6 +1,6 @@
 "use client";
-import visibility from "@/config/siteFeatures.cjs";
-
+import ContactFields from "@/components/ContactFields/ContactFields";
+import ContactCards from "@/components/ContactCards/ContactCards";
 
 import React, { useCallback, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -29,26 +29,10 @@ const ceoQuotes = [
   },
 ];
 
-const serviceOptions = [
-  "Mutual Funds",
-  "SIP / SWP Information",
-  visibility.pmsCopy("PMS / AIF", "Alternative Investment Funds (AIF)"),
-  "Specialized Investment Fund (SIF)",
-  "GIFT City / Dollar Investment",
-  "Insurance",
-  "KYC / Onboarding",
-  "Tax / Investment Information",
-  "NRI Services",
-  "General Enquiry",
-];
-
 const createInitialFormData = () => ({
-  firstName: "",
-  lastName: "",
+  name: "",
   email: "",
   phone: "",
-  serviceInterest: "Mutual Funds",
-  message: "",
   renderedAt: Date.now(),
   cfTurnstileToken: "",
 });
@@ -71,13 +55,16 @@ const ContactSection = () => {
   const validateForm = () => {
     const phoneRegex = /^[6-9]\d{9}$/;
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    const normalizedPhone = formData.phone.replace(/\D/g, "").replace(/^91/, "").replace(/^0/, "");
+    const phoneDigits = formData.phone.replace(/\D/g, "");
+    const normalizedPhone = phoneDigits.length === 12 && phoneDigits.startsWith("91")
+      ? phoneDigits.slice(2)
+      : phoneDigits.length === 11 && phoneDigits.startsWith("0")
+        ? phoneDigits.slice(1)
+        : phoneDigits;
 
-    if (!formData.firstName.trim()) return "First name is required.";
+    if (!formData.name.trim()) return "Full name is required.";
     if (!emailRegex.test(formData.email)) return "Enter a valid email address.";
     if (!phoneRegex.test(normalizedPhone)) return "Enter a valid Indian phone number.";
-    if (!formData.serviceInterest) return "Please select a service you're interested in.";
-    if (formData.message.trim().length < 8) return "Please add a short message about your enquiry.";
     return null;
   };
 
@@ -122,7 +109,15 @@ const ContactSection = () => {
   };
 
   return (
-    <div className={styles.container}>
+    <section className={styles.container} aria-labelledby="contact-section-heading">
+      <div className={styles.detailsSection}>
+        <div className={styles.introduction}>
+          <p className={styles.eyebrow}>HERE TO HELP</p>
+          <h2 id="contact-section-heading">Let’s start a conversation</h2>
+          <p>Send us an enquiry, email our team or visit our office in New Delhi.</p>
+        </div>
+        <ContactCards stacked />
+      </div>
       {/* <div className={styles.ceoSection}>
         <h3 className={styles.ceoHeading}>From Founder's Desk</h3>
         <Swiper
@@ -152,59 +147,19 @@ const ContactSection = () => {
 
       <div className={styles.formSection}>
         <h3>Contact Our Team</h3>
+        <p className={styles.formIntro}>Share your details and our team will get in touch.</p>
         <form className={styles.form} onSubmit={handleSubmit}>
-          <div className={styles.nameRow}>
-            <div className={styles.inputBox}>
-              <input type="text" name="firstName" value={formData.firstName} onChange={handleChange} required />
-              <label>First Name*</label>
-            </div>
-            <div className={styles.inputBox}>
-              <input type="text" name="lastName" value={formData.lastName} onChange={handleChange} />
-              <label>Last Name</label>
-            </div>
-          </div>
-
-          <div className={styles.inputBox}>
-            <input type="email" name="email" value={formData.email} onChange={handleChange} required />
-            <label>Email*</label>
-          </div>
-
-          <div className={styles.inputBox}>
-            <input type="text" name="phone" value={formData.phone} onChange={handleChange} required />
-            <label>Phone Number*</label>
-          </div>
-
-          <div className={styles.inputBox}>
-            <select
-              name="serviceInterest"
-              value={formData.serviceInterest}
-              onChange={handleChange}
-              className={styles.serviceSelect}
-              required
-            >
-              {serviceOptions.map((service) => (
-                <option key={service} value={service}>
-                  {service}
-                </option>
-              ))}
-            </select>
-            <label className={styles.selectLabel}>Interested Service*</label>
-          </div>
-
-          <div className={styles.inputBox}>
-            <textarea rows="3" name="message" value={formData.message} onChange={handleChange} required />
-            <label>Message</label>
-          </div>
+            <ContactFields values={formData} onChange={handleChange} />
 
           <TurnstileField siteKey={turnstileSiteKey} onVerify={handleTurnstileVerify} />
 
           <button type="submit" className={styles.btn} disabled={isSubmitting}>
-            {isSubmitting ? "Sending..." : "Send Message"}
+            {isSubmitting ? "Sending..." : "Send Enquiry"}
           </button>
           {status && <p className={styles.status}>{status}</p>}
         </form>
       </div>
-    </div>
+    </section>
   );
 };
 

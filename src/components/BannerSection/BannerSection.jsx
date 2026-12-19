@@ -1,4 +1,5 @@
 "use client";
+import ContactFields from "@/components/ContactFields/ContactFields";
 import React from "react";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -24,7 +25,6 @@ const BannerSection = ({ pageKey }) => {
     name: "",
     phone: "",
     email: "",
-    message: "",
     serviceInterest: getDefaultServiceInterest(pageKey),
     renderedAt: Date.now(),
   });
@@ -38,10 +38,16 @@ const BannerSection = ({ pageKey }) => {
 
   const validateForm = () => {
     const phoneRegex = /^[6-9]\d{9}$/;
+    const phoneDigits = formData.phone.replace(/\D/g, "");
+    const normalizedPhone = phoneDigits.length === 12 && phoneDigits.startsWith("91")
+      ? phoneDigits.slice(2)
+      : phoneDigits.length === 11 && phoneDigits.startsWith("0")
+        ? phoneDigits.slice(1)
+        : phoneDigits;
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!formData.name.trim()) return "Full name is required.";
-    if (!phoneRegex.test(formData.phone)) return "Enter a valid Indian phone number.";
+    if (!phoneRegex.test(normalizedPhone)) return "Enter a valid Indian phone number.";
     if (!emailRegex.test(formData.email)) return "Enter a valid email address.";
     return null;
   };
@@ -67,7 +73,6 @@ const BannerSection = ({ pageKey }) => {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           ...formData,
-          message: formData.message || `Contact request submitted from the ${pageKey || "website"} banner form.`,
           submittedPage: window.location.href,
           userAgent: navigator.userAgent,
         }),
@@ -80,7 +85,6 @@ const BannerSection = ({ pageKey }) => {
           name: "",
           phone: "",
           email: "",
-          message: "",
           serviceInterest: getDefaultServiceInterest(pageKey),
           renderedAt: Date.now(),
         });
@@ -142,18 +146,7 @@ const BannerSection = ({ pageKey }) => {
             >
               <h2>GET IN TOUCH</h2>
               <form className={styles.floatingForm} onSubmit={handleSubmit}>
-                <div className={styles.inputGroup}>
-                  <input type="text" name="name" placeholder=" " value={formData.name} onChange={handleChange} required />
-                  <label>Name</label>
-                </div>
-                <div className={styles.inputGroup}>
-                  <input type="email" name="email" placeholder=" " value={formData.email} onChange={handleChange} required />
-                  <label>Email</label>
-                </div>
-                <div className={styles.inputGroup}>
-                  <input type="tel" name="phone" placeholder=" " value={formData.phone} onChange={handleChange} required />
-                  <label>Phone Number</label>
-                </div>
+                <ContactFields values={formData} onChange={handleChange} />
                 <motion.button
                   type="submit"
                   disabled={isSubmitting}

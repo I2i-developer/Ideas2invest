@@ -90,7 +90,7 @@ export default async function handler(req, res) {
     formData.append("entry.707260878", result.lead.lastName);
     formData.append("entry.378843950", result.lead.phone);
     formData.append("entry.2120498428", result.lead.email);
-    formData.append("entry.1746312795", result.lead.message);
+    formData.append("entry.1746312795", result.lead.message || "Contact details only enquiry.");
 
     await fetch(formUrl, {
       method: "POST",

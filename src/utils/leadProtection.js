@@ -228,7 +228,7 @@ function validateLead(lead) {
   if (!lead.serviceInterest || !SERVICE_INTERESTS.includes(lead.serviceInterest)) {
     errors.push("Valid service interest is required.");
   }
-  if (!lead.message || lead.message.length < 8) {
+  if (lead.message && lead.message.length < 8) {
     errors.push("Please add a short message about your enquiry.");
   }
   if (lead.message.length > 2000) {
@@ -441,7 +441,7 @@ function buildLeadEmailHtml({ lead, analysis, timestamp, ip, userAgent }) {
       <p><strong>Email:</strong> ${escapeHtml(lead.email)}</p>
       <p><strong>Phone:</strong> ${escapeHtml(lead.phone)}</p>
       <p><strong>Interested Service:</strong> ${escapeHtml(lead.serviceInterest)}</p>
-      <p><strong>Message:</strong><br />${escapeHtml(lead.message).replace(/\n/g, "<br />")}</p>
+      <p><strong>Message:</strong><br />${escapeHtml(lead.message || "Contact details only; no message requested.").replace(/\n/g, "<br />")}</p>
       <hr />
       <p><strong>Submitted Page:</strong> ${escapeHtml(lead.submittedPage || "Not provided")}</p>
       <p><strong>Submitted At (IST):</strong> ${escapeHtml(timestamp)}</p>

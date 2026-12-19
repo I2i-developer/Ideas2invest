@@ -1,370 +1,338 @@
+// Curated Regular Growth scheme identities, checked against AMFI on 19 December 2026.
+// Prices, AUM and returns are fetched/calculated by /api/explore-funds, never stored here.
+// Renamed schemes use current identities; discontinued TRUSTMF Banking & PSU is excluded.
+// Edelweiss Money Market is the documented successor to its former Corporate Bond scheme.
 export const fundCategories = [
   {
-    id: "high_returns",
-    name: "High Returns",
-    icon: "/assets/images/icons/high-returns.webp",
+    "id": "large_cap",
+    "name": "Large & Mid Cap Funds",
+    "icon": "/assets/images/icons/large-mid-cap-artwork.webp"
   },
   {
-    id: "large_cap",
-    name: "Large & Mid Cap",
-    icon: "/assets/images/icons/index.webp",
+    "id": "mid_cap",
+    "name": "Mid Cap Funds",
+    "icon": "/assets/images/icons/mid-cap-artwork.webp"
   },
   {
-    id: "sip100",
-    name: "SIPs with 100",
-    icon: "/assets/images/icons/Sip-100.webp",
+    "id": "small_cap",
+    "name": "Small Cap Funds",
+    "icon": "/assets/images/icons/small-cap-artwork.webp"
   },
   {
-    id: "sip500",
-    name: "SIPs with 500",
-    icon: "/assets/images/icons/Sip-500.webp",
+    "id": "hybrid",
+    "name": "Hybrid Funds",
+    "icon": "/assets/images/icons/hybrid-artwork.webp"
   },
   {
-    id: "tax_saving",
-    name: "Tax Saving (ELSS)",
-    icon: "/assets/images/icons/tax-saving.png",
+    "id": "tax_saving",
+    "name": "Tax Saving (ELSS) Funds",
+    "icon": "/assets/images/icons/tax-saving.png"
   },
   {
-    id: "debt_funds",
-    name: "Debt Funds",
-    icon: "/assets/images/icons/debt-funds.png",
+    "id": "debt_funds",
+    "name": "Debt Funds",
+    "icon": "/assets/images/icons/debt-funds.png"
   },
+  {
+    "id": "thematic",
+    "name": "Thematic Funds",
+    "icon": "/assets/images/icons/thematic-funds.svg"
+  }
 ];
 
 export const mutualFunds = [
-  // High Returns
   {
-    id: 1,
-    category: "high_returns",
-    name: "Motilal Oswal Small Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/motilal.svg",
-    fundSize: 7605,
-    returns: { "1Y": 2.0, "3Y": 21.0, "5Y": 20.5 },
-    type: "Equity - Small Cap",
+    "schemeCode": "152232",
+    "isin": "INF247L01BV9",
+    "category": "small_cap",
+    "name": "Motilal Oswal Small Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/motilal.svg"
   },
   {
-    id: 2,
-    category: "high_returns",
-    name: "Invesco India Smallcap Fund - Regular Growth",
-    logo: "/assets/images/icons/invesco.svg",
-    fundSize: 14475,
-    returns: { "1Y": 21.51, "3Y": 23.98, "5Y": 21.08 },
-    type: "Equity - Small Cap",
+    "schemeCode": "145139",
+    "isin": "INF205K011T7",
+    "category": "small_cap",
+    "name": "Invesco India Small Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/invesco.svg"
   },
   {
-    id: 3,
-    category: "high_returns",
-    name: "HSBC Midcap Fund - Regular Growth",
-    logo: "/assets/images/icons/hsbc.svg",
-    fundSize: 15578,
-    returns: { "1Y": 28.36, "3Y": 26.47, "5Y": 20.34 },
-    type: "Equity - Mid Cap",
+    "schemeCode": "151034",
+    "isin": "INF917K01254",
+    "category": "mid_cap",
+    "name": "HSBC Midcap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/hsbc.svg"
   },
   {
-    id: 4,
-    category: "high_returns",
-    name: "Bandhan Small Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/bandhan.svg",
-    fundSize: 28466,
-    returns: { "1Y": 14.62, "3Y": 19.75, "5Y": 17.71 },
-    type: "Equity - Small Cap",
+    "schemeCode": "147944",
+    "isin": "INF194KB1AJ8",
+    "category": "small_cap",
+    "name": "BANDHAN Small Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/bandhan.svg"
   },
   {
-    id: 5,
-    category: "high_returns",
-    name: "TRUSTMF Small Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/trust_mutual_fund.svg",
-    fundSize: 650,
-    returns: { "1Y": 11.2, "3Y": null, "5Y": null },
-    type: "Equity - Small Cap",
+    "schemeCode": "152940",
+    "isin": "INF0GCD01776",
+    "category": "small_cap",
+    "name": "TRUSTMF SMALL CAP FUND - Regular Plan - Growth",
+    "logo": "/assets/images/icons/trust_mutual_fund.svg"
   },
   {
-    id: 6,
-    category: "high_returns",
-    name: "DSP Small Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/dsp.svg",
-    fundSize: 20522,
-    returns: { "1Y": 8.4, "3Y": 18.26, "5Y": 19.57 },
-    type: "Equity - Small Cap",
-  },
-
-  // Large & Mid Cap
-  {
-    id: 7,
-    category: "large_cap",
-    name: "Motilal Oswal Large & Midcap Fund - Regular Growth",
-    logo: "/assets/images/icons/motilal.svg",
-    fundSize: 13800,
-    returns: { "1Y": 26.4, "3Y": 24.8, "5Y": 23.9 },
-    type: "Equity - Large & Mid Cap",
+    "schemeCode": "105989",
+    "isin": "INF740K01797",
+    "category": "small_cap",
+    "name": "DSP Small Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/dsp.svg"
   },
   {
-    id: 8,
-    category: "large_cap",
-    name: "Invesco India Large & Mid Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/invesco.svg",
-    fundSize: 6800,
-    returns: { "1Y": 18.4, "3Y": 24.6, "5Y": 23.9 },
-    type: "Equity - Large & Mid Cap",
+    "schemeCode": "147701",
+    "isin": "INF247L01965",
+    "category": "large_cap",
+    "name": "Motilal Oswal Large and Midcap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/motilal.svg"
   },
   {
-    id: 9,
-    category: "large_cap",
-    name: "HSBC Large and Mid Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/hsbc.svg",
-    fundSize: 5479,
-    returns: { "1Y": 17.96, "3Y": 19.74, "5Y": 16.0 },
-    type: "Equity - Large & Mid Cap",
+    "schemeCode": "106144",
+    "isin": "INF205K01247",
+    "category": "large_cap",
+    "name": "Invesco India Large & Mid Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/invesco.svg"
   },
   {
-    id: 10,
-    category: "large_cap",
-    name: "Quant Large & Mid Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/quant.svg",
-    fundSize: 3500,
-    returns: { "1Y": 16.9, "3Y": 17.4, "5Y": 22.8 },
-    type: "Equity - Large & Mid Cap",
+    "schemeCode": "146771",
+    "isin": "INF336L01NY9",
+    "category": "large_cap",
+    "name": "HSBC Large & Mid Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/hsbc.svg"
   },
   {
-    id: 11,
-    category: "large_cap",
-    name: "Edelweiss Large & Mid Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/edelwise.svg",
-    fundSize: 3250,
-    returns: { "1Y": 18.9, "3Y": 22.1, "5Y": 21.4 },
-    type: "Equity - Large & Mid Cap",
+    "schemeCode": "104513",
+    "isin": "INF966L01341",
+    "category": "large_cap",
+    "name": "Quant Large & Mid Cap Fund - Regular Plan - Growth Option",
+    "logo": "/assets/images/icons/quant.svg"
   },
   {
-    id: 12,
-    category: "large_cap",
-    name: "Bandhan Large & Mid Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/bandhan.svg",
-    fundSize: 2400,
-    returns: { "1Y": 12.4, "3Y": 18.2, "5Y": 15.6 },
-    type: "Equity - Large & Mid Cap",
-  },
-
-  // SIPs with 100
-  {
-    id: 13,
-    category: "sip100",
-    name: "DSP Flexi Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/dsp.svg",
-    fundSize: 11500,
-    returns: { "1Y": 18.3, "3Y": 20.4, "5Y": 19.9 },
-    type: "Equity - Flexi Cap",
+    "schemeCode": "140172",
+    "isin": "INF843K01047",
+    "category": "large_cap",
+    "name": "Edelweiss Large & Mid Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/Edelwise.svg"
   },
   {
-    id: 14,
-    category: "sip100",
-    name: "Motilal Oswal Flexi Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/motilal.svg",
-    fundSize: 14350,
-    returns: { "1Y": 15.4, "3Y": 20.1, "5Y": 18.7 },
-    type: "Equity - Flexi Cap",
+    "schemeCode": "108596",
+    "isin": "INF194K01524",
+    "category": "large_cap",
+    "name": "Bandhan Large & Mid Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/bandhan.svg"
   },
   {
-    id: 15,
-    category: "sip100",
-    name: "JM Flexicap Fund - Regular Growth",
-    logo: "/assets/images/icons/jmfinance.svg",
-    fundSize: 2101,
-    returns: { "1Y": 14.9, "3Y": 17.8, "5Y": 16.5 },
-    type: "Equity - Flexi Cap",
+    "schemeCode": "151133",
+    "isin": "INF917K01QC7",
+    "category": "small_cap",
+    "name": "HSBC Small Cap Fund",
+    "logo": "/assets/images/icons/hsbc.svg"
   },
   {
-    id: 16,
-    category: "sip100",
-    name: "Quant Active Fund - Regular Growth",
-    logo: "/assets/images/icons/quant.svg",
-    fundSize: 12600,
-    returns: { "1Y": 20.6, "3Y": 25.0, "5Y": 22.8 },
-    type: "Equity - Multi Cap",
+    "schemeCode": "150812",
+    "isin": "INF192K01MS2",
+    "category": "mid_cap",
+    "name": "JM Mid Cap Fund - Regular Plan - Growth Option",
+    "logo": "/assets/images/icons/jmfinance.svg"
   },
   {
-    id: 17,
-    category: "sip100",
-    name: "HSBC Flexi Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/hsbc.svg",
-    fundSize: 5718,
-    returns: { "1Y": 12.79, "3Y": 17.76, "5Y": 14.31 },
-    type: "Equity - Flexi Cap",
+    "schemeCode": "105503",
+    "isin": "INF205K01BC9",
+    "category": "mid_cap",
+    "name": "Invesco India Mid Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/invesco.svg"
   },
   {
-    id: 18,
-    category: "sip100",
-    name: "Invesco India Focused Fund - Regular Growth",
-    logo: "/assets/images/icons/invesco.svg",
-    fundSize: 1770,
-    returns: { "1Y": 14.2, "3Y": 18.8, "5Y": 16.9 },
-    type: "Equity - Focused Fund",
-  },
-
-  // SIPs with 500
-  {
-    id: 19,
-    category: "sip500",
-    name: "HSBC Small Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/hsbc.svg",
-    fundSize: 17784,
-    returns: { "1Y": 18.97, "3Y": 15.53, "5Y": 19.27 },
-    type: "Equity - Small Cap",
+    "schemeCode": "140225",
+    "isin": "INF843K01013",
+    "category": "mid_cap",
+    "name": "Edelweiss Mid Cap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/Edelwise.svg"
   },
   {
-    id: 20,
-    category: "sip500",
-    name: "JM Midcap Fund - Regular Growth",
-    logo: "/assets/images/icons/jmfinance.svg",
-    fundSize: 900,
-    returns: { "1Y": 24.6, "3Y": 23.0, "5Y": 21.3 },
-    type: "Equity - Mid Cap",
+    "schemeCode": "104481",
+    "isin": "INF740K01128",
+    "category": "mid_cap",
+    "name": "DSP Midcap Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/dsp.svg"
   },
   {
-    id: 21,
-    category: "sip500",
-    name: "Invesco India Mid Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/invesco.svg",
-    fundSize: 3050,
-    returns: { "1Y": 22.0, "3Y": 26.0, "5Y": 24.0 },
-    type: "Equity - Mid Cap",
+    "schemeCode": "133385",
+    "isin": "INF247L01544",
+    "category": "tax_saving",
+    "name": "Motilal Oswal ELSS Tax Saver Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/motilal.svg"
   },
   {
-    id: 22,
-    category: "sip500",
-    name: "Edelweiss Mid Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/edelwise.svg",
-    fundSize: 18704,
-    returns: { "1Y": 12.13, "3Y": 21.41, "5Y": 18.87 },
-    type: "Equity - Mid Cap",
+    "schemeCode": "104636",
+    "isin": "INF205K01270",
+    "category": "tax_saving",
+    "name": "Invesco India ELSS Tax Saver Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/invesco.svg"
   },
   {
-    id: 23,
-    category: "sip500",
-    name: "TRUSTMF Flexi Cap Fund - Regular Growth",
-    logo: "/assets/images/icons/trust_mutual_fund.svg",
-    fundSize: 780,
-    returns: { "1Y": 12.6, "3Y": null, "5Y": null },
-    type: "Equity - Flexi Cap",
+    "schemeCode": "104772",
+    "isin": "INF740K01185",
+    "category": "tax_saving",
+    "name": "DSP ELSS Tax Saver Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/dsp.svg"
   },
   {
-    id: 24,
-    category: "sip500",
-    name: "DSP Midcap Fund - Regular Growth",
-    logo: "/assets/images/icons/dsp.svg",
-    fundSize: 20522,
-    returns: { "1Y": 8.4, "3Y": 15.43, "5Y": 12.81 },
-    type: "Equity - Mid Cap",
-  },
-
-  // Tax Saving (ELSS)
-  {
-    id: 25,
-    category: "tax_saving",
-    name: "Motilal Oswal ELSS Tax Saver Fund - Regular Growth",
-    logo: "/assets/images/icons/motilal.svg",
-    fundSize: 4500,
-    returns: { "1Y": 18.6, "3Y": 26.8, "5Y": 25.6 },
-    type: "Equity - ELSS (3-year lock-in)",
+    "schemeCode": "151076",
+    "isin": "INF677K01064",
+    "category": "tax_saving",
+    "name": "HSBC ELSS Tax saver Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/hsbc.svg"
   },
   {
-    id: 26,
-    category: "tax_saving",
-    name: "Invesco India ELSS Tax Saver Fund - Regular Growth",
-    logo: "/assets/images/icons/invesco.svg",
-    fundSize: 1251,
-    returns: { "1Y": 15.8, "3Y": 20.5, "5Y": 18.7 },
-    type: "Equity - ELSS (3-year lock-in)",
+    "schemeCode": "100175",
+    "isin": "INF966L01135",
+    "category": "tax_saving",
+    "name": "Quant ELSS Tax Saver Fund - Regular Plan - Growth Option",
+    "logo": "/assets/images/icons/quant.svg"
   },
   {
-    id: 27,
-    category: "tax_saving",
-    name: "DSP ELSS Tax Saver Fund - Regular Growth",
-    logo: "/assets/images/icons/dsp.svg",
-    fundSize: 16737,
-    returns: { "1Y": 3.2, "3Y": 14.35, "5Y": 12.64 },
-    type: "Equity - ELSS (3-year lock-in)",
+    "schemeCode": "111569",
+    "isin": "INF194K01292",
+    "category": "tax_saving",
+    "name": "BANDHAN ELSS - Tax Saver Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/bandhan.svg"
   },
   {
-    id: 28,
-    category: "tax_saving",
-    name: "HSBC ELSS Tax saver Fund - Regular Growth",
-    logo: "/assets/images/icons/hsbc.svg",
-    fundSize: 4115,
-    returns: { "1Y": 12.28, "3Y": 17.97, "5Y": 13.94 },
-    type: "Equity - ELSS (3-year lock-in)",
+    "schemeCode": "144644",
+    "isin": "INF740KA1JX0",
+    "category": "debt_funds",
+    "name": "DSP Corporate Bond Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/dsp.svg"
   },
   {
-    id: 29,
-    category: "tax_saving",
-    name: "Quant ELSS Tax Saver Fund - Regular Growth",
-    logo: "/assets/images/icons/quant.svg",
-    fundSize: 2000,
-    returns: { "1Y": 19.2, "3Y": 24.1, "5Y": 21.7 },
-    type: "Equity - ELSS (3-year lock-in)",
+    "schemeCode": "150992",
+    "isin": "INF917K01AH0",
+    "category": "debt_funds",
+    "name": "HSBC Corporate Bond Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/hsbc.svg"
   },
   {
-    id: 30,
-    category: "tax_saving",
-    name: "Bandhan ELSS Tax Saver Fund - Regular Growth",
-    logo: "/assets/images/icons/bandhan.svg",
-    fundSize: 6500,
-    returns: { "1Y": 10.8, "3Y": 17.2, "5Y": 15.8 },
-    type: "Equity - ELSS (3-year lock-in)",
-  },
-
-  // Debt Funds
-  {
-    id: 31,
-    category: "debt_funds",
-    name: "DSP Corporate Bond Fund - Regular Growth",
-    logo: "/assets/images/icons/dsp.svg",
-    fundSize: 6200,
-    returns: { "1Y": 7.2, "3Y": 7.0, "5Y": 6.9 },
-    type: "Debt - Corporate Bond",
+    "schemeCode": "108632",
+    "isin": "INF194K01FU8",
+    "category": "debt_funds",
+    "name": "BANDHAN ULTRA SHORT TO SHORT TERM FUND - Regular Plan - Growth",
+    "logo": "/assets/images/icons/bandhan.svg"
   },
   {
-    id: 32,
-    category: "debt_funds",
-    name: "HSBC Corporate Bond Fund - Regular Growth",
-    logo: "/assets/images/icons/hsbc.svg",
-    fundSize: 6110,
-    returns: { "1Y": 5.57, "3Y": 7.38, "5Y": 6.24 },
-    type: "Debt - Corporate Bond",
+    "schemeCode": "105185",
+    "isin": "INF205K01UN6",
+    "category": "debt_funds",
+    "name": "Invesco India Short Term Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/invesco.svg"
   },
   {
-    id: 33,
-    category: "debt_funds",
-    name: "Bandhan Bond Fund - Short Term Plan - Regular Growth",
-    logo: "/assets/images/icons/bandhan.svg",
-    fundSize: 4200,
-    returns: { "1Y": 7.1, "3Y": 6.9, "5Y": 6.8 },
-    type: "Debt - Short Duration",
+    "schemeCode": "140229",
+    "isin": "INF843K01344",
+    "category": "debt_funds",
+    "name": "Edelweiss Money Market Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/Edelwise.svg"
   },
   {
-    id: 34,
-    category: "debt_funds",
-    name: "Invesco India Short Duration Fund - Regular Growth",
-    logo: "/assets/images/icons/invesco.svg",
-    fundSize: 1500,
-    returns: { "1Y": 7.0, "3Y": 6.8, "5Y": 6.7 },
-    type: "Debt - Short Duration",
+    "schemeCode": "152758",
+    "isin": "INF205KA1874",
+    "category": "thematic",
+    "name": "Invesco India Manufacturing Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/invesco.svg"
   },
   {
-    id: 35,
-    category: "debt_funds",
-    name: "Edelweiss Corporate Bond Fund - Regular Growth",
-    logo: "/assets/images/icons/edelwise.svg",
-    fundSize: 1200,
-    returns: { "1Y": 7.3, "3Y": 7.1, "5Y": 6.9 },
-    type: "Debt - Corporate Bond",
+    "schemeCode": "151913",
+    "isin": "INF966L01CN9",
+    "category": "thematic",
+    "name": "quant Manufacturing Fund - Regular Plan - Growth Option",
+    "logo": "/assets/images/icons/quant.svg"
   },
   {
-    id: 36,
-    category: "debt_funds",
-    name: "TRUSTMF Banking & PSU Debt Fund - Regular Growth",
-    logo: "/assets/images/icons/trust_mutual_fund.svg",
-    fundSize: 950,
-    returns: { "1Y": 7.4, "3Y": 7.2, "5Y": null },
-    type: "Debt - Banking & PSU",
+    "schemeCode": "151144",
+    "isin": "INF917K01RF8",
+    "category": "thematic",
+    "name": "HSBC Business Cycles Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/hsbc.svg"
   },
+  {
+    "schemeCode": "152724",
+    "isin": "INF754K01SW8",
+    "category": "thematic",
+    "name": "Edelweiss Business Cycle Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/Edelwise.svg"
+  },
+  {
+    "schemeCode": "153256",
+    "isin": "INF247L01EM2",
+    "category": "thematic",
+    "name": "Motilal Oswal Innovation Opportunities Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/motilal.svg"
+  },
+  {
+    "schemeCode": "102434",
+    "isin": "INF740K01151",
+    "category": "thematic",
+    "name": "DSP India T.I.G.E.R. Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/dsp.svg"
+  },
+  {
+    "schemeCode": "100081",
+    "isin": "INF740K01318",
+    "category": "hybrid",
+    "name": "DSP Aggressive Hybrid Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/dsp.svg"
+  },
+  {
+    "schemeCode": "143536",
+    "isin": "INF205K011Q3",
+    "category": "hybrid",
+    "name": "Invesco India Aggressive Hybrid Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/invesco.svg"
+  },
+  {
+    "schemeCode": "151120",
+    "isin": "INF917K01LB0",
+    "category": "hybrid",
+    "name": "HSBC Aggressive Hybrid Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/hsbc.svg"
+  },
+  {
+    "schemeCode": "101070",
+    "isin": "INF966L01267",
+    "category": "hybrid",
+    "name": "Quant Aggressive Hybrid Fund - Regular Plan - Growth Option",
+    "logo": "/assets/images/icons/quant.svg"
+  },
+  {
+    "schemeCode": "112108",
+    "isin": "INF754K01202",
+    "category": "hybrid",
+    "name": "Edelweiss Aggressive Hybrid Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/Edelwise.svg"
+  },
+  {
+    "schemeCode": "139870",
+    "isin": "INF247L01585",
+    "category": "hybrid",
+    "name": "Motilal Oswal Balanced Advantage Fund - Regular Plan - Growth",
+    "logo": "/assets/images/icons/motilal.svg"
+  },
+  {
+    "schemeCode": "101065",
+    "isin": "INF966L01176",
+    "category": "mid_cap",
+    "name": "Quant Mid Cap Fund - Regular Plan - Growth Option",
+    "logo": "/assets/images/icons/quant.svg"
+  },
+  {
+    "schemeCode": "150542",
+    "isin": "INF192K01MM5",
+    "category": "debt_funds",
+    "name": "JM Short Term Fund - Regular Plan - Growth Option",
+    "logo": "/assets/images/icons/jmfinance.svg"
+  }
 ];

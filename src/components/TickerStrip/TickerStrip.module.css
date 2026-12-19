@@ -1,211 +1,32 @@
-/* .tickerWrapper {
-  overflow: hidden;
-  background-color: #f9f9f9;
-  border-top: 1px solid #ddd;
-  border-bottom: 1px solid #ddd;
-  padding: 10px 0;
-  position: relative;
-  cursor: default;
-}
-
-.ticker {
-    display: flex;
-    gap: 40px;
-    width: max-content;
-    animation: scroll 150s linear infinite;
-}
-
-.loadingStrip {
-  display: flex;
-  align-items: center;
-  height: 32px;
-  padding: 0 20px;
-  font-size: 14px;
-  color: #555;
-  background: #f7f7f7;
-  font-style: italic;
-}
-
-.tickerWrapper:hover .ticker {
-  animation-play-state: paused;
-}
-
-.tickerItem {
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.logoBlock {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.logo {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
-}
-
-.symbol {
-  color: #003366;
-  margin-right: 8px;
-}
-
-.positive {
-  color: #28a745;
-}
-
-.negative {
-  color: #dc3545;
-}
-
-.nav{
-    color: #28a745;
-}
-
-.loading {
-  color: #888;
-}
-
-@keyframes scroll {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-} */
-
 .tickerWrapper {
+  --ticker-gap: 36px;
   overflow: hidden;
-  background-color: #f9f9f9;
-  border-top: 1px solid #ddd;
-  border-bottom: 1px solid #ddd;
+  background: #f9f9f9;
+  border-block: 1px solid #ddd;
   padding: 9px 0;
-  position: relative;
-  cursor: default;
   width: 100%;
 }
-
-.ticker {
-  display: flex;
-  gap: 36px;
-  width: max-content;
-  animation: scroll 150s linear infinite;
-}
-
-.loadingStrip {
-  display: flex;
-  align-items: center;
-  height: 28.8px;
-  padding: 0 18px;
-  font-size: 12.6px;
-  color: #555;
-  background: #f7f7f7;
-  font-style: italic;
-}
-
-.tickerWrapper:hover .ticker {
-  animation-play-state: paused;
-}
-
-.tickerItem {
-  font-size: 12.6px;
-  font-weight: 500;
-  white-space: nowrap; /* prevents text breaking */
-}
-
-.logoBlock {
-  display: flex;
-  align-items: center;
-  gap: 7.2px;
-}
-
-.logo {
-  width: 18px;
-  height: 18px;
-  object-fit: contain;
-}
-
-.symbol {
-  color: #003366;
-  margin-right: 7.2px;
-}
-
-.positive {
-  color: #28a745;
-}
-
-.negative {
-  color: #dc3545;
-}
-
-.nav {
-  color: #28a745;
-}
-
-.loading {
-  color: #888;
-}
-
-/* Smooth infinite scrolling */
-@keyframes scroll {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
-
-/* 📱 Tablets */
-@media (max-width: 992px) {
-  .ticker {
-    gap: 22.5px; /* tighter spacing */
-    animation-duration: 120s; /* slightly faster for smaller screens */
-  }
-
-  .tickerItem {
-    font-size: 11.7px;
-  }
-
-  .logo {
-    width: 16.2px;
-    height: 16.2px;
-  }
-}
-
-/* 📱 Mobile */
+.tickerWrapper:focus-visible { outline: 2px solid #0066cc; outline-offset: -2px; }
+.ticker { display: flex; width: max-content; animation: scroll 75s linear infinite; }
+.tickerGroup { display: flex; align-items: center; gap: var(--ticker-gap); padding-right: var(--ticker-gap); flex-shrink: 0; }
+.tickerWrapper:hover .ticker, .tickerWrapper:focus-within .ticker { animation-play-state: paused; }
+.tickerItem { font-size: 12.6px; font-weight: 500; white-space: nowrap; }
+.logoBlock { display: flex; align-items: center; gap: 7px; }
+.logo { width: 24px; height: 24px; object-fit: contain; }
+.symbol { color: #426789; font-weight: 600; }
+.quoteRow { display: flex; align-items: center; gap: 7px; margin-top: 3px; }
+.navLabel { color: #526173; font-weight: 500; }
+.nav { color: #258447; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.4; }
+.navDate { color: #526173; font-size: 11px; }
+.loadingStrip { display: flex; align-items: center; min-height: 32px; padding-inline: 18px; font-size: 12.6px; color: #526173; }
+@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (max-width: 600px) {
-  .ticker {
-    gap: 14.4px;
-    animation-duration: 90s; /* even faster for short viewports */
-  }
-
-  .tickerItem {
-    font-size: 10.8px;
-  }
-
-  .logo {
-    width: 14.4px;
-    height: 14.4px;
-  }
+  .tickerWrapper { --ticker-gap: 24px; }
+  .tickerItem { font-size: 11.7px; }
+  .logo { width: 21px; height: 21px; }
 }
-
-/* 📱 Small Phones */
-@media (max-width: 400px) {
-  .ticker {
-    gap: 10.8px;
-    animation-duration: 75s;
-  }
-
-  .tickerItem {
-    font-size: 9.9px;
-  }
-
-  .logo {
-    width: 12.6px;
-    height: 12.6px;
-  }
+@media (prefers-reduced-motion: reduce) {
+  .tickerWrapper { overflow-x: auto; }
+  .ticker { animation: none; }
+  .tickerGroup[aria-hidden="true"] { display: none; }
 }

@@ -135,7 +135,7 @@ const MainCalculatorChildEducation = () => {
           {/* Inputs */}
           <div className={styles.formGroup}>
             <div className={styles.inputWrapper}>
-              <input
+              <input name="name" autoComplete="name"
                 type="text"
                 id="name"
                 placeholder=" "
@@ -148,7 +148,7 @@ const MainCalculatorChildEducation = () => {
               </label>
             </div>
             <div className={styles.inputWrapper}>
-              <input
+              <input autoComplete="off"
                 type="text"
                 id="childName"
                 placeholder=" "
@@ -314,11 +314,11 @@ const MainCalculatorChildEducation = () => {
             {/* Email/Mobile */}
             <div className={styles.modalInputRow}>
               <div className={styles.inputWrapper}>
-                <input type="email" placeholder=" " required />
+                <input name="email" autoComplete="email" type="email" placeholder=" " required />
                 <label>Enter Email Id</label>
               </div>
               <div className={styles.inputWrapper}>
-                <input type="tel" placeholder=" " required />
+                <input inputMode="tel" name="phone" autoComplete="tel" type="tel" placeholder=" " required />
                 <label>Enter Mobile No</label>
               </div>
               <button className={styles.sendBtn}>

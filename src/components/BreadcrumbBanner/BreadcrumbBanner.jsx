@@ -1,4 +1,5 @@
 "use client";
+import ContactFields from "@/components/ContactFields/ContactFields";
 import React from "react";
 import styles from "./BreadcrumbBanner.module.css";
 import { motion } from "framer-motion";
@@ -58,18 +59,7 @@ const BreadcrumbBanner = ({ pageKey }) => {
             onSubmit={(e) => e.preventDefault()}
           >
             <h3 className={styles.formHeading}>Get in Touch</h3>
-            <div className={styles.formGroup}>
-              <input type="text" required />
-              <label>Name</label>
-            </div>
-            <div className={styles.formGroup}>
-              <input type="tel" required />
-              <label>Phone</label>
-            </div>
-            <div className={styles.formGroup}>
-              <input type="email" required />
-              <label>Email</label>
-            </div>
+            <ContactFields />
             <button type="submit" className={styles.submitBtn}>
               Submit
             </button>

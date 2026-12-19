@@ -423,7 +423,7 @@ const RiskProfileCalculator = () => {
             <div className={styles.reportActions}>
                 <div className={styles.formGroup}>
                 <div className={styles.inputWrapper}>
-                    <input
+                    <input name="name" autoComplete="name"
                     type="text"
                     id="investorNameInput"
                     placeholder=" "

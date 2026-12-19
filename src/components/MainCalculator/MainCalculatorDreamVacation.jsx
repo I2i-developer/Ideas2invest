@@ -141,6 +141,8 @@ const MainCalculatorDreamVacation = () => {
           <div className={styles.formGroup}>
             <div className={styles.inputWrapper}>
               <input
+                name="name"
+                autoComplete="name"
                 type="text"
                 placeholder=" "
                 value={name}
@@ -305,11 +307,11 @@ const MainCalculatorDreamVacation = () => {
             {/* Email Row */}
             <div className={styles.modalInputRow}>
               <div className={styles.inputWrapper}>
-                <input type="email" id="email" placeholder=" " required />
+                <input name="email" autoComplete="email" type="email" id="email" placeholder=" " required />
                 <label htmlFor="email">Enter Email Id</label>
               </div>
               <div className={styles.inputWrapper}>
-                <input type="tel" id="mobile" placeholder=" " required />
+                <input inputMode="tel" name="phone" autoComplete="tel" type="tel" id="mobile" placeholder=" " required />
                 <label htmlFor="mobile">Enter Mobile No</label>
               </div>
               <button className={styles.sendBtn}>

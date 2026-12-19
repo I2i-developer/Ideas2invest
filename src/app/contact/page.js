@@ -1,6 +1,5 @@
 import Blogs from "@/components/Blogs/Blogs";
 import BreadcrumbBanner from "@/components/BreadcrumbBanner/BreadcrumbBanner";
-import ContactCards from "@/components/ContactCards/ContactCards";
 import CeoAndContact from "@/components/CeoAndContact/CeoAndContact";
 import DownloadAppSection from "@/components/DownloadApp/DownloadAppSection";
 import Footer from "@/components/Footer/Footer";
@@ -27,7 +26,6 @@ export default function Contact() {
       <BannerSection pageKey="contact" />
       {/* <BreadcrumbBanner pageKey="contact" /> */}
       <BreadcrumbStrip pageKey="contact" />
-      <ContactCards />
       <CeoAndContact />
       <MapSection />
       {/* <CtaStripSection /> */}

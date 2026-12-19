@@ -88,9 +88,9 @@ const contactInfo = [
   }
 ].filter(item => visibility.siteFeatures.publicPhoneNumbers || !item.link.startsWith('tel:'));
 
-export default function ContactCards() {
+export default function ContactCards({ stacked = false }) {
   return (
-    <section className={styles.contactCards}>
+    <section className={`${styles.contactCards} ${stacked ? styles.stacked : ''}`} aria-label="Contact information">
       {/* Curved connector lines */}
       <svg
         className={styles.curves}
@@ -119,14 +119,15 @@ export default function ContactCards() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: index * 0.2 }}
+            viewport={{ once: true }}
           >
             <div className={styles.cornerImage}>
-              <img src={item.cornerImage} alt="corner decoration" />
+              <img src={item.cornerImage} alt="" />
             </div>
-            <div className={styles.icon}>{item.icon}</div>
+            <div className={styles.icon} aria-hidden="true">{item.icon}</div>
             <h3>{item.title}</h3>
             <p>
-              <Link href={item.link} target="__blank">{item.value}</Link>
+              <Link href={item.link} target={item.link.startsWith('https:') ? '_blank' : undefined} rel={item.link.startsWith('https:') ? 'noopener noreferrer' : undefined}>{item.value}</Link>
             </p>
           </motion.div>
         ))}

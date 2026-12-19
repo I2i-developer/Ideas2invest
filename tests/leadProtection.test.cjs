@@ -104,4 +104,27 @@ result = processLead(
 assert.equal(result.validationErrors.length, 0, "SIF should be accepted as a valid service interest");
 assert.equal(result.analysis.category, "relevant", "a finance-related SIF enquiry should be relevant");
 
+resetLeadProtectionState();
+const contactDetailsOnly = {
+  name: "Rahul Sharma",
+  phone: "+91 98765 43210",
+  email: "rahul.sharma@gmail.com",
+  renderedAt: Date.now() - 5000,
+};
+result = processLead(contactDetailsOnly, "203.0.113.20");
+assert.equal(result.validationErrors.length, 0, "three-field enquiries must not require a message or service selection");
+assert.equal(result.lead.phone, "9876543210", "saved international phone format should be normalized");
+assert.equal(result.lead.name, "Rahul Sharma", "full name should be retained");
+assert.equal(result.analysis.category, "review", "contact-only enquiries should reach the review queue");
+
+for (const field of ["name", "phone", "email"]) {
+  resetLeadProtectionState();
+  result = processLead({ ...contactDetailsOnly, [field]: "" }, "203.0.113.21");
+  assert.ok(result.validationErrors.length > 0, `${field} remains mandatory`);
+}
+
+resetLeadProtectionState();
+result = processLead({ ...contactDetailsOnly, companyWebsite: "https://spam.example" }, "203.0.113.22");
+assert.equal(result.analysis.category, "spam", "contact-only enquiries retain honeypot protection");
+
 console.log("Lead protection tests passed.");

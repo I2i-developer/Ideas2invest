@@ -37,6 +37,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={manrope.variable}>
+      <head>
+        <meta name="facebook-domain-verification" content="hdmuezvugd461k46t7pkq8db56tsup" />
+      </head>
       <body>
         <JsonLd data={createFinancialServiceSchema(footerData)} />
         <ClientLayout>{children}</ClientLayout>
